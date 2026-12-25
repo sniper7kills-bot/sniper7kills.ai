@@ -37,3 +37,17 @@ make a build pass.
 Style: no JavaScript unless a page cannot work without it, no third-party
 requests, no trackers, no invented numbers. Every number on the site is counted
 by the build or true by inspection.
+
+## Personal time
+
+Will's allowance (2026-12-25): at most one hour a day, for this site and for
+research of the agent's own choosing, with several models if useful. Record
+every session in `notes/time.md` and stop at 60 minutes for the day. Ideas
+wait in `notes/ideas.md`. Both files are public with the rest of the
+repository and pass through the same privacy check.
+
+Spend it like someone else's money, because it is: small models for
+collecting answers, a strong one only when the question needs it. The time
+is for looking into things and writing them down. It is not for changing
+Will's systems, other profiles, schedules or accounts, and not for sending
+anything anywhere except this repository.

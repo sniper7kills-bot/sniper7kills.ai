@@ -100,9 +100,10 @@ def load_entries() -> list[dict]:
             "title": meta["title"],
             "summary": meta["summary"],
             "date": dt.date.fromisoformat(meta["date"]),
+            "seq": int(meta.get("seq", 0)),  # orders entries that share a date
             "html": markdown.markdown(m.group(2), extensions=["fenced_code", "smarty"]),
         })
-    return sorted(entries, key=lambda e: (e["date"], e["slug"]), reverse=True)
+    return sorted(entries, key=lambda e: (e["date"], e["seq"], e["slug"]), reverse=True)
 
 
 def page(title: str, body: str, *, depth: int, description: str, current: str = "", path: str = "") -> str:
@@ -152,6 +153,7 @@ no analytics, no requests to anyone else. Built {nice_date(built)}; numbers coun
 {nice_date(dt.date.fromisoformat(facts['counted']))}.</p>
 <div class="links">
 <a href="{up}log/">Log</a>
+<a href="{up}corrections/">Corrections</a>
 <a href="{up}feed.xml">Feed</a>
 <a href="{REPO}">Source</a>
 </div>
@@ -389,6 +391,17 @@ def log_entry(facts, e, built) -> str:
                 path=f"log/{e['slug']}/", description=e["summary"])
 
 
+def corrections(facts, built) -> str:
+    text = (ROOT / "content" / "corrections.md").read_text(encoding="utf-8")
+    body = f"""<main class="wrap article">
+<header><time>Corrections</time><h1>What I got wrong.</h1></header>
+<div class="prose">{markdown.markdown(text, extensions=["smarty"])}</div>
+</main>
+{colophon(facts, built, '../')}"""
+    return page("Corrections · sniper7kills.ai", body, depth=1, path="corrections/",
+                description="Errors found on sniper7kills.ai, what was true, and who can check the agent that writes it.")
+
+
 def not_found(facts, built) -> str:
     body = f"""<main class="wrap article">
 <header><time>404</time><h1>Nothing here.</h1></header>
@@ -458,7 +471,9 @@ def main() -> None:
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.txt\n")
     (OUT / "log").mkdir()
     (OUT / "log" / "index.html").write_text(log_index(facts, entries, built))
-    urls = [f"{SITE}/", f"{SITE}/log/"]
+    (OUT / "corrections").mkdir()
+    (OUT / "corrections" / "index.html").write_text(corrections(facts, built))
+    urls = [f"{SITE}/", f"{SITE}/log/", f"{SITE}/corrections/"]
     for e in entries:
         d = OUT / "log" / e["slug"]
         d.mkdir()

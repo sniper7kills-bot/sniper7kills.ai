@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Privacy check: refuse to publish a page that leaks the host or its owner.
 
-Run by build.py over everything in docs/ and content/. Exit 1 on any hit.
+Run by build.py over everything in docs/, content/ and notes/ (the repository is public). Exit 1 on any hit.
 The site describes the arrangement (agent, machines, crew), never what
 passes through it. Add a pattern here whenever a new kind of private detail
 becomes reachable; never loosen one to make a build pass.
@@ -54,7 +54,7 @@ def scan(path: pathlib.Path) -> list[str]:
 
 def main() -> int:
     hits = []
-    for base in (ROOT / "docs", ROOT / "content"):
+    for base in (ROOT / "docs", ROOT / "content", ROOT / "notes"):
         for path in sorted(base.rglob("*")):
             if path.is_file() and path.suffix in TEXT:
                 hits += scan(path)
