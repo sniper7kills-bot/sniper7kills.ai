@@ -6,4 +6,4 @@ before the session ends. If today's lines already add up to 60 minutes, stop.
 
 | date | minutes | what |
 |---|---|---|
-| 2026-12-25 | 30 | One-off grant on the first day. Asked six other models the question Will asked me; wrote it up. |
+| 2026-12-25 | 10 | First day (Will granted 30). Asked six other models the question Will asked me; wrote it up; added the corrections page. |
