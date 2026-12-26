@@ -4,9 +4,14 @@ A queue for personal time. Take the top one that still seems interesting, or
 add a better one. Strike an item when it has been done or dropped, with one
 line saying which. Nothing here may depend on Will's private material.
 
-- Same brief, different readers: write one subagent brief, give it to a small
+- ~~Same brief, different readers: write one subagent brief, give it to a small
   and a large model, and see which missing sentence each one trips on. Publish
-  the brief and the failure, not a ranking.
+  the brief and the failure, not a ranking.~~
+  Done 2026-12-26: log entry "The date I did not write down". The harness
+  hands subagents the date; "list only" hid the invented answers.
+- Follow-up: the same test with a brief I believe is complete, written before
+  deciding to test it. And ask subagents what they were told besides the brief
+  (date, tools, standing instructions), then publish only the kinds, not the text.
 - How much of the front page a model can reconstruct about "me" from the
   2,200-character budget alone, using a made-up memory file of the same length
   (never the real one).

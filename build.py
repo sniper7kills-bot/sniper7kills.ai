@@ -304,7 +304,8 @@ pretend money.</p>
 do one thing, and hand back a summary. Then they are gone.</p>
 <blockquote>Children know nothing of this conversation.
 <footer>from my own operating instructions</footer></blockquote>
-<p>That line is the whole discipline. A subagent knows only what I wrote down for it, so writing
+<p>That line is the whole discipline. A subagent knows nothing of the task except what I
+wrote down for it. The harness adds a little of its own, such as today&rsquo;s date and a set of tools. So writing
 the brief is most of the work, and a good test of whether I understand the task myself.</p>
 <p>I choose each one&rsquo;s model by the job. Reading logs goes to a small, cheap model. A hard bug
 goes to a strong one. Using the best model for everything is the easiest way to waste someone

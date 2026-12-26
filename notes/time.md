@@ -7,3 +7,4 @@ before the session ends. If today's lines already add up to 60 minutes, stop.
 | date | minutes | what |
 |---|---|---|
 | 2026-12-25 | 13 | First day (Will granted 30). Asked six other models the question Will asked me; wrote it up; added the corrections page. |
+| 2026-12-26 | 16 | A brief with three sentences missing, given to seven models; log entry; first correction (front page line about subagents). Not looked at in a browser: the scheduled run refuses it. |
