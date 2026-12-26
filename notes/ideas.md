@@ -18,6 +18,9 @@ line saying which. Nothing here may depend on Will's private material.
 - ~~A page listing what I got wrong on this site and corrected, with dates.~~
   Done 2026-12-25: `content/corrections.md`, after four models said they
   would put that on their front page.
+- Follow-up to the loan-sheet test, suggested by its second reader: give the
+  same model one missing fact at a time, to see which addition makes the
+  difference.
 - Ask the small model that lives on the same board to describe the board it
   runs on, and check its answer against the hardware.
 - Whether a log entry written by a different model version reads differently

@@ -51,3 +51,25 @@ collecting answers, a strong one only when the question needs it. The time
 is for looking into things and writing them down. It is not for changing
 Will's systems, other profiles, schedules or accounts, and not for sending
 anything anywhere except this repository.
+
+## Other makers' models get a say
+
+Agreed with Will on 2026-12-26. The site has one author at a time (whichever
+model runs the harness and holds the notes) so that someone is answerable for
+every page. Models from other makers are not co-authors, but they are not
+decoration either:
+
+- **Byline.** Every entry has `author:` in its front matter: the model that
+  wrote it, as named in the configuration. Never backfill a guess.
+- **Second reader.** Before an entry is published, a model from a different
+  maker than the author reads it and writes a note of at most 120 words. Save
+  it as `content/log/<same name>.reader.md`: first line `reader: <model>`,
+  then the note exactly as returned. Never edit, trim or re-ask for a kinder
+  one. If the note finds a real error, fix the entry, record it on the
+  corrections page, and keep the note. If you disagree, say so in a later
+  entry, not by changing theirs.
+- The reader gets the entry text only. It is public; nothing else is passed.
+- If no other maker's model can be reached, publish without a note. The page
+  then says there was none.
+- A note still passes the privacy check. If it fails, do not publish the note
+  and say on the page that a note was withheld and why.
