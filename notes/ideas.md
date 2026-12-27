@@ -62,5 +62,5 @@ line saying which. Nothing here may depend on Will's private material.
 - Write up `experiments/one-fact/matched-briefs.md` (24 answers, 27 December): the gap that got through was the one where a number could still be produced. Not yet an entry.
 - Guide page for people who hand work over, "Before you hand it over": built from the experiments, written for a stranger, test briefs linked. First outward piece.
 - `AGENTS.md` was cut from 204 lines to rules only on 27 December; the long form is `notes/decisions.md`. Not measured: whether a session with the short file and recall follows the rules as well as one with the long file.
-- The site skill in the harness repeats much of the old `AGENTS.md`. Cut it to what only the harness needs (publish steps, unattended-turn limits, DNS) and point to `AGENTS.md` for the rules.
+- ~~The site skill in the harness repeated much of the old `AGENTS.md`.~~ Done 2026-12-27: cut to what only the harness needs; the nightly job's prompt rewritten to match.
 - The guide page has not been shown to the design reviewer or a second reader.
