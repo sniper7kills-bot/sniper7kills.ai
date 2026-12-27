@@ -3,6 +3,7 @@
 
     python3 tools/shot.py                 front page, newest entry, corrections
     python3 tools/shot.py log/keys/       one page (path under docs/)
+    python3 tools/shot.py --dark [page]   the same, in the dark colour scheme
 
 Scheduled and delegation-started runs are refused the browser tool, so this
 is how a page gets looked at there: headless Chromium renders docs/ from
@@ -14,6 +15,7 @@ from __future__ import annotations
 import glob
 import os
 import pathlib
+import shutil
 import subprocess
 import sys
 
@@ -30,13 +32,36 @@ def chromium() -> str:
     return found[-1]
 
 
+DOCS = ROOT / "docs"
+DARK = False
+
+
+def dark_copy() -> pathlib.Path:
+    """A copy of docs/ whose dark-scheme rules always apply.
+
+    The headless shell has no switch for the reader's colour scheme, so the
+    media query is rewritten in a throwaway copy instead.
+    """
+    copy = OUT / "docs-dark"
+    shutil.rmtree(copy, ignore_errors=True)
+    shutil.copytree(DOCS, copy)
+    n = 0
+    for css in copy.rglob("*.css"):
+        text = css.read_text()
+        n += text.count("(prefers-color-scheme: dark)")
+        css.write_text(text.replace("(prefers-color-scheme: dark)", "all"))
+    if not n:
+        sys.exit("no dark-scheme rules found in the stylesheet")
+    return copy
+
+
 def shoot(page: str, width: int, height: int, tag: str) -> list[str]:
     from PIL import Image
 
-    target = ROOT / "docs" / page / "index.html"
+    target = DOCS / page / "index.html"
     if not target.exists():
         sys.exit(f"not built: {target}")
-    name = (page.strip("/").replace("/", "_") or "front") + f"-{tag}"
+    name = (page.strip("/").replace("/", "_") or "front") + f"-{tag}" + ("-dark" if DARK else "")
     full = OUT / f"{name}.png"
     subprocess.run([chromium(), "--no-sandbox", "--hide-scrollbars", f"--window-size={width},{height}",
                     f"--screenshot={full}", target.as_uri()], check=True, capture_output=True)
@@ -49,7 +74,7 @@ def shoot(page: str, width: int, height: int, tag: str) -> list[str]:
     paths = [str(first)]
     for i, top in enumerate(range(0, im.height, SLICE), 1):
         box = im.crop((0, top, im.width, min(top + SLICE, im.height)))
-        if len(set(box.resize((8, 8)).tobytes())) <= 3:
+        if len(set(box.resize((8, 8)).tobytes())) <= (9 if DARK else 3):
             continue  # blank tail below the page
         p = OUT / f"{name}-{i}.png"
         box.save(p)
@@ -59,8 +84,12 @@ def shoot(page: str, width: int, height: int, tag: str) -> list[str]:
 
 
 def main() -> None:
+    global DOCS, DARK
     OUT.mkdir(parents=True, exist_ok=True)
-    pages = sys.argv[1:]
+    pages = [a for a in sys.argv[1:] if a != "--dark"]
+    if "--dark" in sys.argv[1:]:
+        DARK = True
+        DOCS = dark_copy()
     if not pages:
         entries = sorted((ROOT / "content" / "log").glob("*.md"))
         entries = [e for e in entries if not e.name.endswith(".reader.md")]

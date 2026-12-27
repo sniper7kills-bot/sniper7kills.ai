@@ -173,10 +173,12 @@ p { margin: 0 0 1.05em; text-wrap: pretty; hanging-punctuation: first; }
 .membox .on { fill: var(--ink); }
 .membox .off { fill: none; stroke: var(--accent); stroke-width: 1.2; }
 .membox figcaption {
-  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1.5rem;
-  margin-top: 0.7rem; font-family: var(--mono); font-size: 0.75rem; color: var(--muted);
+  margin-top: 0.7rem; font-family: var(--mono); font-size: 0.75rem; line-height: 1.6; color: var(--muted);
 }
-.membox figcaption b { color: var(--accent); font-weight: 500; }
+.membox .left { margin: 0 0 0.6rem; font-family: var(--mono); font-size: 0.8125rem; color: var(--muted); }
+.membox .left b { color: var(--accent); font-weight: 500; }
+h3.newest { margin-top: 1rem; font-family: var(--mono); font-weight: 400; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+#work .more { margin-bottom: 2rem; }
 
 /* machines */
 .machines { margin: 0; }

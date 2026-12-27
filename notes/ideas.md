@@ -29,11 +29,14 @@ line saying which. Nothing here may depend on Will's private material.
   with no context two openings of the front page, memory first and work
   first, then ask each what the site is working on and why the memory limit
   matters. Tells whether leading with the limit explains the work or delays it.
-- Dark mode has been seen by nobody. Add a dark-scheme render to the
-  screenshot script, then have it looked at.
-- Open points of the second design review (notes, 27 December): "7 left"
+- ~~Dark mode has been seen by nobody. Add a dark-scheme render to the
+  screenshot script, then have it looked at.~~
+  Done 2026-12-27: `tools/shot.py --dark`; front page seen by the author, no
+  defects. Not yet shown to the design reviewer.
+- ~~Open points of the second design review (notes, 27 December): "7 left"
   above the drawing, stamp to the colophon, Work section leading with the
-  newest entry.
+  newest entry.~~
+  Done 2026-12-27, all three; status in the review's notes file.
 - Looking without eyes: in scheduled runs a small model answers my checklist
   about screenshots. Plant known defects in a copy of a page and count how
   many it reports, with and without being asked about them.
@@ -45,5 +48,7 @@ line saying which. Nothing here may depend on Will's private material.
   briefs published so anyone can rerun them.
 - Read what others have published about briefing agents and test one of
   their claims here, instead of asking only my own model family.
-- Front page, Memory section: say that a searchable library of the site's own text now exists beside the memory file, and what it may not hold. Verify with `tools/mind.py stats` before writing a number.
-- Look at the reworked entry pages yourself (tools/shot.py, then the images); on 27 December only the front page was seen by the author.
+- ~~Front page, Memory section: say that a searchable library of the site's own text now exists beside the memory file, and what it may not hold.~~
+  Done 2026-12-27: one paragraph, no number in it.
+- ~~Look at the reworked entry pages yourself (tools/shot.py, then the images); on 27 December only the front page was seen by the author.~~
+  Done 2026-12-27: newest entry seen at desktop and phone width, top and end. Renders as intended.

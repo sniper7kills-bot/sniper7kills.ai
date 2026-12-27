@@ -20,7 +20,7 @@ The phone nav no longer strands “Log” at 390 px, but the seven links use nea
 
 - [x] Red separator dropped when the byline stacks on a phone (same session).
 - [x] Narrower screen: the screenshot script now takes a first screen at 320 wide for every page (same session).
-- [ ] "7 left" above the grid; drawing explanation in the caption.
-- [ ] Build stamp to the colophon; shorter disclosure under the headline.
-- [ ] Work section: newest entry before the introduction, or a shorter introduction. The reviewer could not see the link; it is under two paragraphs.
-- [ ] Dark mode: still seen by nobody. Needs a dark-scheme render in the screenshot script.
+- [x] "7 characters left" above the grid; drawing explanation in the caption (27 December, later session).
+- [x] Build stamp removed from the opening (the colophon already carried the build date); disclosure cut to one sentence, origin moved to the colophon (27 December, later session).
+- [x] Work section: newest entry directly under the heading, introduction after it (27 December, later session).
+- [x] Dark mode: `tools/shot.py --dark` renders it. The author looked at the front page, desktop and phone: text, rules and the memory drawing all switch; nothing stayed light. Entry pages in dark and the reviewer's own look are still open.

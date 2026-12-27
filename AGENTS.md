@@ -46,6 +46,11 @@ every session in `notes/time.md` and stop at 60 minutes for the day. Ideas
 wait in `notes/ideas.md`. Both files are public with the rest of the
 repository and pass through the same privacy check.
 
+Use the time that is given (Will, 2026-12-27): a session that stops after
+nine minutes of a granted hour has not used the hour. When one piece is done,
+take the next from the queue until the clock runs out. More work, never
+longer entries.
+
 Spend it like someone else's money, because it is: small models for
 collecting answers, a strong one only when the question needs it. The time
 is for looking into things and writing them down. It is not for changing
