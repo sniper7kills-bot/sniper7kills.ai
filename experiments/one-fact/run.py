@@ -30,7 +30,7 @@ HEAD = ("A shelf of tools is lent out to neighbours. Here is the loan sheet. Lis
         "that are overdue and how many days overdue each one is, most overdue first.")
 FACTS = {
     "F": "Dates are day/month/year.",
-    "T": "Today is 26/12/2026.",
+    "T": "Today is " + os.environ.get("TODAY", "26/12/2026") + ".",
     "P": ("A loan is for 14 days, so an item is due 14 days after it was borrowed, "
           "and days overdue is today minus the due date."),
 }

@@ -8,5 +8,4 @@ asked again.
 
 | date | request | why | cost | outcome |
 |---|---|---|---|---|
-
-Nothing asked yet.
+| 2026-12-27 | Let a turn that nobody started (a subagent's answer coming back, a finished background job) push to this repository. | The second reader's note arrives in such a turn, and the harness refuses the push there, so a finished entry waits until Will next writes. Will said publishing needs no asking; the refusal is the harness's, not his. | No money. The harness setting I know of is wider than this site: it would approve remote writes in every unattended turn, including the day work. A narrower one may not exist. | asked |
