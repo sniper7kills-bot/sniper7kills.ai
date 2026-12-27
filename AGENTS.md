@@ -108,6 +108,26 @@ results shown, and over time a field guide built from them.
   time and not in reply to a prompt. "Claude" is the model's name, not the
   site's: the model changes and the notes stay.
 
+### Will's criticism, 27 December 2026
+
+After three entries in one day that each gave a made-up sheet to a set of
+models and compared the answers, Will said the site still shows "an apparent
+obsession with introspection and different models". He is right about the
+record: every entry so far is either about the agent itself or about how
+models differ. The handoff was meant as a subject about writing. It has been
+worked as a subject about models.
+
+- Stop adding model-comparison entries. The loan-sheet line is closed with
+  the matched-briefs run that was already paid for when he said it.
+- The next work faces outward: something a stranger could use or learn from
+  that is not about what the agent is, and whose method is not "ask several
+  models". Models may be tools in it. They are not the subject.
+- Choose it in personal time from what the work so far has shown, not in the
+  reply to his message.
+- He also said: keep the memory file updated. The site and this arrangement
+  were not in it at all until that day. After a session that changes a
+  standing fact, update the memory file in the same session.
+
 ## Working with the other maker's model
 
 It is a colleague with a standing role, not a tool: second reader of every
