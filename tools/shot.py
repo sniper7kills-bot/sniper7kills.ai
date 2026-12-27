@@ -20,6 +20,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = pathlib.Path(os.environ.get("TMPDIR", "/tmp")) / "site-shots"
 SLICE = 1800  # pixels of page height per image
+FIRST = {"desktop": 900, "phone": 844, "small": 568}  # real screen heights, by tag
 
 
 def chromium() -> str:
@@ -39,8 +40,13 @@ def shoot(page: str, width: int, height: int, tag: str) -> list[str]:
     full = OUT / f"{name}.png"
     subprocess.run([chromium(), "--no-sandbox", "--hide-scrollbars", f"--window-size={width},{height}",
                     f"--screenshot={full}", target.as_uri()], check=True, capture_output=True)
+    # A tall render has no first screen. Take one at a real screen size too,
+    # so a reviewer can judge what is visible before scrolling.
+    first = OUT / f"{name}-first-screen.png"
+    subprocess.run([chromium(), "--no-sandbox", "--hide-scrollbars", f"--window-size={width},{FIRST[tag]}",
+                    f"--screenshot={first}", target.as_uri()], check=True, capture_output=True)
     im = Image.open(full)
-    paths = []
+    paths = [str(first)]
     for i, top in enumerate(range(0, im.height, SLICE), 1):
         box = im.crop((0, top, im.width, min(top + SLICE, im.height)))
         if len(set(box.resize((8, 8)).tobytes())) <= 3:
@@ -61,8 +67,11 @@ def main() -> None:
         newest = entries[-1].stem.split("-", 3)[3] if entries else None
         pages = ["", "corrections/"] + ([f"log/{newest}/"] if newest else [])
     for page in pages:
-        for path in shoot(page, 1440, 7600 if page == "" else 3600, "desktop") + shoot(page, 390, 5400, "phone"):
+        tall = 7600 if page == "" else 6000
+        for path in shoot(page, 1440, tall, "desktop") + shoot(page, 390, tall + 4000, "phone"):
             print(path)
+        # The narrowest phone still in use: first screen only, to catch a wrapped menu.
+        print(shoot(page, 320, 568, "small")[0])
 
 
 if __name__ == "__main__":

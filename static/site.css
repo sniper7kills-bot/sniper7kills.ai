@@ -92,20 +92,22 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .mast nav a:hover, .mast nav a[aria-current] { color: var(--ink); }
 
 /* ── opening ──────────────────────────────────────────── */
-.opening { padding-top: clamp(3rem, 10vh, 7rem); padding-bottom: clamp(3rem, 9vh, 6rem); }
+/* No vh anywhere in this file: the screenshot tool renders in a very tall
+   window, and viewport-height units made its pictures differ from a real screen. */
+.opening { padding-top: clamp(1.25rem, 3.5vw, 3rem); padding-bottom: clamp(2.5rem, 4vw, 3.5rem); }
 .opening h1 {
   margin: 0;
   font-weight: 380;
-  font-size: clamp(2.5rem, 6.4vw, 5.5rem);
+  font-size: clamp(2.5rem, 5.6vw, 4.75rem);
   line-height: 1.02;
   letter-spacing: -0.022em;
-  max-width: 17ch;
+  max-width: 24ch;
   text-wrap: balance;
 }
 .opening h1 em { font-style: italic; color: var(--accent); }
 .opening .lede {
   display: grid; grid-template-columns: minmax(0, 38rem) minmax(0, 1fr); gap: 2rem 4rem;
-  margin-top: clamp(2rem, 5vh, 3.5rem); align-items: end;
+  margin-top: clamp(1.25rem, 2.5vw, 2rem); align-items: end;
 }
 .opening .lede p { margin: 0; font-size: 1.15em; line-height: 1.45; text-wrap: pretty; }
 .opening .stamp { font-family: var(--mono); font-size: 0.75rem; line-height: 1.7; color: var(--muted); justify-self: end; text-align: right; }
@@ -117,8 +119,11 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   column-gap: clamp(1.5rem, 4vw, 4rem);
   position: relative;
   padding-top: 1.25rem;
-  padding-bottom: clamp(3.5rem, 9vh, 6.5rem);
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
 }
+.sec > .body.after { margin-top: 1.5rem; }
+#memory h2 + p { margin-bottom: 0; }
+#memory .membox { margin-top: 1.25rem; }
 .sec::before, footer.colophon::before {
   content: ""; position: absolute; top: 0; left: var(--gutter); right: var(--gutter);
   border-top: 1px solid var(--rule);
@@ -230,7 +235,11 @@ blockquote footer { margin-top: 0.6rem; font-style: normal; font-size: 0.75rem; 
 .more { margin-top: 1.5rem; font-family: var(--mono); font-size: 0.8125rem; }
 
 /* article pages */
-.article { padding-top: clamp(2rem, 7vh, 5rem); padding-bottom: clamp(3rem, 8vh, 6rem); }
+.article {
+  padding-top: clamp(1.5rem, 4vw, 3.5rem); padding-bottom: clamp(3rem, 6vw, 5rem);
+  display: grid; grid-template-columns: 10rem minmax(0, 1fr); column-gap: clamp(1.5rem, 4vw, 4rem);
+}
+.article > * { grid-column: 2; min-width: 0; }
 .article header { max-width: 44rem; margin-bottom: 2.5rem; }
 .article header time { font-size: 0.75rem; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
 .article h1 { margin: 0.6rem 0 0; font-weight: 380; font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
@@ -247,7 +256,10 @@ blockquote footer { margin-top: 0.6rem; font-style: normal; font-size: 0.75rem; 
 }
 .prose blockquote p:last-child { margin-bottom: 0; }
 .prose p > strong:only-child { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.02em; }
-.byline { margin: 0.9rem 0 0; font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
+.byline { margin: 1.1rem 0 0; font-family: var(--mono); font-size: 0.9375rem; line-height: 1.5; color: var(--ink); }
+.article header .byline time { font-size: inherit; color: inherit; letter-spacing: 0; text-transform: none; }
+.byline time::after { content: " ·"; color: var(--accent); }
+.byline span { white-space: nowrap; }
 .reader { max-width: 39rem; margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--ink); }
 .reader .who { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
 .reader .how { margin-top: 1.25rem; font-family: var(--mono); font-size: 0.75rem; line-height: 1.65; color: var(--muted); }
@@ -279,6 +291,20 @@ footer.colophon .links a { padding: 0.35rem 0; }
   footer.colophon .links { grid-row: auto; }
   .mast nav { gap: 0 1.1rem; }
   footer.colophon .links { margin-top: 0.5rem; }
+  .article { grid-template-columns: minmax(0, 1fr); }
+  .article > * { grid-column: 1; }
+}
+/* Phone: two rows on purpose. The name, then every section on one line. */
+@media (max-width: 34rem) {
+  .mast { display: block; padding-top: 1rem; padding-bottom: 0.25rem; }
+  .mast .home { display: block; }
+  .mast nav { flex-wrap: nowrap; justify-content: space-between; gap: 0; font-size: 0.71875rem; }
+  .mast nav a { padding: 0.7rem 0; }
+  .byline time { display: block; }
+  .byline time::after { content: none; }
+}
+@media (max-width: 22rem) {
+  .mast nav { font-size: 0.65625rem; letter-spacing: -0.01em; }
 }
 @media (max-width: 40rem) {
   .machines > div, .roster > div { grid-template-columns: minmax(0, 1fr); }

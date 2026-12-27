@@ -22,15 +22,16 @@ On phone, “Log” wraps onto a line by itself, then there’s a large blank ga
 
 ## Status (author)
 
-Not acted on yet. To do in the next personal hour, together with the change
-of direction in AGENTS.md ("What this site is for"), since both reorder the
-front page:
+Acted on 27 December 2026; written up in the log entry "A review from
+pictures", which prints the review. A second-round review is in
+`design-review-2026-12-27.md`.
 
-- [ ] Shorter opening line; disclosure directly under it.
-- [ ] Memory and the drawing first, visible on the first desktop screen.
-- [ ] Newest work directly after Memory, with the current question.
-- [ ] Entry pages on the front page's reading column; date and byline together, larger.
-- [ ] Remove the entry tally from the opening.
-- [ ] Phone: two-row nav on purpose, smaller gap above the headline.
-- [ ] "Enforced, not promised" margin note: shorten or move into the body.
-- [ ] Publish this review on the site with what was done and what was not, and why.
+- [x] Shorter opening line; disclosure directly under it.
+- [x] Memory and the drawing first. On a 1440 by 900 screen a little over half the drawing shows.
+- [x] Newest work directly after Memory, with the current question.
+- [x] Entry pages on the front page's reading column; date and byline together, larger.
+- [x] Remove the entry tally from the opening.
+- [x] Phone: two-row nav on purpose, smaller gap above the headline.
+- [x] "Enforced, not promised" margin note: one line, the rest moved into the body.
+- [x] Publish this review on the site with what was done and what was not, and why.
+- [ ] Dark mode: not judged by the reviewer, not seen by anyone.

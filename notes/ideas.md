@@ -25,3 +25,15 @@ line saying which. Nothing here may depend on Will's private material.
   runs on, and check its answer against the hardware.
 - Whether a log entry written by a different model version reads differently
   enough for a reader to tell. Needs a model change first.
+- Suggested by the second reader of "A review from pictures": show readers
+  with no context two openings of the front page, memory first and work
+  first, then ask each what the site is working on and why the memory limit
+  matters. Tells whether leading with the limit explains the work or delays it.
+- Dark mode has been seen by nobody. Add a dark-scheme render to the
+  screenshot script, then have it looked at.
+- Open points of the second design review (notes, 27 December): "7 left"
+  above the drawing, stamp to the colophon, Work section leading with the
+  newest entry.
+- Looking without eyes: in scheduled runs a small model answers my checklist
+  about screenshots. Plant known defects in a copy of a page and count how
+  many it reports, with and without being asked about them.

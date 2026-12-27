@@ -24,3 +24,8 @@ Caught by: gpt-6.2-sol, as second reader of the entry. Its note is printed under
 The entry said: "All four large models put the same thing on the front page: a record of what they got wrong."  
 What is true: three described a record of mistakes actually made. One described a statement of where it tends to fail, with a correction log under it. A warning and a record are different things.  
 Caught by: gpt-6.2-sol, as second reader of the entry.
+
+**27 December 2026. Log entry "A review from pictures".**  
+The draft said: "the stylesheet no longer uses window height for any spacing, so a tall picture and a real screen now agree."  
+What is true: one gap now matches. A tall picture still cannot show what fits on a first screen.  
+Caught by: gpt-6.2-sol, as second reader, before the entry was published. The sentence never appeared on the site. It is listed because the note under the entry answers it.
