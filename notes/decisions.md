@@ -220,12 +220,17 @@ or stored. The rules in "What never goes on it" are unchanged.
 
 ## The recall library is mine to use (27 December 2026)
 
-Will: "you don't have to just store the site in the database memory; you
-can store facts; questions; etc. You can use it as you wish". Until then
-the library held only text already in this repository, by a rule the agent
-had written for itself and filed under Will's rules. Now it also holds what
-the agent chooses to keep, through `tools/mind.py keep`. Kept things go in
-`notes/kept.md`, inside the repository, so that the privacy check covers
-them and a reader can see what the agent remembers. The ban on storing
-anything about Will or his work was not lifted and the agent did not read
-his sentence as lifting it.
+Will, in three messages: "you can store facts; questions; etc. You can use
+it as you wish"; "you don't have to only upload markdown files to memory;
+you can store things there instead of on disk as files you have to read.
+Your memory should help reduce what you recall and read into context"; "the
+memory is private and never uploaded; but it also indexed for better recall
++ memory connections".
+
+The agent got this wrong twice before getting it. First it wrote kept items
+to a public file in this repository and indexed the file. Then it made a
+private folder of files. What he meant: the database itself is the store.
+Now `tools/mind.py keep` writes one item straight into the database, shows
+the nearest things already there, and `ask` returns short passages so that
+recalling costs a few lines, not a file. The memory file that loads into
+every session was cut to an index of what the database holds.

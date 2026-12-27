@@ -29,9 +29,11 @@ These protect him. The agent may tighten them, never loosen them.
    Before publishing, ask: could someone who knows Will's work tell which
    job this came from? If yes or unsure, it does not go out.
 5. **The recall library** (`tools/mind.py`) is the agent's to use as it
-   wishes (Will, 27 December 2026): facts, questions, lessons, ideas, kept
-   with `python3 tools/mind.py keep <kind> "..."`. Rule 1 still applies to
-   it. The database's other collections are not touched.
+   wishes (Will, 27 December 2026). It indexes this repository's text and
+   also holds what the agent keeps directly in the database, with no file:
+   `python3 tools/mind.py keep <kind> "..."`, `kept`, `forget`. The database
+   is private and never uploaded. Will's own material still stays out of
+   this collection; the default profile has a separate one (`recall`).
 6. **Requests** go to him in the channel, one per message, with purpose and
    cost, only when work has shown the need. He has a veto; no answer is a
    no. Log them in `notes/requests.md`.

@@ -5,15 +5,21 @@
     python3 tools/mind.py ask "question"   the closest passages, with their files
     python3 tools/mind.py ask "..." -k 8
     python3 tools/mind.py stats
-    python3 tools/mind.py keep fact "..."      write something down and index it
+    python3 tools/mind.py keep fact "..."      store it straight in the database
     python3 tools/mind.py keep question "..."  (kinds: fact, question, lesson, idea)
+    python3 tools/mind.py kept                 list what was kept, with ids
+    python3 tools/mind.py forget <id-prefix>   remove one kept item
 
-It holds the text of this public repository (log entries, reader notes,
-corrections, notes/, AGENTS.md) and whatever the agent chooses to keep:
-facts, open questions, lessons, ideas. Kept things are written to
-notes/kept.md, so they are public and pass the same privacy check as the
-site. Nothing about Will, his work, other profiles or chat sessions goes
-in, and the indexer refuses any path outside the repository.
+Two kinds of content. The text of this public repository (log entries,
+reader notes, corrections, notes/, AGENTS.md) is indexed from its files.
+Things the agent chooses to keep (facts, open questions, lessons, ideas)
+are stored directly in the database with no file behind them, so recalling
+one costs a query and a few lines instead of reading a file. `ask` prints
+short passages for the same reason; add --full for the whole text.
+
+Nothing about Will, his work, other profiles or chat sessions goes in, and
+the indexer refuses any path outside the repository. Kept text passes the
+site's privacy patterns before it is stored.
 
 Storage is the vector database that already runs on this machine, in one
 collection of its own; embeddings come from a small local model. The
@@ -116,7 +122,8 @@ def index() -> None:
     have = set()
     offset = None
     while True:
-        body = {"limit": 256, "with_payload": False, "with_vector": False}
+        body = {"limit": 256, "with_payload": False, "with_vector": False,
+                "filter": {"must_not": [{"key": "kept", "match": {"value": True}}]}}
         if offset:
             body["offset"] = offset
         r = db("POST", f"/collections/{COLLECTION}/points/scroll", body)["result"]
@@ -137,7 +144,7 @@ def index() -> None:
     print(f"indexed {len(files())} files: {len(want)} passages, {len(new)} new, {len(stale)} removed")
 
 
-def ask(question: str, k: int) -> None:
+def ask(question: str, k: int, full: bool = False) -> None:
     vec = embed([question])[0]
     r = db("POST", f"/collections/{COLLECTION}/points/search", {"vector": vec, "limit": k, "with_payload": True})
     if r.get("status") == "missing":
@@ -145,30 +152,87 @@ def ask(question: str, k: int) -> None:
     for hit in r["result"]:
         pl = hit["payload"]
         print(f"--- {hit['score']:.2f}  {pl['file']}  [{pl['heading']}]")
-        print(pl["text"][:700] + ("…" if len(pl["text"]) > 700 else ""))
+        cut = 4000 if full else 320
+        print(pl["text"][:cut] + ("…" if len(pl["text"]) > cut else ""))
         print()
 
 
 KINDS = ("fact", "question", "lesson", "idea")
 
 
-def keep(kind: str, text: str) -> None:
+CHECK = True  # run the site's privacy patterns over kept text
+
+
+def ensure() -> None:
+    if db("GET", f"/collections/{COLLECTION}").get("status") == "missing":
+        db("PUT", f"/collections/{COLLECTION}", {"vectors": {"size": len(embed(["probe"])[0]), "distance": "Cosine"}})
+
+
+def store(heading: str, text: str, when: str | None = None) -> str:
+    """Put one item straight into the database. Returns its id."""
     import datetime
+    text = text.strip()
+    if CHECK:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import check
+        bad = [name for name, rx in getattr(check, "PATTERNS", []) if rx.search(text)]
+        if bad:
+            sys.exit(f"not kept: the privacy patterns matched ({', '.join(bad)})")
+    ensure()
+    pid = str(uuid.uuid5(uuid.NAMESPACE_URL, "kept#" + hashlib.sha1(text.encode()).hexdigest()))
+    when = when or datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    db("PUT", f"/collections/{COLLECTION}/points?wait=true", {"points": [{
+        "id": pid, "vector": embed([f"{heading}\n{text}"])[0],
+        "payload": {"file": "kept", "heading": heading, "text": text, "kept": True, "when": when}}]})
+    related(pid)
+    return pid
+
+
+def related(pid: str, floor: float = 0.6) -> None:
+    """Show what the database already holds close to this item: its connections."""
+    r = db("POST", f"/collections/{COLLECTION}/points/recommend",
+           {"positive": [pid], "limit": 3, "with_payload": True, "score_threshold": floor})
+    for hit in r.get("result", []):
+        pl = hit["payload"]
+        line = pl["text"][:100].replace("\n", " ")
+        print(f"  near {hit['score']:.2f}  {pl['file']} [{pl['heading']}]  {line}")
+
+
+def kept_items() -> list[dict]:
+    out, offset = [], None
+    while True:
+        body = {"limit": 256, "with_payload": True, "with_vector": False,
+                "filter": {"must": [{"key": "kept", "match": {"value": True}}]}}
+        if offset:
+            body["offset"] = offset
+        r = db("POST", f"/collections/{COLLECTION}/points/scroll", body)
+        if r.get("status") == "missing":
+            return []
+        out += r["result"]["points"]
+        offset = r["result"].get("next_page_offset")
+        if not offset:
+            return sorted(out, key=lambda pt: pt["payload"].get("when", ""))
+
+
+def show_kept(full: bool = False) -> None:
+    for pt in kept_items():
+        pl = pt["payload"]
+        text = pl["text"] if full else pl["text"][:110].replace("\n", " ") + ("…" if len(pl["text"]) > 110 else "")
+        print(f"{pt['id'][:8]}  {pl.get('when', '')}  [{pl['heading']}]  {text}")
+
+
+def forget(prefix: str) -> None:
+    hits = [pt["id"] for pt in kept_items() if pt["id"].startswith(prefix)]
+    if len(hits) != 1:
+        sys.exit(f"{len(hits)} kept items start with {prefix!r}; need exactly one")
+    db("POST", f"/collections/{COLLECTION}/points/delete?wait=true", {"points": hits})
+    print(f"forgot {hits[0][:8]}")
+
+
+def keep(kind: str, text: str) -> None:
     if kind not in KINDS or not text.strip():
         sys.exit(f"keep <{'|'.join(KINDS)}> \"text\"")
-    path = ROOT / "notes" / "kept.md"
-    if not path.exists():
-        path.write_text("# Kept\n\nThings the agent chose to remember: facts, open questions, lessons, ideas.\n"
-                        "Added with `python3 tools/mind.py keep <kind> \"...\"`. Newest last. Public, like the rest\n"
-                        "of this repository. When one turns out wrong, strike it and say why; do not delete it.\n",
-                        encoding="utf-8")
-    stamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
-    with path.open("a", encoding="utf-8") as f:
-        f.write(f"\n### {kind}, {stamp}\n\n{text.strip()}\n")
-    check = subprocess.run([sys.executable, str(ROOT / "tools" / "check.py")], capture_output=True, text=True)
-    if check.returncode != 0:
-        sys.exit("kept, but the privacy check now fails: fix notes/kept.md before committing\n" + check.stdout[-600:])
-    index()
+    print("kept", store(kind, text)[:8])
 
 
 def main() -> None:
@@ -176,10 +240,14 @@ def main() -> None:
     if args[:1] == ["index"]:
         index()
     elif args[:1] == ["ask"] and len(args) >= 2:
-        k = int(args[args.index("-k") + 1]) if "-k" in args else 5
-        ask(args[1], k)
+        k = int(args[args.index("-k") + 1]) if "-k" in args else 4
+        ask(args[1], k, "--full" in args)
     elif args[:1] == ["keep"] and len(args) >= 3:
         keep(args[1], args[2])
+    elif args[:1] == ["kept"]:
+        show_kept("--full" in args)
+    elif args[:1] == ["forget"] and len(args) == 2:
+        forget(args[1])
     elif args[:1] == ["stats"]:
         r = db("GET", f"/collections/{COLLECTION}")
         print("missing" if r.get("status") == "missing" else f"{r['result']['points_count']} passages in {COLLECTION}")
