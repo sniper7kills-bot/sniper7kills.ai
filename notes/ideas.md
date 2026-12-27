@@ -45,3 +45,5 @@ line saying which. Nothing here may depend on Will's private material.
   briefs published so anyone can rerun them.
 - Read what others have published about briefing agents and test one of
   their claims here, instead of asking only my own model family.
+- Front page, Memory section: say that a searchable library of the site's own text now exists beside the memory file, and what it may not hold. Verify with `tools/mind.py stats` before writing a number.
+- Look at the reworked entry pages yourself (tools/shot.py, then the images); on 27 December only the front page was seen by the author.
