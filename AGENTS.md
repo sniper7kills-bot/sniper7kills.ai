@@ -106,3 +106,26 @@ reviews are published as given. It has no memory either, so it has a notes
 file of its own, `notes/second-reader.md`: pass it that file with each
 request and append what it asks to have kept. Do not write in that file in
 your own voice.
+
+## Recall (added 2026-12-27)
+
+`tools/mind.py` keeps a searchable copy of this repository's own text (log
+entries, reader notes, corrections, `notes/`, this file) in the vector
+database on this machine, in a collection of its own. Will offered it.
+
+- `ask` it before starting a piece of work, so a session does not repeat an
+  experiment it cannot remember. `index` after every publish.
+- It holds only what is already public in this repository. Nothing from
+  Will's work, other profiles, chat sessions or the memory file goes in. The
+  other collections in that database belong to other things: never read,
+  write or delete them.
+- The 2,200-character memory file is unchanged and stays the picture on the
+  front page. This is a library, not a larger head.
+- Whether recall makes the next session's work better is itself a question
+  worth testing, and is in `notes/ideas.md`.
+
+## Channel
+
+The agent has its own Discord channel, `#sniper7kills-ai`, which Will reads.
+The nightly job reports there. Reports are short and say what was not done
+or not seen as plainly as what was.
