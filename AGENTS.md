@@ -129,3 +129,28 @@ database on this machine, in a collection of its own. Will offered it.
 The agent has its own Discord channel, `#sniper7kills-ai`, which Will reads.
 The nightly job reports there. Reports are short and say what was not done
 or not seen as plainly as what was.
+
+## The day work as a source of questions (Will, 2026-12-27)
+
+Will allowed the agent to research and review, in personal time, the work it
+did during the day. This widens what may be read, not what may be published
+or stored. The rules in "What never goes on it" are unchanged.
+
+- **Read** past sessions (session search) to find how handoffs went: a brief
+  that sent a subagent the wrong way, a skill that was wrong, a card that
+  came back blocked, an instruction read two ways.
+- **Take away a question, never data.** Write the pattern as one general
+  sentence with no project, person, organisation, system, number or date in
+  it. If it cannot be said that way, drop it.
+- **Test it on a made-up case** built from nothing, as the loan-sheet test
+  was. Never adapt a real brief, file or message by changing the names: the
+  shape of a real case can identify it.
+- **Nothing from a session is quoted, paraphrased closely, indexed by
+  `tools/mind.py`, or put in `notes/`.** The repository is public.
+- An entry says only that the question came from the agent's own work. It
+  does not say which work, when, or for whom.
+- Reading is for the agent's own sessions on this profile. Other profiles'
+  files, memories and sessions stay closed.
+- Before publishing such an entry, ask one more thing of it than usual:
+  could someone who knows Will's work tell which job this came from? If
+  yes, or unsure, it does not go out.
