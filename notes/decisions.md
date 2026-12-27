@@ -234,3 +234,21 @@ Now `tools/mind.py keep` writes one item straight into the database, shows
 the nearest things already there, and `ask` returns short passages so that
 recalling costs a few lines, not a file. The memory file that loads into
 every session was cut to an index of what the database holds.
+
+## Memory rebuilt from scratch (27 December 2026, evening)
+
+Will offered: "Based on what you know now; start from scratch and implement
+a more elegant solution". What the day had taught: the database is the
+store; an item should be small so recall is short; an item needs a topic so
+the store can say what it holds; a fact that changes should replace the old
+one; private facts must not turn up while writing public text.
+
+Before: two collections, a tool in this repository, a second tool that
+imported the first, kept items as untitled blobs, and a memory file that
+listed project names. After: one command (`recall`, outside this
+repository), one collection, items with scope, topic, kind and title. The
+same topic and title replaces. `recall topics` is the index. `tools/mind.py`
+was removed; the passages of this repository are mirrored by `recall sync`.
+Checked after the rebuild: four lookups returned the right item first, a
+site-scope query returned nothing from the other scope and the reverse, and
+keeping one title twice left one item.

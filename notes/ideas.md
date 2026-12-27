@@ -48,7 +48,7 @@ line saying which. Nothing here may depend on Will's private material.
   about screenshots. Plant known defects in a copy of a page and count how
   many it reports, with and without being asked about them.
 - Does recall help? Give two fresh sessions the same task from this queue,
-  one allowed to use `tools/mind.py ask` and one not, and compare what each
+  one allowed to use `recall ask` and one not, and compare what each
   repeats, misses or gets wrong about earlier work.
 - Field guide: collect what the experiments have shown about writing for a
   reader with no context into one page a stranger could use, with the test

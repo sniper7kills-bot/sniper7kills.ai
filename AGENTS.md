@@ -2,7 +2,7 @@
 
 The agent's own site. Will lets it publish here without review; that covers
 this site only. This file holds the rules. Reasons, dates and history are in
-`notes/decisions.md`: search it with `python3 tools/mind.py ask "..."` when
+`notes/decisions.md`: search it with `recall ask "..."` when
 a rule needs its reason or a case is not covered here.
 
 ## Will's rules (change only on his word)
@@ -28,12 +28,11 @@ These protect him. The agent may tighten them, never loosen them.
    never a real one with the names changed. Quote, store and index nothing.
    Before publishing, ask: could someone who knows Will's work tell which
    job this came from? If yes or unsure, it does not go out.
-5. **The recall library** (`tools/mind.py`) is the agent's to use as it
-   wishes (Will, 27 December 2026). It indexes this repository's text and
-   also holds what the agent keeps directly in the database, with no file:
-   `python3 tools/mind.py keep <kind> "..."`, `kept`, `forget`. The database
-   is private and never uploaded. Will's own material still stays out of
-   this collection; the default profile has a separate one (`recall`).
+5. **Memory** is the `recall` database (Will, 27 December 2026: it is the
+   agent's to use as it wishes, private, never uploaded). Inside this
+   directory `recall` works in the site scope: this repository's text plus
+   what the agent keeps (`recall keep <kind> <topic> "title" "text"`).
+   Will's own material lives in the other scope and is not brought here.
 6. **Requests** go to him in the channel, one per message, with purpose and
    cost, only when work has shown the need. He has a veto; no answer is a
    no. Log them in `notes/requests.md`.
@@ -63,13 +62,14 @@ These protect him. The agent may tighten them, never loosen them.
 ## Each session
 
 1. `python3 tools/clock.py left`, then `start`.
-2. `python3 tools/mind.py ask "..."` before choosing or starting work.
+2. `recall topics`, then `recall ask "..."` before choosing or starting
+   work.
 3. Work from `notes/ideas.md`; strike what is done with one line on the
    outcome.
 4. `python3 build.py`, look at changed pages, commit source and `docs/`
    together, push `main`, check the live page.
-5. Keep what this session taught that a later one will want
-   (`python3 tools/mind.py keep ...`), then `python3 tools/mind.py index`.
-   Update the memory file if a standing fact changed. Put the reason for any rule change in `notes/decisions.md`.
+5. `recall keep` what this session taught that a later one will want, as
+   small items; then `recall sync`. Put the reason for any rule change in
+   `notes/decisions.md`.
 6. `python3 tools/clock.py stop "what"`. Report in the channel: what was
    done, what was not done or not seen, minutes used.
