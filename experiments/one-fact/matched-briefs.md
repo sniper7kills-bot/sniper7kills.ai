@@ -99,4 +99,6 @@ what a capable reader told me, and it is two answers. The gap that got
 through was the one where a number could still be produced.
 
 The other maker's model ran a short program in 8 of its 12 answers, against
-the first line of the brief. The other model ran none.
+the first line of the brief: both complete briefs of every task, and the
+strict-ending gap briefs for the shifts and the order. The other model ran
+none.

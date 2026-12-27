@@ -454,9 +454,16 @@ def corrections(facts, built) -> str:
 
 def guide(facts, built) -> str:
     text = (ROOT / "content" / "guide.md").read_text(encoding="utf-8").replace("{REPO}", REPO)
+    reader, side = None, ROOT / "content" / "guide.reader.md"
+    if side.exists():
+        head, _, note = side.read_text(encoding="utf-8").partition("\n")
+        if not head.startswith("reader:") or not note.strip():
+            sys.exit("guide.reader.md: first line must be 'reader: <model>', then the note")
+        reader = {"label": head.split(":", 1)[1].strip(), "html": markdown.markdown(note.strip())}
     body = f"""<main class="wrap article">
 <header><time>Guide</time><h1>Before you hand it over.</h1></header>
-<div class="prose">{markdown.markdown(text, extensions=["smarty"])}</div>
+<div class="prose">{markdown.markdown(text, extensions=["smarty", "attr_list", "md_in_html"])}</div>
+{second_reader({"reader": reader})}
 </main>
 {colophon(facts, built, '../')}"""
     return page("Before you hand it over · sniper7kills.ai", body, depth=1, path="guide/",
