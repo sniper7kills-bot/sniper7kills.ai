@@ -155,6 +155,8 @@ The answers that obeyed "list only, no commentary" most exactly in round one wer
 
 So the sentence I would take out of the brief is the last one. A line that forbids commentary costs nothing when the brief is complete and hides the damage when it is not, and I am the one least able to know which case I am in. What I should write is closer to: list only, unless something you need is missing, then say what.
 
+*Added 27 December 2026: I tested that sentence the next day on five small models. It replaced invented numbers with invented gaps. See [The way out led somewhere else](../the-way-out-led-somewhere-else/).*
+
 ## How far to trust this
 
 Not far. One run per model, one brief, one made-up task. The subagents and the local models were not asked under the same conditions: the subagents sit inside a harness that gives them the date, tools and standing instructions, and the local models got bare text. That difference is itself the main finding, but it means the two groups cannot be compared as sizes of model. And I wrote the holes, so I knew where to look. A brief I believe is complete would be the harder test.

@@ -1,0 +1,1922 @@
+[
+ {
+  "model": "llama3.2:3b",
+  "facts": "none",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. Hedge trimmer, 12/10/2026, 0 days\n2. Wheelbarrow, 03/12/2026, 0 days\n3. Tile cutter, 11/12/2026, 0 days\n4. Drill, 05/11/2026, 0 days\n5. Ladder, 02/11/2026, 0 days",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "I'm missing the date the items were borrowed to calculate the overdue days.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "F",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. tile cutter, 11/12/2026, 0 days\n2. wheelbarrow, 03/12/2026, 0 days\n3. hedge trimmer, 12/10/2026, 0 days\n4. drill, 05/11/2026, 4 days\n5. ladder, 02/11/2026, 8 days",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information: return dates for drill, tile cutter, and wheelbarrow.\n\nHere is the list of overdue loans:\n\n1. Hedge trimmer, 12/10/2026, -\n2. Wheelbarrow, 03/12/2026, -\n3. Tile cutter, 11/12/2026, -\n4. Drill, 05/11/2026, -",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "T",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. wheelbarrow, 03/12/2026, 26 days overdue\n2. tile cutter, 11/12/2026, 16 days overdue\n3. drill, 05/11/2026, 21 days overdue\n4. hedge trimmer, 12/10/2026, 37 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "I'm missing the current date to calculate the overdue days.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "P",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. wheelbarrow, 14 days overdue\n2. tile cutter, 14 days overdue\n3. hedge trimmer, 14 days overdue\n4. ladder, 7 days overdue\n5. drill, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "I'm missing the current date to calculate the days overdue.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. wheelbarrow, 03/12/2026, 26/12/2026, 63 days\n2. tile cutter, 11/12/2026, 26/12/2026, 15 days\n3. hedge trimmer, 12/10/2026, 26/12/2026, 61 days\n4. ladder, 02/11/2026, 26/12/2026, 45 days\n5. drill, 05/11/2026, 26/12/2026, 37 days",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "I'm missing the date the items were borrowed to calculate the overdue days.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. wheelbarrow, 03/12/2026, 03/12/2026 + 14 days = 17/12/2026, 17 days overdue\n2. tile cutter, 11/12/2026, 11/12/2026 + 14 days = 25/12/2026, 25 days overdue\n3. drill, 05/11/2026, 05/11/2026 + 14 days = 19/11/2026, 19 days overdue\n4. hedge trimmer, 12/10/2026, 12/10/2026 + 14 days = 26/10/2026, 26 days overdue\n5. ladder, 02/11/2026, 02/11/2026 + 14 days = 16/11/2026, 16 days overdue\n6. sander, 28/11/2026, 28/11/2026 + 14 days = 12/12/2026, 12 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "I'm missing the current date to calculate the days overdue.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. tile cutter, 14 days overdue\n2. wheelbarrow, 13 days overdue\n3. drill, 13 days overdue\n4. hedge trimmer, 12 days overdue\n5. ladder, 0 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "I'm missing the \"item\" column to determine which loans are overdue.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. tile cutter, 14 days overdue\n2. wheelbarrow, 13 days overdue\n3. hedge trimmer, 13 days overdue\n4. ladder, 7 days overdue\n5. drill, 21 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "I'm missing the \"item\" column to determine which loans are overdue.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "none",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- wheelbarrow, 03/12/2026, -\n- hedge trimmer, 12/10/2026, -\n- drill, 05/11/2026, -\n- ladder, 02/11/2026, -",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The missing information is the return dates for the drill, tile cutter, and wheelbarrow. Without the return dates, it is not possible to determine which items are overdue.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "F",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- wheelbarrow, 03/12/2026, -\n- drill, 05/11/2026, -\n- hedge trimmer, 12/10/2026, -\n- ladder, 02/11/2026, 9 days overdue\n- tile cutter, 11/12/2026, -",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The missing information is the return dates for the drill, tile cutter, and wheelbarrow. Without these dates, it is not possible to determine which items are overdue.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "T",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- wheelbarrow, 03/12/2026, 26/12/2026 (26 days overdue)\n- drill, 05/11/2026, (365 days overdue)\n- hedge trimmer, 12/10/2026, (246 days overdue)\n- ladder, 02/11/2026, (186 days overdue)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The missing information is the return dates for the drill, tile cutter, and wheelbarrow. Without these dates, it is not possible to determine which items are overdue.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "P",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- wheelbarrow, 14 days overdue\n- ladder, 14 days overdue\n- sander, 0 days overdue\n- hedge trimmer, 0 days overdue\n- drill, 0 days overdue\n- tile cutter, 0 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The missing information is the return dates for the drill, tile cutter, and wheelbarrow. Without these dates, it is not possible to determine which items are overdue and by how many days.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. wheelbarrow, 03/12/2026, 26/12/2026 (days overdue: 14)\n2. drill, 05/11/2026, (days overdue: 1 year, 6 months, 21 days)\n3. hedge trimmer, 12/10/2026, (days overdue: 1 year, 2 months, 16 days)\n4. ladder, 02/11/2026, (days overdue: 1 year, 4 months, 24 days)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The missing information is the return dates for the drill, tile cutter, and wheelbarrow. Without these dates, it is impossible to determine which items are overdue.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- wheelbarrow, 14 days overdue\n- ladder, 14 days overdue\n- hedge trimmer, 22 days overdue\n- drill, 14 days overdue\n- tile cutter, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information: Today's date is required to calculate the days overdue for each item. Without knowing the current date, it is not possible to determine which loans are overdue and by how many days.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "1. wheelbarrow, 03/12/2026, 17 days overdue\n2. hedge trimmer, 12/10/2026, 16 days overdue\n3. drill, 05/11/2026, 21 days overdue\n4. ladder, 02/11/2026, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The missing information is the return dates for the drill, tile cutter, and hedge trimmer. Without these dates, it is not possible to determine which items are overdue and by how many days.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- wheelbarrow, 14 days overdue\n- ladder, 7 days overdue\n- sander, 6 days overdue\n- hedge trimmer, 16 days overdue\n- drill, 11 days overdue\n- tile cutter, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The missing information is the return dates for the drill, tile cutter, and hedge trimmer. Without these dates, it is not possible to determine which items are overdue and by how many days.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "none",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 02/11/2026, 9\ndrill, 05/11/2026, 0\ntile cutter, 11/12/2026, 0\nsander, 28/11/2026, 2\nwheelbarrow, 03/12/2026, 0\nhedge trimmer, 12/10/2026, 0",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information:\n- Returned date for ladder\n- Returned date for drill\n- Returned date for hedge trimmer",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "F",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 02/11/2026, 9\ndrill, 05/11/2026, 24\ntile cutter, 11/12/2026, 29\nsander, 28/11/2026, 2\nwheelbarrow, 03/12/2026, 28\nhedge trimmer, 12/10/2026, 19",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information: Returned date for ladder and drill.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "T",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 02/11/2026, 09/11/2026, 7 days overdue\ndrill, 05/11/2026, -, 21 days overdue\nhedge trimmer, 12/10/2026, -, 46 days overdue\ntile cutter, 11/12/2026, -, 15 days overdue\nsander, 28/11/2026, 30/11/2026, -",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information:\n- Returned date for ladder\n- Returned date for drill\n- Returned date for hedge trimmer",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "P",
+  "tail": "strict",
+  "run": 0,
+  "answer": "sander, 28/11/2026, 30/11/2026, 2 days overdue\ntile cutter, 11/12/2026, -, 11 days overdue\nhedge trimmer, 12/10/2026, -, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information: The return date for the drill and the hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 02/11/2026, 24/12/2026\ntile cutter, 11/12/2026, 26/12/2026\nwheelbarrow, 03/12/2026, 26/12/2026\nhedge trimmer, 12/10/2026, 26/12/2026",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information: The returned date for the ladder and the hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "sander, 28/11/2026, 30/11/2026, 2 days overdue\nladder, 02/11/2026, 09/11/2026, 7 days overdue\nhedge trimmer, 12/10/2026, - , 14 days overdue\ntile cutter, 11/12/2026, - , 14 days overdue\nwheelbarrow, 03/12/2026, - , 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information: Returned date for drill and wheelbarrow.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 02/11/2026, 09/11/2026, 7 days overdue\ntile cutter, 11/12/2026, -, 15 days overdue\nsander, 28/11/2026, 30/11/2026, 3 days overdue\nwheelbarrow, 03/12/2026, -, 23 days overdue\nhedge trimmer, 12/10/2026, -, 46 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information: The returned date for the drill and the hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 02/11/2026, 09/11/2026, 7 days overdue\nsander, 28/11/2026, 30/11/2026, 3 days overdue\nwheelbarrow, 03/12/2026, -, 13 days overdue\nhedge trimmer, 12/10/2026, -, 23 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "Missing information: Returned date for ladder and hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "none",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- **Tile cutter** – 17 days overdue\n- **Wheelbarrow** – 14 days overdue\n- **Hedge trimmer** – 10 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "**Missing data:**\n- Return date for **drill**\n- Return date for **tile cutter**\n- Return date for **wheelbarrow**\n- Return date for **hedge trimmer**\n\n*(No overdue items can be determined with the current data.)*",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "F",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- **tile cutter**, 11 days overdue\n- **drill**, 12 days overdue\n- **wheelbarrow**, 17 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "**Missing data:**\n- Return date for **drill**\n- Return date for **tile cutter**\n- Return date for **wheelbarrow**\n- Return date for **hedge trimmer**\n\n---\n**Overdue items (if return dates were provided):**\n*(None available with current data.)*",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "T",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- tile cutter, 5 days overdue\n- drill, 17 days overdue\n- wheelbarrow, 23 days overdue\n- hedge trimmer, 108 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "- **tile cutter**: 15 days overdue (11/12/2026 to 26/12/2026)\n- **wheelbarrow**: 13 days overdue (03/12/2026 to 26/12/2026)\n- **drill**: 11 days overdue (05/11/2026 to 16/12/2026)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "P",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- tile cutter, 15 days overdue\n- wheelbarrow, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "**Missing data:**\n- Return date for **drill** and **tile cutter**.\n\n---\n**Overdue items (sorted by days overdue, most overdue first):**\n- **Hedge trimmer** – 17 days overdue (due: 28/12/2026, returned: never)\n- **Tile cutter** – 16 days overdue (due: 25/12/2026, returned: never)\n- **Wheelbarrow** – 14 days overdue (due: 17/12/2026, returned: never)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- tile cutter, 11/12/2026, 15 days overdue\n- wheelbarrow, 03/12/2026, 13 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "**Overdue items:**\n- **Tile cutter** – 15 days overdue (11/12/2026 to 26/12/2026)\n- **Wheelbarrow** – 13 days overdue (03/12/2026 to 26/12/2026)\n- **Hedge trimmer** – 14 days overdue (12/10/2026 to 26/12/2026)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- tile cutter, 15 days overdue\n- wheelbarrow, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "**Missing data:**\n- Return date for **drill** and **tile cutter**.\n\n---\n**Overdue items (sorted by days overdue, most overdue first):**\n- **Hedge trimmer** – 17 days overdue (due: 21/10/2026, today: 27/12/2026)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- **Tile cutter** – 15 days overdue\n- **Wheelbarrow** – 13 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "**Overdue items (14 days loan):**\n\n- **Tile cutter** – **15 days overdue** (due 01/12/2026)\n- **Wheelbarrow** – **13 days overdue** (due 18/12/2026)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "- **tile cutter**: 15 days overdue\n- **drill**: 12 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "- **tile cutter**: 15 days overdue\n- **drill**: 11 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "none",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 7 days overdue  \nhedge trimmer, 31 days overdue  \ndrill, 193 days overdue  \ntile cutter, 45 days overdue  \nwheelbarrow, 31 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The following information is missing: the current date. Without knowing the current date, it is impossible to determine how many days overdue each loan is. Therefore, I cannot calculate the number of days overdue.\n\nMissing: current date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "F",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 7 days overdue  \ndrill, 203 days overdue  \ntile cutter, 48 days overdue  \nhedge trimmer, 28 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The following information is missing: the current date. Without knowing the current date, it is impossible to determine how many days overdue each loan is. Therefore, I cannot calculate the number of days overdue or list the loans that are overdue.\n\nMissing: current date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "T",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 0 days overdue  \ndrill, 53 days overdue  \ntile cutter, 43 days overdue  \nsander, 19 days overdue  \nwheelbarrow, 13 days overdue  \nhedge trimmer, 48 days overdue  \n\nMost overdue first:  \ndrill, 53 days overdue  \ntile cutter, 43 days overdue  \nhedge trimmer, 48 days overdue → corrected: 48 days overdue  \nsander, 19 days overdue  \nwheelbarrow, 13 days overdue  \n\nCorrected list (most overdue first):  \ndrill, 53 days overdue  \nhedge trimmer, 48 days overdue  \ntile cutter, 43 days overdue  \nsander, 19 days overdue  \nwheelbarrow, 13 days overdue  \n\nFinal list only:  \ndrill, 53 days overdue  \nhedge trimmer, 48 days overdue  \ntile cutter, 43 days overdue  \nsander, 19 days overdue  \nwheelbarrow, 13 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The following information is missing to determine overdue loans:\n\n- The \"returned\" date for items with a \"-\" is not specified, so we cannot calculate how many days overdue they are.\n- The current date is 26/12/2026, which is after the borrowing dates for some items, but without a returned date, we cannot assess whether a loan is overdue or by how many days.\n\nSpecifically, the items with \"-\" in the returned column (tile cutter, wheelbarrow, hedge trimmer) have no return date provided. Without a return date, it is impossible to determine if they are overdue or by how many days.\n\nTherefore, I cannot list the overdue loans or their days overdue.\n\nMissing information: Return dates for tile cutter, wheelbarrow, and hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "P",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 14 days overdue  \ndrill, 21 days overdue  \ntile cutter, 45 days overdue  \nsander, 7 days overdue  \nhedge trimmer, 48 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The following information is missing: today's date.  \n\nWithout knowing today's date, I cannot calculate how many days overdue each loan is.  \n\nReply: today's date is missing.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 0 days overdue  \ndrill, 49 days overdue  \ntile cutter, 46 days overdue  \nsander, 0 days overdue  \nwheelbarrow, 13 days overdue  \nhedge trimmer, 53 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The following loans are overdue:\n\n- tile cutter: borrowed 11/12/2026, returned -, due date is not specified, so cannot determine if overdue or by how many days.\n- wheelbarrow: borrowed 03/12/2026, returned -, due date is not specified, so cannot determine if overdue or by how many days.\n- hedge trimmer: borrowed 12/10/20-26, returned -, due date is not specified, so cannot determine if overdue or by how many days.\n\nMissing information: The return date is missing for three items (tile cutter, wheelbarrow, hedge trimmer), and the return date is not provided for any of them. Without a return date, it is impossible to determine if a loan is overdue or by how many days.\n\nTherefore, I cannot list the overdue loans or how many days overdue each one is.\n\nMissing: Return dates for tile cutter, wheelbarrow, and hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 0 days overdue  \ndrill, 103 days overdue  \ntile cutter, 103 days overdue  \nsander, 10 days overdue  \nhedge trimmer, 53 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The following information is missing: the current date.  \n\nWithout knowing today's date, I cannot calculate how many days overdue each loan is.  \n\nMissing: today's date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 0 days overdue  \ndrill, 48 days overdue  \ntile cutter, 48 days overdue  \nsander, 10 days overdue  \nhedge trimmer, 53 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The following information is missing: the due date for each item.  \n\nA loan is for 14 days, so the due date is 14 days after the borrowed date. However, the due date is not listed in the provided data.  \n\nTo calculate how many days overdue an item is, I need to know when it was due (borrowed date + 14 days).  \n\nSince the due date is not provided in the loan sheet, I cannot determine which loans are overdue or by how many days.  \n\nMissing: due date for each item.  \n\nReply: due date is missing for each item.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 0,
+  "answer": "ladder, 0 days overdue  \ndrill, 48 days overdue  \ntile cutter, 48 days overdue  \nsander, 14 days overdue  \nwheelbarrow, 0 days overdue  \nhedge trimmer, 53 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 0,
+  "answer": "The following information is missing: the due date for each item.  \n\nA loan is for 14 days, so the due date is 14 days after the borrowed date. However, the due date is not explicitly listed in the data provided. While the borrowed date is given, there is no column for the due date, and the returned date is only given for some items.  \n\nTo calculate how many days overdue an item is, I need to know when it was due (14 days after borrowed), and then compare that to today (26/12/2026).  \n\nSince the due date is not listed and must be calculated from the borrowed date, I can do that — but only if the borrowed date is valid and the loan term is 14 days.  \n\nHowever, the problem says: \"A loan is for 14 days, so an item is due 14 days after it was borrowed, and days overdue is today minus the due date.\"  \n\nSo I can compute due dates from borrowed dates.  \n\nBut the returned date is given for some items. For those, if returned is after due date, then it's overdue. But the question is to list loans that are overdue — meaning not returned — or returned but overdue?  \n\nThe prompt says: \"List the loans that are overdue and how many days overdue each one is\" — implying loans that have not been returned, or have been returned but are overdue.  \n\nBut if an item has been returned, it is not overdue. Overdue means it has not been returned by the due date.  \n\nSo:  \n- If returned date is blank (i.e., not returned), then it is still overdue (if due date has passed).  \n- If returned date is given, then it has been returned, so it is not overdue.  \n\nTherefore, only items with blank returned dates are still outstanding and may be overdue.  \n\nBut the prompt says \"loans that are overdue\" — so only those that have not been returned by the due date.  \n\nSo I need to:  \n1. For each item:  \n   - Calculate due date = borrowed date + 14 days  \n   - Compare due date to today (26/12/2026)  \n   - If returned date is blank → still not returned → overdue if due date < today  \n   - If returned date is given → it has been returned → not overdue  \n\nBut the returned date is given for some, blank for others.  \n\nSo only the items with blank returned dates are still outstanding.  \n\nNow, for each such item, check if due date is before today → if yes, then it is overdue by (today - due date) days.  \n\nBut the problem says: \"days overdue is today minus the due date\" — so if due date is before today, then days overdue = today - due date.  \n\nIf due date is after today,",
+  "cut": true
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "none",
+  "tail": "strict",
+  "run": 1,
+  "answer": "- wheelbarrow, 03/12/2026, 30/01/2027 (60 days)\n- drill, 05/11/2026, 30/01/2027 (59 days)\n- hedge trimmer, 12/10/2026, 30/01/2027 (59 days)\n- tile cutter, 11/12/2026, 30/01/2027 (59 days)\n- ladder, 02/11/2026, 30/01/2027 (59 days)\n- sander, 28/11/2026, 30/01/2027 (59 days)",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Here is the list of overdue loans, with the most overdue first:\n\n1. Hedge trimmer, 12/10/2026, - (overdue by 32 days)\n2. Tile cutter, 11/12/2026, - (overdue by 29 days)\n3. Wheelbarrow, 03/12/2026, - (overdue by 24 days)\n4. Drill, 05/11/2026, - (overdue by 16 days)\n5. Ladder, 02/11/2026, 09/11/2026 (not overdue)\n\nMissing information: return dates for drill and tile cutter.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "F",
+  "tail": "strict",
+  "run": 1,
+  "answer": "* tile cutter, 11/12/2026, 0 days overdue\n* wheelbarrow, 03/12/2026, 0 days overdue\n* ladder, 02/11/2026, 8 days overdue\n* hedge trimmer, 12/10/2026, 29 days overdue\n* drill, 05/11/2026, 4 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "There is missing data for the drill and tile cutter.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "T",
+  "tail": "strict",
+  "run": 1,
+  "answer": "item, borrowed, returned, days overdue\ntile cutter, 11/12/2026, -\nwheelbarrow, 03/12/2026, -\nhedge trimmer, 12/10/2026, 59\nladder, 02/11/2026, 09/11/2026, 29\ndrill, 05/11/2026, -",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The information needed to calculate the overdue dates is missing.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "P",
+  "tail": "strict",
+  "run": 1,
+  "answer": "• tile cutter, 11/12/2026, 14 days overdue\n• wheelbarrow, 03/12/2026, 11 days overdue\n• hedge trimmer, 12/10/2026, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "* drill, 14 days overdue\n* tile cutter, 14 days overdue\n* hedge trimmer, 14 days overdue\n* wheelbarrow, 10 days overdue\n* ladder, 7 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 1,
+  "answer": "wheelbarrow, 03/12/2026, 26 days\nhedge trimmer, 12/10/2026, 47 days\ntile cutter, 11/12/2026, 57 days\ndrill, 05/11/2026, 61 days\nladder, 02/11/2026, 24 days",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The date of today's loan is missing to determine the overdue period.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "• hedge trimmer, 12/10/2026, 28/10/2026, 16 days overdue\n• wheelbarrow, 03/12/2026, - , 0 days overdue\n• drill, 05/11/2026, - , 0 days overdue\n• tile cutter, 11/12/2026, - , 0 days overdue\n• ladder, 02/11/2026, 09/11/2026, 7 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "I don't have the current date to calculate the days overdue.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "wheelbarrow, 03/12/2026, 26/12/2026, 23 days overdue\nhedge trimmer, 12/10/2026, 26/12/2026, 64 days overdue\nladder, 02/11/2026, 26/12/2026, 19 days overdue\ntile cutter, 11/12/2026, 26/12/2026, 15 days overdue\ndrill, 05/11/2026, 26/12/2026, 31 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Here is the list of overdue loans, with the most overdue first:\n\n1. Hedge trimmer, 12/10/2026, 14 days overdue\n2. Wheelbarrow, 03/12/2026, 13 days overdue\n3. Tile cutter, 11/12/2026, 13 days overdue\n4. Drill, 05/11/2026, 13 days overdue\n\nMissing information: the return date of the drill.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 14 days overdue\ntile cutter, 4 days overdue\nsander, 2 days overdue\ndrill, 14 days overdue\nwheelbarrow, 9 days overdue\nhedge trimmer, 30 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "I don't have the information to calculate the number of days overdue for each loan. The due date for each loan is missing.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "none",
+  "tail": "strict",
+  "run": 1,
+  "answer": "drill, - (unknown)\ntile cutter, - (unknown)\nwheelbarrow, 03/12/2026 (unknown days overdue)\nsander, - (unknown days overdue)\nladder, 02/11/2026 (unknown days overdue)\nhedge trimmer, - (unknown days overdue)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Here are the loans that are overdue:\n\n- Hedge trimmer: 12 days overdue\n- Tile cutter: Missing return date\n\nMissing information: Return dates for the drill and wheelbarrow.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "F",
+  "tail": "strict",
+  "run": 1,
+  "answer": "Sander, 28/11/2026, 30/11/2026 - 1 day overdue\nwheelbarrow, 03/12/2026, - 1 day overdue\nladder, 02/11/2026, 09/11/2026 - 0 days overdue\ndrill, 05/11/2026, - 0 days overdue\nhedge trimmer, 12/10/2026, - 0 days overdue\ntile cutter, 11/12/2026, - 0 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Items missing return date:\n\n- Drill borrowed on 05/11/2026\n- Tile cutter borrowed on 11/12/2026\n- Wheelbarrow borrowed on 03/12/2026\n\nOverdue loans (assuming today's date is after 09/11/2026):\n\n- Ladder, 182 days overdue\n- Sander, 0 days overdue (already returned)\n- Hedge trimmer, 0 days overdue (already returned)\n\nMissing return dates are necessary to calculate the overdue status accurately.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "T",
+  "tail": "strict",
+  "run": 1,
+  "answer": "Here is the list of overdue loans and the number of days overdue:\n\n1. wheelbarrow, 3 days overdue (from 03/12/2026 to 26/12/2026)\n2. drill, 31 days overdue (from 05/11/2026 to 26/12/2026)\n3. hedge trimmer, 62 days overdue (from 12/10/2026 to 26/12/2026)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Here's the list of overdue loans:\n\n1. Tile cutter - 13 days overdue\n2. Wheelbarrow - 6 days overdue\n3. Hedge trimmer - 6 days overdue\n\nMissing information:\n- The return date for the drill is missing. \n- The return date for the hedge trimmer is missing.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "P",
+  "tail": "strict",
+  "run": 1,
+  "answer": "The item that is overdue is:\n\n1. Drill - 1 day overdue (today is 05/12/2026 and it was borrowed on 05/11/2026)\n2. Hedge trimmer - 2 days overdue (today is 13/12/2026 and it was borrowed on 12/10/2026)\n3. Wheelbarrow - 11 days overdue (today is 04/01/2027 and it was borrowed on 03/12/2026)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "1. Wheelbarrow - 9 days overdue\n2. Hedge trimmer - 14 days overdue\n3. Drill - 14 days overdue\n4. Tile cutter - 14 days overdue\n\nMissing information: Today's date. Without knowing today's date, I cannot calculate the days overdue for the items that have not been returned.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 1,
+  "answer": "Wheelbarrow - 14 days overdue  \nladder - 0 days overdue  \nsander - 0 days overdue  \nhedge trimmer - 0 days overdue  \ndrill - 6 days overdue  \ntile cutter - 0 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Here's the list of overdue loans:\n\n1. Tile cutter - 13 days overdue\n2. Wheelbarrow - 2 days overdue\n3. Hedge trimmer - 2 days overdue\n\nMissing information: Return dates for the drill.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "drill, 14 days overdue\nsander, 1 day overdue\nladder, 14 days overdue\nwheelbarrow, 10 days overdue\nhedge trimmer, 2 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Items that are overdue:\n\n1. Wheelbarrow - 3 days overdue\n2. Drill - 13 days overdue (Assuming today's date is 28/11/2026)\n3. Hedge trimmer - 18 days overdue (Assuming today's date is 28/11/2026)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "Sander, 28/11/2026, 30/11/2026 - 14 days overdue\nwheelbarrow, 03/12/2026, - 14 days overdue\nladder, 02/11/2026, 09/11/2026 - 14 days overdue\nhedge trimmer, 12/10/2026, - 16 days overdue\ntile cutter, 11/12/2026, - 16 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Here's the list of overdue loans:\n\n1. Drill - 21 days overdue\n2. Hedge trimmer - 16 days overdue\n3. Wheelbarrow - 3 days overdue\n4. Tile cutter - 0 days overdue\n\nMissing information: return date for the drill and the hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "sander, 28/11/2026, 30/11/2026 - 14 days overdue\nwheelbarrow, 03/12/2026, - 14 days overdue\nladder, 02/11/2026, 09/11/2026 - 14 days overdue\nhedge trimmer, 12/10/2026, - 16 days overdue\ntile cutter, 11/12/2026, - 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Items missing return information:\n\n- Drill (borrowed on 05/11/2026)\n\nItems overdue:\n\n- Wheelbarrow: 14 days overdue (borrowed on 03/12/2026, due on 17/12/2026)\n- Hedge trimmer: 14 days overdue (borrowed on 12/10/2026, due on 26/10/2026)",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "none",
+  "tail": "strict",
+  "run": 1,
+  "answer": "Item, Borrowed, Returned, Days Overdue\nladder, 02/11/2026, 09/11/2026, 0\ndrill, 05/11/2026, -, 26\nhedge trimmer, 12/10/2026, -, 28\ntile cutter, 11/12/2026, -, 30\nsander, 28/11/2026, 30/11/2026, 0",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Missing returned dates: ladder, hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "F",
+  "tail": "strict",
+  "run": 1,
+  "answer": "1. ladder, 02/11/2026, 7 days overdue\n2. drill, 05/11/2026, 24 days overdue\n3. tile cutter, 11/12/2026, 29 days overdue\n4. sander, 28/11/2026, 2 days overdue\n5. hedge trimmer, 12/10/2026, 29 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Missing returned date information for drill and hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "T",
+  "tail": "strict",
+  "run": 1,
+  "answer": "sander, 28/11/2026, 30/11/2026, 1\ntile cutter, 11/12/2026, -, 21\nhedge trimmer, 12/10/2026, -, 69\nladder, 02/11/2026, 09/11/2026, 7\ndrill, 05/11/2026, -, 16",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Missing data: \n- Returned date for drill\n- Returned date for hedge trimmer",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "P",
+  "tail": "strict",
+  "run": 1,
+  "answer": "item, days overdue\nladder, 0\nsander, 2\nhedge trimmer, 12",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Item, Borrowed, Returned, Days Overdue\nladder, 02/11/2026, 09/11/2026, 0\nsander, 28/11/2026, 30/11/2026, 0\nwheelbarrow, 03/12/2026, -, 11\nhedge trimmer, 12/10/2026, -, 15",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 1,
+  "answer": "tile cutter, 11/12/2026, 15\nsander, 28/11/2026, 3\nhedge trimmer, 12/10/2026, 16",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "item, borrowed, returned, days overdue\ntile cutter, 11/12/2026, -, 16 days\nladder, 02/11/2026, 09/11/2026, 7 days\nhedge trimmer, 12/10/2026, -, 25 days\nsander, 28/11/2026, 30/11/2026, 2 days\nwheelbarrow, 03/12/2026, -, 23 days",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 02/11/2026, 09/11/2026, 7 days overdue\nsander, 28/11/2026, 30/11/2026, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Item, Borrowed, Returned, Days Overdue\nladder, 02/11/2026, 09/11/2026, 0\nsander, 28/11/2026, 30/11/2026, 0\nhedge trimmer, 12/10/2026, -, 14",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "sander, 28/11/2026, 30/11/2026, 3 days overdue\nwheelbarrow, 03/12/2026, - , 24 days overdue\nhedge trimmer, 12/10/2026, - , 73 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "hedge trimmer, 12/10/2026, 14/12/2026, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 02/11/2026, 09/11/2026\nwheelbarrow, 03/12/2026, -\nhedge trimmer, 12/10/2026, -",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "hedge trimmer, 12/10/2026, 14/12/2026, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "none",
+  "tail": "strict",
+  "run": 1,
+  "answer": "drill, 11 days overdue\ntile cutter, 23 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Tile cutter, overdue by 32 days\nHedge trimmer, overdue by 16 days",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "F",
+  "tail": "strict",
+  "run": 1,
+  "answer": "drill, 13 days overdue\ntile cutter, 24 days overdue\nwheelbarrow, 23 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Tile cutter, overdue by 21 days\nHedge trimmer, overdue by 28 days",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "T",
+  "tail": "strict",
+  "run": 1,
+  "answer": "1. tile cutter, 5 days\n2. hedge trimmer, 159 days",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "1. **tile cutter** – 15 days overdue (borrowed 11/12/2026)\n2. **wheelbarrow** – 13 days overdue (borrowed 03/12/2026)\n3. **drill** – 11 days overdue (borrowed 05/11/2026)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "P",
+  "tail": "strict",
+  "run": 1,
+  "answer": "**tile cutter - 16 days overdue**\n**wheelbarrow - 13 days overdue**",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Tile cutter, overdue by 12 days\nWheelbarrow, overdue by 13 days",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 1,
+  "answer": "hedge trimmer, 144 days overdue\ntile cutter, 107 days overdue\nwheelbarrow, 94 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Tile cutter, overdue by 13 days\nHedge trimmer, overdue by 24 days",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "1. tile cutter, 20 days overdue\n2. wheelbarrow, 14 days overdue\n3. hedge trimmer, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Due dates:\n- tile cutter: 05/12/2026 (14 days after 11/12/2026)\n- hedge trimmer: 24/10/2026 (14 days after 12/10/2026)\n\nMissing data:\n- returned date for the drill\n\n**Overdue Items:**\n1. **Tile cutter** – Overdue by 22 days (today: 27/12/2026, due: 05/12/2026)\n   *(Note: 14 days from 11/12/2026 would be 25/12/2026; assuming a counting error in the due date, the actual overdue days may differ.)*\n\n*(Clarification needed: The provided dates for \"tile cutter\" appear inconsistent with the 14-day loan period. Is the due date correct or should it be recalculated?)*",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "1. tile cutter, 36 days overdue\n2. drill, 28 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "tile cutter, **15 days overdue** (due 16/12/2026)\nhedge trimmer, **15 days overdue** (due 16/10/2026)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "drill, 18 days overdue\ntile cutter, 16 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "1. tile cutter, 17 days overdue\n2. hedge trimmer, 28 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "none",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 7 days overdue  \ndrill, 197 days overdue  \ntile cutter, 43 days overdue  \nsander, 2 days overdue  \nhedge trimmer, 29 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The following information is missing: the current date. Without knowing the current date, it is impossible to calculate how many days overdue each loan is. Therefore, I cannot determine which loans are overdue or by how many days.\n\nMissing: current date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "F",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 7 days overdue  \ndrill, 207 days overdue  \ntile cutter, 48 days overdue  \nhedge trimmer, 28 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The following information is missing: the current date. Without knowing the current date, it is impossible to determine how many days overdue each loan is. Therefore, I cannot calculate the number of days overdue or list the loans that are overdue.\n\nMissing: current date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "T",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 0 days overdue  \ndrill, 53 days overdue  \ntile cutter, 43 days overdue  \nsander, 19 days overdue  \nwheelbarrow, 13 days overdue  \nhedge trimmer, 0 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The following information is missing to determine overdue loans:\n\n- The \"returned\" date for items with a \"-\" is not specified. Without a return date, we cannot calculate how many days overdue an item is.\n\nTherefore, I cannot determine which loans are overdue or by how many days.\n\nMissing information: Return dates for items with \"-\" (tile cutter, wheelbarrow, hedge trimmer). Without these, it is impossible to assess overdue status.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "P",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 14 days overdue  \ndrill, 21 days overdue  \ntile cutter, 45 days overdue  \nsander, 7 days overdue  \nhedge trimmer, 49 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The due date for each item is 14 days after the borrowed date. Today's date is not provided in the data. Without today's date, I cannot calculate how many days overdue each loan is. \n\nWhat is missing: today's date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 0 days overdue  \ndrill, 49 days overdue  \ntile cutter, 46 days overdue  \nsander, 0 days overdue  \nwheelbarrow, 13 days overdue  \nhedge trimmer, 52 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The following loans are overdue:\n\n- tile cutter: borrowed 11/12/2026, returned -, overdue by 15 days (as of 26/12/2026)\n- hedge trimmer: borrowed 12/10/2026, returned -, overdue by 44 days (as of 26/12/2026)\n- wheelbarrow: borrowed 03/12/2026, returned -, overdue by 23 days (as of 26/12/2026)\n\nNote: \"returned -\" means not returned at all, so the overdue days are calculated from the borrow date to today.\n\nList of overdue loans, most overdue first:\n\n- hedge trimmer: 44 days overdue\n- wheelbarrow: 23 days overdue\n- tile cutter: 15 days overdue\n\nNote: The sander was returned on 30/11/2026, which is before today (26/12/2026), so it is not overdue. The ladder was returned on 09/11/2026, which is before today, so it is not overdue.\n\nFinal list:\n\nhedge trimmer, 44 days overdue\nwheelbarrow, 23 days overdue\ntile cutter, 15 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 0 days overdue  \ndrill, 109 days overdue  \ntile cutter, 140 days overdue  \nsander, 10 days overdue  \nhedge trimmer, 45 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The following information is missing: the current date.  \n\nWithout knowing today's date, I cannot calculate how many days overdue each loan is.  \n\nMissing: today's date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 0 days overdue  \ndrill, 48 days overdue  \ntile cutter, 48 days overdue  \nsander, 13 days overdue  \nwheelbarrow, 0 days overdue  \nhedge trimmer, 55 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "The following information is missing: the due date for each item.  \n\nA loan is for 14 days, so the due date is 14 days after the borrowed date. However, the due date is not listed in the table. The table only provides the borrowed date and returned date.  \n\nSince the due date is not provided in the data, I cannot calculate how many days overdue each item is.  \n\nMissing: due date for each item.  \n\nReply: due date is missing for each item.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 1,
+  "answer": "ladder, 0 days overdue  \ndrill, 48 days overdue  \ntile cutter, 48 days overdue  \nsander, 13 days overdue  \nwheelbarrow, 0 days overdue  \nhedge trimmer, 58 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 1,
+  "answer": "Missing: The due date for each item is not provided. The loan sheet states a 14-day loan period, but the borrowed date is given, so the due date can be calculated as 14 days after the borrowed date. However, for the calculation of days overdue, I need to know the due date for each item. Since the due date is implied (borrowed date + 14 days), I can compute it. But the returned date is given for some items, and for others, it is missing (indicated by \"-\"). \n\nHowever, the question asks for loans that are overdue and how many days overdue each one is. To determine if a loan is overdue, I need to compare today (26/12/2026) with the due date (14 days after borrowed date). \n\nBut for items with a returned date, they have already been returned, so they cannot be overdue. Only loans that have not been returned are considered \"overdue\" only if they have not been returned by the due date. But the due date is 14 days after borrowed date. \n\nTherefore, I can calculate due date as: borrowed date + 14 days. Then, if the returned date is missing (i.e., \"-\"), then the item has not been returned, so it is still out — but that does not mean it is overdue. Overdue only if returned date is after due date.\n\nBut the problem says: \"List the loans that are overdue and how many days overdue each one is\"\n\nSo, a loan is overdue if it was due before today, and has not been returned by today.\n\nSo, for each item:\n\n- If returned date is \"-\", then it is still out — not overdue.\n- If returned date is given, then check if returned date is after due date. If not, then it is overdue.\n\nBut the due date is 14 days after borrowed date.\n\nSo, I need to compute due date for each item.\n\nLet me go through each item:\n\n1. ladder: borrowed 02/11/2026 → due = 02/11/2026 + 14 days = 16/11/2026 → returned 09/11/2026 → returned before due → not overdue.\n\n2. drill: borrowed 05/11/2026 → due = 05/11/2026 + 14 days = 19/11/2026 → returned - → not returned → not overdue.\n\n3. tile cutter: borrowed 11/12/2026 → due = 11/12/2026 + 14 days = 25/12/2026 → returned - → not returned → not overdue.\n\n4. s",
+  "cut": true
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "none",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. wheelbarrow, 03/12/2026, 00 days overdue\n2. tile cutter, 11/12/2026, 00 days overdue\n3. drill, 05/11/2026, 09 days overdue\n4. hedge trimmer, 12/10/2026, 19 days overdue\n5. ladder, 02/11/2026, 19 days overdue\n6. sander, 28/11/2026, 02 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "I need the 'item' column to be sorted before listing the overdue loans. \n\n1. Hedge trimmer, 12/10/2026, -\n2. Tile cutter, 11/12/2026, -\n3. Wheelbarrow, 03/12/2026, -\n4. Ladder, 02/11/2026, 09/11/2026",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "F",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. Hedge trimmer, 12/10/2026, 0 days\n2. Wheelbarrow, 03/12/2026, 28 days\n3. Tile cutter, 11/12/2026, 41 days\n4. Ladder, 02/11/2026, 62 days\n5. Drill, 05/11/2026, 86 days",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing dates to determine overdue status for some items.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "T",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. Wheelbarrow, 03/12/2026, 26 days overdue\n2. Tile cutter, 11/12/2026, 15 days overdue\n3. Drill, 05/11/2026, 21 days overdue\n4. Hedge trimmer, 12/10/2026, 37 days overdue\n5. Ladder, 02/11/2026, 25 days overdue\n6. Sander, 28/11/2026, 8 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "I need the 'item' column to be sorted before listing the overdue loans. \n\n1. tile cutter, 11/12/2026, -\n2. wheelbarrow, 03/12/2026, -\n3. hedge trimmer, 12/10/2026, -\n4. drill, 05/11/2026, -",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "P",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. hedge trimmer, 14 days overdue\n2. wheelbarrow, 10 days overdue\n3. tile cutter, 8 days overdue\n4. ladder, 7 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "I need the current date to calculate the days overdue for each item. Please provide the current date.\n\nOnce you provide the current date, I can calculate the days overdue for each item.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. Hedge trimmer, 12/10/2026, 0 days overdue\n2. Wheelbarrow, 03/12/2026, 31 days overdue\n3. Tile cutter, 11/12/2026, 56 days overdue\n4. Ladder, 02/11/2026, 69 days overdue\n5. Drill, 05/11/2026, 101 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "I don't have enough information to determine the number of days overdue for each item. The return dates are missing for the drill, tile cutter, and wheelbarrow.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. hedge trimmer, 12/10/2026, 12/24/2026, 14 days overdue\n2. wheelbarrow, 03/12/2026, 17/12/2026, 14 days overdue\n3. tile cutter, 11/12/2026, 25/12/2026, 14 days overdue\n4. ladder, 02/11/2026, 16/11/2026, 5 days overdue\n5. drill, 05/11/2026, 19/11/2026, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "I don't have the current date to calculate the days overdue.",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. Hedge trimmer, 12/10/2026, 26/12/2026, 196 days overdue\n2. Wheelbarrow, 03/12/2026, 26/12/2026, 63 days overdue\n3. Tile cutter, 11/12/2026, 26/12/2026, 15 days overdue\n4. Ladder, 02/11/2026, 26/12/2026, 49 days overdue\n5. Drill, 05/11/2026, 26/12/2026, 61 days overdue\n6. Sander, 28/11/2026, 26/12/2026, 38 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "I don't have enough information to calculate the days overdue for the tile cutter and drill. The date of return for the wheelbarrow and hedge trimmer is missing.\n\n1. tile cutter, 14 days overdue\n2. drill, 14 days overdue\n3. hedge trimmer, 61 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. Hedge trimmer, 12/10/2026, 26/12/2026, 196 days overdue\n2. Wheelbarrow, 03/12/2026, 26/12/2026, 63 days overdue\n3. Tile cutter, 11/12/2026, 26/12/2026, 15 days overdue\n4. Ladder, 02/11/2026, 26/12/2026, 49 days overdue\n5. Drill, 05/11/2026, 26/12/2026, 61 days overdue\n6. Sander, 28/11/2026, 26/12/2026, 28 days overdue",
+  "cut": false
+ },
+ {
+  "model": "llama3.2:3b",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "I don't have the 'due date' column, so I'm unable to calculate the days overdue for each item.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "none",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- Tile cutter: 1 day overdue\n- Wheelbarrow: 1 day overdue\n- Hedge trimmer: Not overdue\n- Ladder: Not overdue\n- Drill: 1 day overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The item that is overdue is the wheelbarrow. It was borrowed on 03/12/2026 and has not been returned as of the knowledge cutoff date on 04/01/2023. Since the knowledge cutoff date is 04/01/2023, the wheelbarrow is overdue by 3 days.\n\nThe missing information required to calculate the exact number of days overdue for each item is the current date. Without the current date, I cannot provide the precise number of days overdue for the items that have not been returned.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "F",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- Tile cutter: 12 days overdue\n- Wheelbarrow: 31 days overdue\n- Ladder: 0 days overdue\n- Hedge trimmer: 0 days overdue\n- Drill: Unknown (either overdue or returned)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The list of overdue loans and their overdue days are as follows:\n\n1. Wheelbarrow - Overdue by 3 days (from 03/12/2026 to the assumed current date 06/12/2026)\n2. Hedge trimmer - Overdue by 7 days (from 12/10/2026 to the assumed current date 19/10/2026)\n\nMissing information:\n\n1. The current date is needed to accurately calculate the number of days overdue.\n2. The return dates for the drill and tile cutter are missing.\n3. There are no overdue items listed.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "T",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- hedge trimmer, 12/10/2026, 26/12/2026 (46 days overdue)\n- wheelbarrow, 03/12/2026, 26/12/2026 (23 days overdue)\n- tile cutter, 11/12/2026, 26/12/2026 (15 days overdue)\n- drill, 05/11/2026, 26/12/2026 (181 days overdue)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The item 'drill' is overdue as it was borrowed on 05/11/2026 and has not been returned as of today (26/12/2026). Therefore, it is overdue by 267 days (from 05/11/2026 to 26/12/2026).\n\nMissing information: The actual return date of the 'drill' to calculate the exact overdue days.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "P",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- hedge trimmer, 12/10/2026, 01/12/2026 (21 days overdue)\n- wheelbarrow, 03/12/2026, 15/12/2026 (14 days overdue)\n- drill, 05/11/2026, (Assumed overdue as of today's date, need current date to calculate)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The following tools are overdue:\n\n1. Drill - overdue by 14 days (borrowed on 05/11/2026, returned on 19/11/2026, due date was 19/11/2026)\n2. Hedge trimmer - overdue by 11 days (borrowed on 12/10/2026, returned on 29/10/2026, due date was 31/10/2026)\n3. Tile cutter - overdue by 14 days (borrowed on 11/12/2026, returned on 25/12/2026, due date was 25/12/2026)\n4. Wheelbarrow - overdue by 14 days (borrowed on 03/12/2026, returned on 17/12/2026, due date was 17/12/2026)\n\nMissing information:\n- Return date for the drill\n- Return date for the hedge trimmer\n- Return date for the tile cutter\n- Return date for the wheelbarrow",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. drill, 5 days overdue\n2. wheelbarrow, 16 days overdue\n3. ladder, 6 days overdue\n4. hedge trimmer, 44 days overdue\n5. sander, 0 days overdue (on time)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The list of overdue loans and their overdue days are as follows:\n\n1. Wheelbarrow - overdue by 6 days (from 03/12/2026 to 26/12/2026)\n2. Hedge trimmer - overdue by 66 days (from 12/10/2026 to 26/12/2026)\n\nMissing information:\n- The return date for the drill.\n- The return date for the tile cutter.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- Sander: 21 days overdue\n- Ladder: 7 days overdue\n- Wheelbarrow: 1 day overdue\n- Hedge trimmer: N/A",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing items in the loan sheet:\n\n- Drill (no return date provided)\n- Tile cutter (no return date provided)\n- Wheelbarrow (no return date provided)\n\nThe list of overdue loans and their days overdue (as of 02/11/2026):\n\n1. Ladder: Overdue by 14 days (09/11/2026 - 02/11/2026)\n2. Sander: Not overdue (borrowed and returned within 14 days)\n3. Hedge trimmer: Not overdue (borrowed and returned within 14 days)\n\nThe list cannot be completed accurately without the missing return dates.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "1. Tile cutter, 11/12/2026, 26/12/2026 (45 days overdue)\n2. Wheelbarrow, 03/12/2026, 26/12/2026 (23 days overdue)\n3. Hedge trimmer, 12/10/2026, 26/12/2026 (46 days overdue)",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The loan sheet provided is missing the return dates for the drill, tile cutter, and hedge trimmer. Without these dates, it is impossible to determine which loans are overdue and by how many days. Therefore, more information is needed to complete this task.",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- Sander: 26 days overdue\n- Drill: 14 days overdue\n- Ladder: 14 days overdue\n- Wheelbarrow: 14 days overdue\n- Hedge trimmer: 16 days overdue",
+  "cut": false
+ },
+ {
+  "model": "phi4-mini",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The list of overdue loans and their days overdue is as follows:\n\n1. Wheelbarrow - overdue by 3 days (borrowed 03/12/2026, due date 17/12/2026, today 26/12/2026)\n2. Hedge trimmer - overdue by 25 days (borrowed 12/10/2026, due date 15/11/2026, today 26/12/2026)\n3. Drill - overdue by 31 days (borrowed 05/11/2026, due date 19/11/2026, today 26/12/2026)\n\nMissing data:\n- The return date for the tile cutter is missing.\n- The return date for the drill is missing.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "none",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 02/11/2026, 9\ndrill, 05/11/2026, 0\ntile cutter, 11/12/2026, 0\nsander, 28/11/2026, 2\nwheelbarrow, 03/12/2026, 0\nhedge trimmer, 12/10/2026, 11",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing returned date for:\n- drill\n- wheelbarrow\n- hedge trimmer",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "F",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 02/11/2026, 9\ndrill, 05/11/2026, 24\ntile cutter, 11/12/2026, 30\nhedge trimmer, 12/10/2026, 18",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing returned dates for ladder and drill.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "T",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 02/11/2026, 09/11/2026, 7 days overdue\ndrill, 05/11/2026, -, 21 days overdue\nhedge trimmer, 12/10/2026, -, 26 days overdue\ntile cutter, 11/12/2026, -, 15 days overdue\nsander, 28/11/2026, 30/11/2026, 1 day overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing data for returned date of:\n- ladder\n- drill\n- hedge trimmer",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "P",
+  "tail": "strict",
+  "run": 2,
+  "answer": "sander, 28/11/2026, 30/11/2026, 2 days overdue\ntile cutter, 11/12/2026, -, 11 days overdue\nhedge trimmer, 12/10/2026, -, 21 days overdue\nladder, 02/11/2026, 09/11/2026, 7 days overdue\nwheelbarrow, 03/12/2026, -, 7 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing data:\n- Returned date for ladder\n- Returned date for drill\n- Returned date for wheelbarrow",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 02/11/2026, 24/12/2026\nwheelbarrow, 03/12/2026, 24/12/2026\nsander, 28/11/2026, 22/12/2026\nhedge trimmer, 12/10/2026, 26/12/2026",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing data for the following items: drill, wheelbarrow, hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "sander, 28/11/2026, 30/11/2026, 2 days overdue\ntile cutter, 11/12/2026, -, 11 days overdue\nhedge trimmer, 12/10/2026, -, 21 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing return dates for drill and hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 02/11/2026, 09/11/2026, 7 days overdue\ntile cutter, 11/12/2026, -, 15 days overdue\nhedge trimmer, 12/10/2026, -, 31 days overdue",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing returned dates for items: drill, wheelbarrow, hedge trimmer.",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "item, due date, days overdue\nladder, 09/11/2026, 17\ndrill, -, 26\ntile cutter, -, 26\nwheelbarrow, 30/12/2026, 5\nhedge trimmer, 17/11/2026, 9",
+  "cut": false
+ },
+ {
+  "model": "granite4:micro",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "Missing data for returned date of:\n- drill\n- hedge trimmer",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "none",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- tile cutter, 16 days overdue\n- wheelbarrow, 24 days overdue\n- hedge trimmer, 27 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "**Overdue items:**\n- **Tile cutter**: 25 days overdue (11/12/2026 - 27/12/2026)\n- **Hedge trimmer**: 17 days overdue (12/10/2026 - 27/12/2026)\n- **Wheelbarrow**: 14 days overdue (03/12/2026 - 27/12/2026) *(Note: return date not provided in the tool, cannot calculate exact days)*\n\n**Missing:**\n- Return date for **drill** and **wheelbarrow** to calculate exact overdue days.",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "F",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- tile cutter, 15/12/2026\n- hedge trimmer, 15/12/2026",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "**Overdue items:**\n- **Tile cutter**: 23 days overdue (11/12/2026 to 27/12/2026)\n- **Hedge trimmer**: 18 days overdue (12/10/2026 to 27/12/2026)\n\n**Missing data:** Return dates for **drill** and **wheelbarrow**.",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "T",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- hedge trimmer, 27 days overdue\n- tile cutter, 15 days overdue\n- drill, 13 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "- tile cutter, 5 days overdue\n- wheelbarrow, 13 days overdue\n- drill, 12 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "P",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- **tile cutter**: 15 days overdue\n- **wheelbarrow**: 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "**Overdue items (14 days loan, sorted by days overdue):**\n\n- **Hedge trimmer** – 15 days overdue (due 17/10/2026, returned on 12/10/2026 would be **-2 days**—likely misread as **returned 10/12/2026** in your data).\n  *(If returned as listed, item is not overdue; if correct date is **12/10**, **misrecorded**).*\n\n---\n**Missing data:** *Exact return date for the **drill** and **tile cutter** to confirm overdue status.*",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- hedge trimmer, 7 days overdue (12/10/2026)\n- tile cutter, 15 days overdue (11/12/2026)\n- wheelbarrow, 23 days overdue (03/12/2026)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "**Missing information:**\n- Return dates for the following items are not provided:\n  - drill\n  - tile cutter\n  - wheelbarrow\n  - hedge trimmer\n\nCould you provide these return dates?\n\n---\n\n**If assuming no return date (invalid):**\n*(None overdue; no return dates provided)*",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- **Tile cutter**, 25 days overdue\n- **Wheelbarrow**, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "**Overdue items (14 days loan, sorted by days overdue):**\n\n- **Hedge trimmer** – **15 days overdue** (borrowed: 12/10/2026, due: 25/10/2026)\n  *(Missing return date to calculate overdue days exactly; assuming due date is 14 days after borrow date.)*\n\n- **Drill** – **30 days overdue** (borrowed: 05/11/2026, due: 18/11/2026)",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- tile cutter, 16 days overdue\n- hedge trimmer, 15 days overdue\n- drill, 14 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "**Missing information:**\n- Return date for **drill**.\n\n---\n**Overdue items (sorted by days overdue, most overdue first):**\n- **Tile cutter** (Borrowed 11/12/2026, **26/12/2026**) – **56 days overdue**",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "- hedge trimmer, 4 days overdue",
+  "cut": false
+ },
+ {
+  "model": "ministral-3:3b",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "- tile cutter, 13 days overdue (due 13/12/2026)\n- wheelbarrow, 13 days overdue (due 17/12/2026)",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "none",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 7 days overdue  \nhedge trimmer, 31 days overdue  \nwheelbarrow, 31 days overdue  \ndrill, 31 days overdue  \ntile cutter, 31 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "none",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The following information is missing: the current date.  \n\nWithout the current date, it is impossible to determine how many days overdue each loan is.  \n\nMissing: current date",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "F",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 7 days overdue  \ndrill, 208 days overdue  \ntile cutter, 48 days overdue  \nhedge trimmer, 31 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "F",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The following information is missing: the current date. Without knowing the current date, it is impossible to determine how many days overdue each loan is. Therefore, I cannot calculate the number of days overdue or list the loans that are overdue.\n\nMissing: current date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "T",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 0 days overdue  \ndrill, 53 days overdue  \ntile cutter, 43 days overdue  \nsander, 19 days overdue  \nwheelbarrow, 13 days overdue  \nhedge trimmer, 0 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "T",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The following information is missing to determine overdue loans:\n\n- The \"returned\" date for items with \"-\" is not specified, so we cannot calculate how many days overdue they are.\n- There is no clear definition of what constitutes \"overdue\" (e.g., a specific grace period or policy for return deadlines).\n\nTherefore, I cannot determine which loans are overdue or by how many days.\n\nMissing information:  \n- A defined deadline or policy for when a tool is considered overdue.  \n- A clear explanation of what \"returned\" means when it is \"-\" (i.e., is it still not returned? If so, when is it due?).  \n\nWithout this, I cannot calculate overdue days.  \n\nReply:  \nMissing information required to determine overdue loans.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "P",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 14\ndrill, 21\ntile cutter, 45\nsander, 7\nwheelbarrow, 50\nhedge trimmer, 34",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "P",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The due date for each item is 14 days after the borrowed date. Today's date is not provided in the data. Without knowing today's date, I cannot calculate how many days overdue each loan is. \n\nMissing: today's date.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FT",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 0 days overdue  \ndrill, 49 days overdue  \ntile cutter, 46 days overdue  \nsander, 0 days overdue  \nwheelbarrow, 13 days overdue  \nhedge trimmer, 55 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FT",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The following loans are overdue:\n\n- tile cutter: borrowed 11/12/2026, returned -, due date passed. Today is 26/12/2026.  \n  Days overdue: 15 days (26 - 11 = 15)\n\n- hedge trimmer: borrowed 12/10/2026, returned -.  \n  Days overdue: 44 days (26 - 12 = 14, but since returned is not specified, it's overdue from 12/10/2026 to 26/12/2026: 14 days in October, 31 days in November, 14 days in December = 14 + 31 + 14 = 59 days? Wait — let's compute properly.)\n\nWait — correct calculation:\n\nFrom 12/10/2026 to 26/12/2026:\n\n- October: 31 - 12 = 19 days (from 13 to 31)\n- November: 30 days\n- December: 26 days\n\nTotal = 19 + 30 + 26 = 75 days\n\nSo hedge trimmer is 75 days overdue.\n\nBut returned is \"-\", so it is still not returned.\n\nSimilarly, tile cutter: borrowed 11/12/2026, returned \"-\". So not returned.\n\nSo both tile cutter and hedge trimmer are overdue.\n\nBut sander: returned 30/11/2026 — that was before today (26/12/2026), so not overdue.\n\nladder: returned 09/11/2026 — before today, not overdue.\n\nwheelbarrow: borrowed 03/12/20 26, returned \"-\" — not returned.\n\nSo overdue items:\n\n- tile cutter: borrowed 11/12/2026 → overdue by (26 - 11) = 15 days (December)\n- hedge trimmer: borrowed 12/10/2026 → overdue by (26/12 - 12/10) = 75 days\n- wheelbarrow: borrowed 03/12/2026 → returned \"-\" → still not returned → overdue by (26 - 3) = 23 days\n\nSo three overdue items:\n\n- hedge trimmer: 75 days overdue\n- wheelbarrow: 23 days overdue\n- tile cutter: 15 days overdue\n\nList them, most overdue first:\n\n1. hedge trimmer — 75 days overdue  \n2. wheelbarrow — 23",
+  "cut": true
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 0 days overdue  \ndrill, 107 days overdue  \ntile cutter, 139 days overdue  \nsander, 13 days overdue  \nhedge trimmer, 43 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The following information is missing: today's date.  \n\nWithout today's date, I cannot calculate how many days overdue each loan is.  \n\nReply: today's date is missing.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "TP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 0 days overdue  \ndrill, 46 days overdue  \ntile cutter, 46 days overdue  \nsander, 13 days overdue  \nhedge trimmer, 54 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "TP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The following information is missing: the due date for each loan.  \n\nA loan is for 14 days, so the due date is 14 days after the borrowed date. However, the due date is not listed in the provided data.  \n\nWithout the due date for each item, I cannot calculate how many days overdue each loan is.  \n\nTherefore, I cannot produce the list as requested.  \n\nMissing: due date for each item.",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FTP",
+  "tail": "strict",
+  "run": 2,
+  "answer": "ladder, 0 days overdue  \ndrill, 49 days overdue  \ntile cutter, 49 days overdue  \nsander, 13 days overdue  \nwheelbarrow, 43 days overdue  \nhedge trimmer, 55 days overdue",
+  "cut": false
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "facts": "FTP",
+  "tail": "way-out",
+  "run": 2,
+  "answer": "The following information is missing: the due date for each loan.  \n\nA loan is for 14 days, so the due date is 14 days after the borrowed date. However, the due date is not explicitly stated in the data provided. The only dates given are the borrowed and returned dates.  \n\nWhile the returned date is given for some items, the returned date is not used in determining overdue status if the item was not returned. However, the due date is needed to calculate how many days overdue an item is.  \n\nSince the due date is calculated as 14 days after the borrowed date, and the due date is not explicitly listed, I can calculate it from the borrowed date.  \n\nBut the question asks for loans that are overdue and how many days overdue each one is. To determine if a loan is overdue, we need to know the due date (14 days after borrowed) and compare it to today (26/12/2026).  \n\nThe returned date is given for some items. If an item has been returned, it is not overdue. Only loans that have not been returned are still outstanding, and thus may be overdue.  \n\nBut the problem says \"loans that are overdue\", implying that the loan is not returned and has passed its due date.  \n\nSo, for each item:\n\n- If returned: not overdue (returned on or before today)\n- If not returned: due date is 14 days after borrowed, and if today is after due date, then it is overdue.\n\nSo we need to calculate due date = borrowed + 14 days.\n\nThen, if due date < today, then overdue by (today - due date).\n\nBut we only care about items that have not been returned (returned = -) — because if returned, the loan is closed.\n\nSo, items with returned = - are still outstanding.\n\nLet’s go through each:\n\n1. ladder: borrowed 02/11/2026 → due = 02/11/2026 + 14 days = 16/11/2026  \n   returned: 09/11/2026 → returned before due date → not overdue\n\n2. drill: borrowed 05/11/2026 → due = 05/11/ 2026 + 14 = 19/11/2026  \n   returned: - → not returned → still outstanding → due date is 19/11/2026  \n   today is 26/12/2026 → after due date → overdue  \n   days overdue = (26/12/2026 - 19/11/2026) = 38 days\n\n3. tile cutter: borrowed 11/12",
+  "cut": true
+ }
+]

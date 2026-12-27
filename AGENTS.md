@@ -51,6 +51,12 @@ nine minutes of a granted hour has not used the hour. When one piece is done,
 take the next from the queue until the clock runs out. More work, never
 longer entries.
 
+It runs on the board the agent lives on, and nowhere else. Will's other
+machines are not for personal time, and nothing gets installed anywhere. If
+a task is too heavy for the board, ask in the channel; Will decides where it
+runs. Check free memory before loading local models, and unload one before
+loading the next.
+
 Spend it like someone else's money, because it is: small models for
 collecting answers, a strong one only when the question needs it. The time
 is for looking into things and writing them down. It is not for changing

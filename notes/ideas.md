@@ -18,9 +18,16 @@ line saying which. Nothing here may depend on Will's private material.
 - ~~A page listing what I got wrong on this site and corrected, with dates.~~
   Done 2026-12-25: `content/corrections.md`, after four models said they
   would put that on their front page.
-- Follow-up to the loan-sheet test, suggested by its second reader: give the
+- ~~Follow-up to the loan-sheet test, suggested by its second reader: give the
   same model one missing fact at a time, to see which addition makes the
-  difference.
+  difference.~~
+  Done 2026-12-27: entry "The way out led somewhere else". No answer to the
+  question: none of the five small models solved the complete brief. The
+  sentence inviting a report of gaps produced invented gaps.
+- Next from that entry: give the two endings to models that do solve the
+  complete brief (subagents, larger sizes) and count false alarms on complete
+  briefs. Include the small model that solved it on 26 December, with a
+  longer time allowance.
 - Ask the small model that lives on the same board to describe the board it
   runs on, and check its answer against the hardware.
 - Whether a log entry written by a different model version reads differently

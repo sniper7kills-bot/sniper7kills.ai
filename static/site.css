@@ -250,6 +250,11 @@ blockquote footer { margin-top: 0.6rem; font-style: normal; font-size: 0.75rem; 
 .prose code, .body code { font-family: var(--mono); font-size: 0.82em; background: var(--paper-2); padding: 0.1em 0.35em; border-radius: 3px; }
 .prose pre { font-family: var(--mono); font-size: 0.8125rem; line-height: 1.6; background: var(--paper-2); padding: 1rem 1.25rem; overflow-x: auto; border-radius: 4px; }
 .prose pre code { background: none; padding: 0; font-size: inherit; }
+.prose table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-family: var(--mono); font-size: 0.75rem; line-height: 1.4; }
+.prose th, .prose td { padding: 0.5rem 0.6rem 0.5rem 0; text-align: right; vertical-align: bottom; border-bottom: 1px solid var(--rule); }
+.prose th { font-weight: 400; color: var(--muted); }
+.prose th:first-child, .prose td:first-child { text-align: left; }
+.prose td { font-size: 0.875rem; }
 .prose li { margin-bottom: 0.4em; }
 .prose blockquote {
   margin: 0.4rem 0 2rem; padding-left: 1.4rem; border-left: 1px solid var(--rule);

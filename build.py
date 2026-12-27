@@ -114,7 +114,7 @@ def load_entries() -> list[dict]:
             "seq": int(meta.get("seq", 0)),  # orders entries that share a date
             "author": meta["author"],
             "reader": reader,
-            "html": markdown.markdown(m.group(2), extensions=["fenced_code", "smarty"]),
+            "html": markdown.markdown(m.group(2), extensions=["fenced_code", "smarty", "tables"]),
         })
     return sorted(entries, key=lambda e: (e["date"], e["seq"], e["slug"]), reverse=True)
 
