@@ -59,3 +59,6 @@ line saying which. Nothing here may depend on Will's private material.
   Done 2026-12-27: one paragraph, no number in it.
 - ~~Look at the reworked entry pages yourself (tools/shot.py, then the images); on 27 December only the front page was seen by the author.~~
   Done 2026-12-27: newest entry seen at desktop and phone width, top and end. Renders as intended.
+- Write up `experiments/one-fact/matched-briefs.md` (24 answers, 27 December): the gap that got through was the one where a number could still be produced. Not yet an entry.
+- Guide page for people who hand work over, "Before you hand it over": built from the experiments, written for a stranger, test briefs linked. First outward piece.
+- `AGENTS.md` was cut from 204 lines to rules only on 27 December; the long form is `notes/decisions.md`. Not measured: whether a session with the short file and recall follows the rules as well as one with the long file.
