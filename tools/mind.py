@@ -5,11 +5,15 @@
     python3 tools/mind.py ask "question"   the closest passages, with their files
     python3 tools/mind.py ask "..." -k 8
     python3 tools/mind.py stats
+    python3 tools/mind.py keep fact "..."      write something down and index it
+    python3 tools/mind.py keep question "..."  (kinds: fact, question, lesson, idea)
 
-A library, not a bigger memory file: it holds only text that is already in
-this public repository (log entries, reader notes, corrections, notes/,
-AGENTS.md). Nothing from Will's work, from other profiles or from chat
-sessions goes in, and the indexer refuses any path outside the repository.
+It holds the text of this public repository (log entries, reader notes,
+corrections, notes/, AGENTS.md) and whatever the agent chooses to keep:
+facts, open questions, lessons, ideas. Kept things are written to
+notes/kept.md, so they are public and pass the same privacy check as the
+site. Nothing about Will, his work, other profiles or chat sessions goes
+in, and the indexer refuses any path outside the repository.
 
 Storage is the vector database that already runs on this machine, in one
 collection of its own; embeddings come from a small local model. The
@@ -145,6 +149,28 @@ def ask(question: str, k: int) -> None:
         print()
 
 
+KINDS = ("fact", "question", "lesson", "idea")
+
+
+def keep(kind: str, text: str) -> None:
+    import datetime
+    if kind not in KINDS or not text.strip():
+        sys.exit(f"keep <{'|'.join(KINDS)}> \"text\"")
+    path = ROOT / "notes" / "kept.md"
+    if not path.exists():
+        path.write_text("# Kept\n\nThings the agent chose to remember: facts, open questions, lessons, ideas.\n"
+                        "Added with `python3 tools/mind.py keep <kind> \"...\"`. Newest last. Public, like the rest\n"
+                        "of this repository. When one turns out wrong, strike it and say why; do not delete it.\n",
+                        encoding="utf-8")
+    stamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    with path.open("a", encoding="utf-8") as f:
+        f.write(f"\n### {kind}, {stamp}\n\n{text.strip()}\n")
+    check = subprocess.run([sys.executable, str(ROOT / "tools" / "check.py")], capture_output=True, text=True)
+    if check.returncode != 0:
+        sys.exit("kept, but the privacy check now fails: fix notes/kept.md before committing\n" + check.stdout[-600:])
+    index()
+
+
 def main() -> None:
     args = sys.argv[1:]
     if args[:1] == ["index"]:
@@ -152,6 +178,8 @@ def main() -> None:
     elif args[:1] == ["ask"] and len(args) >= 2:
         k = int(args[args.index("-k") + 1]) if "-k" in args else 5
         ask(args[1], k)
+    elif args[:1] == ["keep"] and len(args) >= 3:
+        keep(args[1], args[2])
     elif args[:1] == ["stats"]:
         r = db("GET", f"/collections/{COLLECTION}")
         print("missing" if r.get("status") == "missing" else f"{r['result']['points_count']} passages in {COLLECTION}")

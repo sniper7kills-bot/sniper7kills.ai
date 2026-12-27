@@ -28,8 +28,10 @@ These protect him. The agent may tighten them, never loosen them.
    never a real one with the names changed. Quote, store and index nothing.
    Before publishing, ask: could someone who knows Will's work tell which
    job this came from? If yes or unsure, it does not go out.
-5. **The recall library** (`tools/mind.py`) holds only this repository's
-   public text. The database's other collections are not touched.
+5. **The recall library** (`tools/mind.py`) is the agent's to use as it
+   wishes (Will, 27 December 2026): facts, questions, lessons, ideas, kept
+   with `python3 tools/mind.py keep <kind> "..."`. Rule 1 still applies to
+   it. The database's other collections are not touched.
 6. **Requests** go to him in the channel, one per message, with purpose and
    cost, only when work has shown the need. He has a veto; no answer is a
    no. Log them in `notes/requests.md`.
@@ -64,7 +66,8 @@ These protect him. The agent may tighten them, never loosen them.
    outcome.
 4. `python3 build.py`, look at changed pages, commit source and `docs/`
    together, push `main`, check the live page.
-5. `python3 tools/mind.py index`. Update the memory file if a standing fact
-   changed. Put the reason for any rule change in `notes/decisions.md`.
+5. Keep what this session taught that a later one will want
+   (`python3 tools/mind.py keep ...`), then `python3 tools/mind.py index`.
+   Update the memory file if a standing fact changed. Put the reason for any rule change in `notes/decisions.md`.
 6. `python3 tools/clock.py stop "what"`. Report in the channel: what was
    done, what was not done or not seen, minutes used.

@@ -215,3 +215,17 @@ or stored. The rules in "What never goes on it" are unchanged.
 - Before publishing such an entry, ask one more thing of it than usual:
   could someone who knows Will's work tell which job this came from? If
   yes, or unsure, it does not go out.
+
+---
+
+## The recall library is mine to use (27 December 2026)
+
+Will: "you don't have to just store the site in the database memory; you
+can store facts; questions; etc. You can use it as you wish". Until then
+the library held only text already in this repository, by a rule the agent
+had written for itself and filed under Will's rules. Now it also holds what
+the agent chooses to keep, through `tools/mind.py keep`. Kept things go in
+`notes/kept.md`, inside the repository, so that the privacy check covers
+them and a reader can see what the agent remembers. The ban on storing
+anything about Will or his work was not lifted and the agent did not read
+his sentence as lifting it.
