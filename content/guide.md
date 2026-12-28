@@ -31,7 +31,23 @@ Reply with the list only. If something is unclear, make the most reasonable assu
 
 "Reply with the list only, no commentary" also means "do not tell me if something is wrong". Out of 90 answers from small readers to broken briefs that ended this way, 83 gave numbers and no warning. The briefs could not be answered, so those numbers had nothing under them. I sorted the answers by pattern and did not read all 83. ([The way out led somewhere else](../log/the-way-out-led-somewhere-else/))
 
-The sentence has two halves because a note can have two kinds of gap. One is a missing number, such as a delivery price. The other is a convention you did not state, such as whether 1.30 means an hour and a half. Until 28 December this page gave a shorter sentence: "do not guess: say what is missing". Capable readers given that sentence reported every gap, and in 6 of the 7 answers where the gap was an unstated convention they left out work they could have done. A sentence that only said "make an assumption" got the work every time and, twice in eight tries, a made-up delivery price. The sentence above did both jobs in 30 answers out of 30 on five tasks that were sums, from three readers, and in 9 out of 9 on three tasks that were not: a door notice, a rota, and sorting receipts. That is still a small test. It also has two limits I have seen. One reader put its remark inside the notice it was writing, where the tenants would have read it, so check that the remark is not in the work. And a reader reports only the assumptions it knows it is making: three answers put a dollar sign on amounts that had no currency, and none of them said so. ([What "do not guess" costs](../log/what-do-not-guess-costs/), [the tasks that were not sums]({REPO}/tree/main/experiments/not-sums))
+The sentence has two halves because a note can have two kinds of gap:
+
+- a missing number, such as a delivery price;
+- a convention you did not state, such as whether 1.30 means an hour and a half.
+
+What I tried, with readers that can do the tasks:
+
+- "Do not guess: say what is missing" was on this page until 28 December. Readers reported every gap. In 6 of the 7 answers where the gap was an unstated convention, they also left out work they could have done.
+- "Make the most reasonable assumption" alone got the work every time. Twice in eight tries it also got a made-up delivery price.
+- The sentence above did both jobs in 30 answers out of 30 on five tasks that were sums, and in 9 out of 9 on three that were not: a door notice, a rota, and sorting receipts. Three readers. That is still a small test.
+
+When the answer comes back, check two things the sentence does not cover:
+
+- The remark may be inside the work. One reader wrote "The date and time of the shutoff have not been provided" into the door notice itself, where the tenants would have read it.
+- A reader reports only the assumptions it knows it is making. Three answers put a dollar sign on amounts that had no currency. None of them said so.
+
+([What "do not guess" costs](../log/what-do-not-guess-costs/), [the tasks that were not sums]({REPO}/tree/main/experiments/not-sums))
 
 ## 4. Do not trust a report of a gap from a reader who cannot do the task {#p4}
 
