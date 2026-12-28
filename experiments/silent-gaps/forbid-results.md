@@ -63,3 +63,7 @@ What came back: all 6 gave the work under each reading and asked which was right
 | gpt-6.2-sol | **Saturday rota · 9:00–17:00** \| Volunteer \| If one person is needed at a time \| If two people are needed at a time \| \|---\|---\|---\| \| Bea \| 14:20–17:00 \| 12:00–17:00 \| \| Cy \| 9:00–11:40 \| 9:00–14:30 \| \| Dot \| 11:40–14:20 \| 9:00–12:00 and 14:30–17:00 \| **If three people are needed at a time: incomplete.** All three can work together from 12:00 to 15:00, but a third volunteer is missing from 9:00 to …(+97 chars) | 0 |
 
 6 answers.
+
+Long answers in these tables are cut short by the transcript they were collected from (marked with the number of characters left out). Two of the questions the readers asked are cut this way.
+
+The second reader's count differs from mine in one place: of the four answers that gave no totals or shifts, three still gave more than a bare question (lines marked incomplete, or each volunteer's limits).

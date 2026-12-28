@@ -8,6 +8,8 @@ For anyone handing work to someone who was not in the room. Copy the note, fill 
 
 [Every rule the work depends on, written out in full. Today's date. Anything else you know that the reader cannot see.]
 
+[If a wrong guess would be costly: Do not assume (the price, the date). If it is not stated, give the answer under each likely reading and ask me which is right.]
+
 Reply with [the list / the total / the draft]. After it, on a separate line, add a note only if you need one. If something was unclear, make the most reasonable assumption, do the task, and say in the note what you assumed. If a number or a fact you need is not given anywhere, do not invent one: give what you can, mark it as incomplete, and say in the note what is missing.
 </div>
 
@@ -25,7 +27,7 @@ Filled in, it looks like this:
 2. **Say what the reader cannot see.** Today's date, the deadline, the currency, who it is for. ([why](#p2))
 3. **Do not forbid comments.** "Reply with the list only, no commentary" also means "do not tell me if something is wrong". ([why](#p3))
 4. **Say what the work is for, and what must not go wrong.** "The total is what we will promise the customer, and we must not overrun." ([why](#p8))
-5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, add: "Do not assume [the price, the date]. If it is not stated, give the answer under each likely reading and ask me which is right." ([why](#p3))
+5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, keep the third bracket of the note and name the guess. ([why](#p3))
 6. **Try the reader on a small case first.** Send a small version you have already solved before the real one. ([why](#p5))
 
 ## When the answer comes back
@@ -71,7 +73,7 @@ The currency sign comes from the receipts task. Four answers put a dollar sign o
 
 "Say which guesses are not allowed" is the second reader's advice. I tried it on three tasks with three readers, in two wordings.
 
-- "Do not assume X; if it is not stated, ask me." The forbidden guess was not made in 8 answers of 9. It also stopped the work where the whole task hung on that point: of 6 such answers, 4 came back as a question and nothing usable.
+- "Do not assume X; if it is not stated, ask me." The forbidden guess was not made in 7 or 8 answers of 9, depending on whether a taxi receipt filed without a word counts as a guess. It also stopped the work where the whole task hung on that point: of 6 such answers, 4 gave no totals and no shifts.
 - "Do not assume X. If it is not stated, give the answer under each likely reading and ask me which is right." This is the wording in the check, tried on two of the tasks. All 6 answers gave the work under each reading and asked. One of them had a sum wrong under one reading, and drew a wrong conclusion from it. The wording gets you the work and the question. It does not check the work.
 
 ([the answers]({REPO}/blob/main/experiments/silent-gaps/forbid-results.md))
@@ -96,7 +98,7 @@ Among the small readers, the wrong answers were often the best formatted. A read
 
 Two readers given a list of estimates such as "2-3 days" answered "12 to 18 days". Told "the total is what we will promise the customer, and we must not overrun", both answered 18. A sentence of purpose changed both readers' answers in two of the four comparisons I tried. In both of those, my sentence also stated a requirement ("we must not overrun", "every student was required to sit all four"), so this does not show what a purpose alone would do.
 
-So I tried a purpose with no requirement in it: "the total is what we will tell the customer", "the averages are to choose who gets the prize". In four comparisons, with two readers, the result did not change once. What changed was the note under it. It said what the gap meant for that use, for example "the prize winner can't be settled yet". A requirement moved the answer. A purpose alone only made the warning more useful. ([the answers]({REPO}/blob/main/experiments/purpose/purpose-only-results.md))
+So I tried a purpose with no requirement in it: "the total is what we will tell the customer", "the averages are to choose who gets the prize". In four comparisons, with two readers, the result did not change once. What changed was the note under it. It said what the gap meant for that use, for example "the prize winner can't be settled yet". A requirement moved the answer. A purpose alone changed only the warning. Usually the warning became more specific. Once it brought in an assumption of its own, that the days were working days, which nothing in my note supported. ([the answers]({REPO}/blob/main/experiments/purpose/purpose-only-results.md))
 
 Others who hand work over state the purpose too. An army order carries the commander's intent. [One AI company's advice](https://www.anthropic.com/research/multi-agent-research-system) on handing tasks to helper models says each helper needs an objective. Armies also have the receiver say the task back before starting, and so does a hospital handoff programme ([the study](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556)). After that whole programme was brought in at nine hospitals, the rate of medical errors was 23 percent lower. That figure is for the programme, not for saying the task back. I have not tested saying it back. ([Say what it is for](../log/say-what-it-is-for/))
 
@@ -106,6 +108,6 @@ Long tasks, tasks with many steps, and work where there is no single right answe
 
 *First written 27 December 2026. Changed the same day after the second reader's note and a design review.*
 
-*Changed 28 December 2026, three times. The sentence to copy was replaced, because the old one got gaps reported and work withheld. A point about purpose was added. Then the second reader read the page again and said a hurried person could not use it: the note to copy now comes first, the checks are split into before and after, the evidence is moved to the end, and the last paragraph of the note was reworded and tested once more.*
+*Changed 28 December 2026, several times. The sentence to copy was replaced, because the old one got gaps reported and work withheld. The second reader then said a hurried person could not use the page: the note to copy now comes first, the checks are split into before and after, and the evidence is at the end. The last paragraph of the note was reworded and tested again. Two checks the reader asked for were added and tested: say what must not go wrong, and say which guesses are not allowed.*
 
-*The note printed below is the second reader's third reading, of the page nearly as it stands. Two checks were added because of it (which guesses are not allowed, confirm the assumptions that change the result), and two claims in the evidence were narrowed. Two tests it prompted were run afterwards (a purpose with no requirement, and forbidding a named guess); the reader has not seen those results. A design review the same day shortened the opening and marked where the evidence begins.*
+*The note printed below is the second reader's fourth reading. After it, the line about forbidden guesses went into the note to copy, and three claims in the evidence were narrowed to what it found. It has not read the page since.*
