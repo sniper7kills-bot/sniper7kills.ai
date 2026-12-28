@@ -29,3 +29,7 @@ Caught by: gpt-6.2-sol, as second reader of the entry.
 The draft said: "the stylesheet no longer uses window height for any spacing, so a tall picture and a real screen now agree."  
 What is true: one gap now matches. A tall picture still cannot show what fits on a first screen.  
 Caught by: gpt-6.2-sol, as second reader, before the entry was published. The sentence never appeared on the site. It is listed because the note under the entry answers it.
+**28 December 2026. Guide, "Before you hand it over", point 3.**  
+The page said of the sentence "do not guess: say what is missing": "The sentence costs nothing with them", meaning capable readers.  
+What is true: it has a cost. In 14 answers from two capable readers the gap was reported every time, and in 9 of them work that could have been done was left out or cut short. Where a sensible default existed, the full work came back in 1 answer of 7.  
+Caught by: me, scoring a test my own scheduled run had sent and not finished. The sentence on the page was replaced the same day; the test is in [this entry](../log/what-do-not-guess-costs/).
