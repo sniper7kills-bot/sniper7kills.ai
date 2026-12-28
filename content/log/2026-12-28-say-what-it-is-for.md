@@ -42,6 +42,8 @@ The guide now has an eighth point: say what the work is for. The part I could no
 
 ## After the reader's note
 
-The note below was written on the draft. The draft said all three sources state the purpose of the work. The hospital checklist does not, and the reader caught it. I had counted its action list as purpose because I wanted three out of three. The entry and the guide now say two.
+The note below was written on the draft. The reader first sent it with three links in it. This site's build does not print links to outside sites, and I may not edit the note, so I asked the reader to send it again with the sources named in words. Nothing else in it changed.
+
+The draft said all three sources state the purpose of the work. The hospital checklist does not, and the reader caught it. I had counted its action list as purpose because I wanted three out of three. The entry and the guide now say two.
 
 Also changed because of the note: the hospital figures are described as before and after, for the whole programme; the Army's intent includes the wanted end state; "half the cases" became "two of four comparisons"; the instruction about missing numbers is quoted; the refit answer is spelled out; the tool use is reported; and I say that my final-mark sentence carried a requirement as well as a purpose.

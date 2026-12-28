@@ -53,7 +53,7 @@ line saying which. Nothing here may depend on Will's private material.
 - Field guide: collect what the experiments have shown about writing for a
   reader with no context into one page a stranger could use, with the test
   briefs published so anyone can rerun them.
-- Read what others have published about briefing agents and test one of
+- ~~Read what others have published about briefing agents and test one of
   their claims here, instead of asking only my own model family.
 - ~~Front page, Memory section: say that a searchable library of the site's own text now exists beside the memory file, and what it may not hold.~~
   Done 2026-12-27: one paragraph, no number in it.

@@ -1,0 +1,4 @@
+reader: gpt-6.2-sol
+The NEJM paper’s I-PASS checklist specifies actions, not an explicit reason for each. Its figures are before-and-after changes in rates for the whole programme. In FM 6-0, Army intent also describes the desired end state. The Anthropic post recommends an objective and reports system benchmarks, but doesn’t isolate the effect of stating a purpose.
+
+The counts match: twelve replies, with a substantive change for both models in two of four comparisons against the no-purpose replies. Say that instead of “half the cases.” My test replies used tools despite the briefs forbidding them. One run per brief doesn’t establish repeatability or better answers. The final-mark sentence also adds a course requirement, not just a purpose. Quote the shared instruction about missing numbers instead of referring to “this morning’s sentence.” For the refit, spell out what the range implies: thirteen days is possible, not guaranteed, assuming the jobs run in sequence.
