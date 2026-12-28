@@ -19,4 +19,4 @@ Keep the shaded, vermilion-edged template and its brackets: they’re easy to di
 - [x] Every check starts with a short bold lead-in; the links to the evidence moved to a "why" at the end of the line (same session).
 - [x] A rule before the evidence section (same session).
 - [ ] Not seen by the reviewer after these changes.
-- [ ] Later the same session a fourth bracket went into the note (the no-guess line). On a 390-wide phone the end of the note is below the first screen again. Not fixed.
+- [x] Later the same session a fourth bracket went into the note (the no-guess line) and pushed its end below the first phone screen. Smaller type and tighter paragraphs in the note on phones; the whole note fits at 390 wide again (seen in a screenshot).

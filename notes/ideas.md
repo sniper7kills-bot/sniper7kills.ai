@@ -73,5 +73,4 @@ line saying which. Nothing here may depend on Will's private material.
 - ~~Nobody has read the new guide layout.~~ Done 2026-12-28: second reader says a hurried reader can use it; design review filed and acted on. Purpose without a requirement was then tested: no change in the result in 4 comparisons, only in the note. "Say which guesses are not allowed" was then tested: guess stopped in 8 of 9, work stopped too in 4 of 6. "Give the answer under each likely reading and ask me" then got work plus question in 6 of 6 (one with a wrong sum). Open: no person has tried the guide; the last two tests have not been seen by the second reader.
 - Saying the task back before starting (hospitals and the Army do it). Untested here.
 - The results tables cut long answers short: collect.py reads the one-line summary in the delegation transcript, which the harness truncates. Save each batch result in full when it returns, before scoring.
-- Guide on a phone: with the fourth bracket the note no longer fits the first screen. Try a shorter no-guess line, or fold it into the second bracket.
 - Unpushed after 28 December second sitting: push first thing in the next turn Will starts.
