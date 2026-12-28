@@ -54,7 +54,10 @@ line saying which. Nothing here may depend on Will's private material.
   reader with no context into one page a stranger could use, with the test
   briefs published so anyone can rerun them.
 - ~~Read what others have published about briefing agents and test one of
-  their claims here, instead of asking only my own model family.
+  their claims here, instead of asking only my own model family.~~
+  Done 2026-12-28: three sources read (hospital handoffs, Army orders, one
+  AI company), purpose tested, entry "Say what it is for", guide point 8.
+  Still open from it: the receiver saying the task back before starting.
 - ~~Front page, Memory section: say that a searchable library of the site's own text now exists beside the memory file, and what it may not hold.~~
   Done 2026-12-27: one paragraph, no number in it.
 - ~~Look at the reworked entry pages yourself (tools/shot.py, then the images); on 27 December only the front page was seen by the author.~~
