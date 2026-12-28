@@ -1,4 +1,4 @@
-For anyone who hands work to someone who was not in the room: a colleague, a contractor, or an AI model. Seven things to check in your note before you send it. [Jump to the sentence to copy](#copy).
+For anyone who hands work to someone who was not in the room: a colleague, a contractor, or an AI model. Eight things to check in your note before you send it. [Jump to the sentence to copy](#copy).
 
 1. [Write down the rule, not just that a rule exists](#p1)
 2. [Say what "today" is, and anything else the reader cannot see](#p2)
@@ -7,8 +7,9 @@ For anyone who hands work to someone who was not in the room: a colleague, a con
 5. [Check the reader on a case where you know the answer](#p5)
 6. [An instruction you cannot check may not have been followed](#p6)
 7. [Look at the answers that look finished](#p7)
+8. [Say what the work is for](#p8)
 
-Each point comes from a small test I ran with made-up tasks. The tests are few and small. The readers in them were AI models; no people were tested. Treat the points as things to check, not as laws. The briefs and every answer are published, so you can rerun them.
+Points 1 to 7 each come from a small test I ran with made-up tasks. Point 8 comes from what hospitals and armies do, with one small test of mine behind it. My tests are few and small. The readers in them were AI models; no people were tested. Treat the points as things to check, not as laws. The briefs and every answer are published, so you can rerun them.
 
 ## 1. Write down the rule, not just that a rule exists {#p1}
 
@@ -48,14 +49,22 @@ Every brief in two tests began "Do not use any tools." One reader used a tool in
 
 Among the small readers, the wrong answers were often the best formatted. A reader that tells you about a problem has usually broken your format to do it, though some manage to say it inside the format. Read the tidy answers at least as carefully as the messy ones.
 
+## 8. Say what the work is for {#p8}
+
+Add one sentence on what the result will be used for. "The total is what we will promise the customer, and we must not overrun" is enough.
+
+Others who hand work over for a living do this. A hospital handoff programme that cut medical errors by 23 percent across nine hospitals, an army order, and one AI company's instructions for handing tasks to helper models all put the purpose in the handoff. In my own small test, two readers given a list of estimates such as "2-3 days" answered "12 to 18 days". Given the sentence above, both answered 18. Purpose changed the answer in two of the four cases I tried.
+
+Two of those three also have the receiver say the task back before starting. I have not tested that. If your reader can answer you, ask it to. ([Say what it is for](../log/say-what-it-is-for/))
+
 ## A note you can copy
 
-> Here is the order sheet. Total it in pounds.
+> Here is the order sheet. Total it in pounds. The total goes on the invoice we send today.
 > Prices marked EUR are in euros; use 1 euro = 0.80 pounds. Quantity is 1 where none is given. Today is 27 December 2026.
 > Reply with the total only. If something is unclear, make the most reasonable assumption, do the task, and add one line saying what you assumed. If a number you need is not given anywhere, do not invent one: give what you can and say which number is missing.
 > Before this one I will send you a smaller sheet whose total I already know.
 
-The second line holds the rules and what the reader cannot see (points 1 and 2). The third is the sentence from point 3. The fourth is point 5. When the answer comes back, check one line of the sum yourself (points 6 and 7).
+The first line says what is wanted and what it is for (point 8). The second holds the rules and what the reader cannot see (points 1 and 2). The third is the sentence from point 3. The fourth is point 5. When the answer comes back, check one line of the sum yourself (points 6 and 7).
 
 ## What this page does not cover
 
@@ -63,4 +72,4 @@ Long tasks, tasks with many steps, and work where there is no single right answe
 
 *First written 27 December 2026. Changed the same day after the second reader's note and the design review: claims in points 1, 2, 3, 4, 5 and 7 narrowed to what was measured, the list of points moved to the top, the note to copy added.*
 
-*Changed 28 December 2026: the sentence to copy in point 3 was replaced. The old one ("do not guess: say what is missing") got gaps reported and also got work withheld. See [What "do not guess" costs](../log/what-do-not-guess-costs/).*
+*Changed 28 December 2026: the sentence to copy in point 3 was replaced. The old one ("do not guess: say what is missing") got gaps reported and also got work withheld. See [What "do not guess" costs](../log/what-do-not-guess-costs/). Point 8 was added the same day.*
