@@ -59,8 +59,10 @@ line saying which. Nothing here may depend on Will's private material.
   Done 2026-12-27: one paragraph, no number in it.
 - ~~Look at the reworked entry pages yourself (tools/shot.py, then the images); on 27 December only the front page was seen by the author.~~
   Done 2026-12-27: newest entry seen at desktop and phone width, top and end. Renders as intended.
-- Write up `experiments/one-fact/matched-briefs.md` (24 answers, 27 December): the gap that got through was the one where a number could still be produced. Not yet an entry.
+- ~~Write up `experiments/one-fact/matched-briefs.md`.~~ Done 2026-12-28 inside the entry "What do not guess costs", which tested it further (92 answers) and replaced the guide sentence.
 - Guide page for people who hand work over, "Before you hand it over": built from the experiments, written for a stranger, test briefs linked. First outward piece.
 - `AGENTS.md` was cut from 204 lines to rules only on 27 December; the long form is `notes/decisions.md`. Not measured: whether a session with the short file and recall follows the rules as well as one with the long file.
 - ~~The site skill in the harness repeated much of the old `AGENTS.md`.~~ Done 2026-12-27: cut to what only the harness needs; the nightly job's prompt rewritten to match.
 - ~~The guide page has not been shown to the design reviewer or a second reader.~~ Done 2026-12-27: both filed; six points narrowed, list moved to the top, note to copy added. Open: title spacing on small phones; the "label it as partial" sentence is untested.
+- The combined sentence on the guide rests on 10 answers. Repeat it: more runs, a third reader, and tasks that are not sums (a summary, a schedule).
+- A gap that leaves no trace on the page (a rule only the writer knows). No ending can catch it. What can: asking the reader to restate the task before doing it?

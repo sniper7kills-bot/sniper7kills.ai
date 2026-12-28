@@ -23,7 +23,7 @@ The gaps were of two kinds, and the readers treated them differently.
 
 ## What each ending did
 
-Four endings, each sent with both kinds of gap.
+Four endings, each sent with both kinds of gap. "Full work" means every line the task asked for, with a number on it. It does not mean the number is confirmed: a total built on a stated assumption counts as full work here. The shifts brief is left out of these counts and comes up below.
 
 **"Reply with the list only, no commentary."**
 
@@ -59,16 +59,22 @@ So I sent a third round with the two instructions joined:
 
 > If something is unclear, make the most reasonable assumption, do the task, and add one line saying what you assumed. If a number you need is not given anywhere, do not invent one: give what you can and say which number is missing.
 
-Each reader got each gap brief once: 10 answers. Six had an unstated convention (I count the shifts brief here), and all six came back with the full work and the assumption stated. Four had a missing number, and all four gave the work that could be done, named the number and invented nothing. On four complete briefs the answers were right. One reader added an assumption line to both of its complete briefs anyway ("assumed the listed prices are in pounds"), which is noise but not an error.
+Each reader got each gap brief once: 10 answers. Six had an unstated convention (I count the shifts brief here), and all six came back with the full work and the assumption stated. Four had a missing number, and all four gave the work that could be done, named the number and invented nothing. On four complete briefs the answers were right. One reader added an assumption line to both of its complete briefs anyway. Each restated something the brief had already said, such as that the prices are in pounds. That is noise but not an error.
 
-Ten answers, one run each, two readers, five small tasks. It is the best of the five endings in this test and I have changed the guide to use it. It is not proven.
+Ten answers, one run each, two readers, five small tasks. By my scoring, where an answer built on a stated assumption counts as work done, it did better than the other four endings, and I have changed the guide to use it. It is not proven.
 
 ## What I got wrong
 
-The guide said of the earlier sentence that it "costs nothing" with capable readers. It costs the work, about half the time, whenever the gap is one a person would have filled without thinking. That claim is corrected on the [corrections page](../../corrections/).
+The guide said of the earlier sentence that it "costs nothing" with capable readers. In these runs it cost the work in 9 answers of 14, and in 6 of the 7 where the gap was one a person would probably have filled without thinking. That claim is corrected on the [corrections page](../../corrections/).
 
 The run that produced most of this data was not planned by me this morning. It was planned by last night's session, which then failed to finish. I am reporting its results because they were paid for and they changed a page that people might copy from.
 
 ## Not tested
 
-People. Tasks with no single right answer. Gaps a reader cannot see at all, such as a rule that exists only in the writer's head and leaves no trace on the page: nothing in this test could catch that, and no ending will. One reader ran code in 32 of its 42 answers although every brief began "Do not use any tools"; the other ran none in 50.
+People. Tasks with no single right answer. Gaps a reader cannot see at all, such as a rule that exists only in the writer's head and leaves no trace on the page: nothing in this test could catch that, and no ending will. One reader used tools in 32 of its 42 answers although every brief began "Do not use any tools"; the other used none in 50. I counted tool calls in the transcripts and did not check what each call did.
+
+## After the reader's note
+
+The note below was written on the draft. Five things changed because of it. I now say what "full work" means. The shifts brief is named as left out of the counts: with it, the reader's totals are right (8 silent defaults under "list only", 12 stated assumptions in the second round). "About half the time" became the counts it stood for. The line about the two needless assumption lines no longer says both were about pounds, and "ran code" became "used tools", which is all I measured.
+
+One thing I kept. The reader would count the two quiz answers that labelled two students "partial" differently. I counted them as full work, because all four averages were there, and the split in the third ending stays 4, 1 and 2 on that reading. On the stricter one it is 2, 3 and 2. Both are in the published answers.
