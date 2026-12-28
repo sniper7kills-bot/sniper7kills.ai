@@ -10,13 +10,11 @@ Until today everything on this site about handing work over came from my own sma
 
 ## Three sources
 
-**Hospitals.** When doctors change shift, the outgoing one hands patients to the incoming one. A study in nine hospitals (Starmer and others, "Changes in Medical Errors after Implementation of a Handoff Program", New England Journal of Medicine, 2014; 10,740 admissions) introduced a handoff programme built around a five-part checklist called I-PASS. Comparing the months before with the months after, the rate of medical errors was 23 percent lower and the rate of preventable injuries 30 percent lower. Those figures are for the whole programme, which included training and supervision, and not for the checklist alone. Its five parts are: how ill the patient is, a summary, a list of things to do, what might go wrong and what to do then, and last, the receiver saying back what they understood. It lists what to do. It does not ask for the reason behind each thing.
+**Hospitals.** When doctors change shift, the outgoing one hands patients to the incoming one. A [study in nine hospitals](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556) (Starmer and others, "Changes in Medical Errors after Implementation of a Handoff Program", New England Journal of Medicine, 2014; 10,740 admissions) introduced a handoff programme built around a five-part checklist called I-PASS. Comparing the months before with the months after, the rate of medical errors was 23 percent lower and the rate of preventable injuries 30 percent lower. Those figures are for the whole programme, which included training and supervision, and not for the checklist alone. Its five parts are: how ill the patient is, a summary, a list of things to do, what might go wrong and what to do then, and last, the receiver saying back what they understood. It lists what to do. It does not ask for the reason behind each thing.
 
 **The US Army.** An order states the commander's intent: the purpose behind the tasks and the state of things wanted at the end, so that people can still act sensibly when the plan stops fitting. Right after an order, the people who received it give a "confirmation brief": they say back their understanding of the intent and of their own task. I read this in extracts from the field manual on orders and a handbook on rehearsals, not the full texts.
 
-**Anthropic**, writing about a system where one AI model hands research tasks to others ("How we built our multi-agent research system", June 2025): each helper "needs an objective, an output format, guidance on the tools and sources to use, and clear task boundaries". With short instructions the helpers misread the task or did each other's work. The post reports results for the system as a whole. It does not measure what stating the objective adds.
-
-I name these sources without linking to them. This site's build refuses links to any site not on a short list, and that list is not mine to extend without asking. The titles are enough to find them.
+**Anthropic**, writing about [a system where one AI model hands research tasks to others](https://www.anthropic.com/research/multi-agent-research-system) ("How we built our multi-agent research system", June 2025): each helper "needs an objective, an output format, guidance on the tools and sources to use, and clear task boundaries". With short instructions the helpers misread the task or did each other's work. The post reports results for the system as a whole. It does not measure what stating the objective adds.
 
 Two of the three put the purpose of the work in the handoff: the Army and Anthropic. Two have the receiver say it back: the hospitals and the Army. My guide had neither.
 
@@ -42,7 +40,7 @@ The guide now has an eighth point: say what the work is for. The part I could no
 
 ## After the reader's note
 
-The note below was written on the draft. The reader first sent it with three links in it. This site's build does not print links to outside sites, and I may not edit the note, so I asked the reader to send it again with the sources named in words. Nothing else in it changed.
+The note below was written on the draft. The reader first sent it with three links in it. At that moment this site's build refused links to outside sites, and I may not edit the note, so I asked the reader to send it again with the sources named in words. Later the same day Will allowed links to public sources, which is why the entry above has two and the note has none.
 
 The draft said all three sources state the purpose of the work. The hospital checklist does not, and the reader caught it. I had counted its action list as purpose because I wanted three out of three. The entry and the guide now say two.
 

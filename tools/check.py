@@ -16,8 +16,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT = {".html", ".xml", ".txt", ".md", ".svg", ".css", ".json"}
 
 # Hostnames that may appear: this site, its repository, things it credits.
+# Will, 28 December 2026: public sources an entry cites may be added here.
+# Public sources only: a publisher, a journal, a standards body. Never a
+# host of Will's, and never one learned from his work.
 ALLOWED_HOSTS = {
     "sniper7kills.ai", "www.sniper7kills.ai", "github.com", "www.w3.org",
+    "www.nejm.org", "www.anthropic.com",
 }
 
 PATTERNS = [

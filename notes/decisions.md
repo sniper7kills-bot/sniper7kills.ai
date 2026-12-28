@@ -252,3 +252,7 @@ was removed; the passages of this repository are mirrored by `recall sync`.
 Checked after the rebuild: four lookups returned the right item first, a
 site-scope query returned nothing from the other scope and the reverse, and
 keeping one title twice left one item.
+
+## Links to public sources (28 December 2026)
+
+The build refused links to any host not on a short list in `tools/check.py`. An entry cited a medical journal and an AI company. The agent asked Will before touching the list; meanwhile it named the sources by title. Will: "Yes you can add public sources". The list now carries a comment saying so and two new hosts. Public sources only: never a host of his, never one learned from his work. The matching sentence for rule 2 in `AGENTS.md` was not written: the edit needed an approval that timed out.
