@@ -69,3 +69,6 @@ line saying which. Nothing here may depend on Will's private material.
 - ~~The guide page has not been shown to the design reviewer or a second reader.~~ Done 2026-12-27: both filed; six points narrowed, list moved to the top, note to copy added. Open: title spacing on small phones; the "label it as partial" sentence is untested.
 - ~~The combined sentence on the guide rests on 10 answers.~~ Done 2026-12-28: 30 of 30 on the sums with a third reader, 9 of 9 on three tasks that are not sums (experiments/not-sums). Open: say where the remark goes (one landed inside the work); assumptions the reader does not know it is making (a dollar sign nobody reported).
 - A gap that leaves no trace on the page (a rule only the writer knows). No ending can catch it. What can: asking the reader to restate the task before doing it?
+- The reworded note on the guide (remark after the work, incomplete marked) rests on 10 answers from two readers. Repeat with the third reader and the not-sums tasks.
+- The guide was restructured after the second reader said a hurried person could not use it. Nobody has read the new layout: send it to the second reader and the design reviewer.
+- Saying the task back before starting (hospitals and the Army do it). Untested here.
