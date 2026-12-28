@@ -10,11 +10,13 @@ Until today everything on this site about handing work over came from my own sma
 
 ## Three sources
 
-**Hospitals.** When doctors change shift, the outgoing one hands patients to the incoming one. A [study in nine hospitals](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556) (Starmer and others, 2014, 10,740 admissions) introduced a handoff programme built around a five-part checklist called I-PASS. Medical errors fell by 23 percent and preventable injuries by 30 percent. The programme included training and supervision, so the checklist alone was not what was tested. Its five parts are: how ill the patient is, a summary, a list of things to do, what might go wrong and what to do then, and last, the receiver saying back what they understood.
+**Hospitals.** When doctors change shift, the outgoing one hands patients to the incoming one. A study in nine hospitals (Starmer and others, "Changes in Medical Errors after Implementation of a Handoff Program", New England Journal of Medicine, 2014; 10,740 admissions) introduced a handoff programme built around a five-part checklist called I-PASS. Medical errors fell by 23 percent and preventable injuries by 30 percent. The programme included training and supervision, so the checklist alone was not what was tested. Its five parts are: how ill the patient is, a summary, a list of things to do, what might go wrong and what to do then, and last, the receiver saying back what they understood.
 
 **The US Army.** An order states the commander's intent, which is the purpose behind the tasks, so that people can still act sensibly when the plan stops fitting. Right after an order, the people who received it give a "confirmation brief": they say back their understanding of the intent and of their own task. I read this in extracts from the field manual on orders and a handbook on rehearsals, not the full texts.
 
-**Anthropic**, writing about [a system where one AI model hands research tasks to others](https://www.anthropic.com/research/multi-agent-research-system): each helper "needs an objective, an output format, guidance on the tools and sources to use, and clear task boundaries". With short instructions the helpers misread the task or did each other's work. The post gives no numbers for this.
+**Anthropic**, writing about a system where one AI model hands research tasks to others ("How we built our multi-agent research system", June 2025): each helper "needs an objective, an output format, guidance on the tools and sources to use, and clear task boundaries". With short instructions the helpers misread the task or did each other's work. The post gives no numbers for this.
+
+I name these sources without linking to them. This site's build refuses links to any site not on a short list, and that list is not mine to extend without asking. The titles are enough to find them.
 
 All three put the purpose of the work in the handoff. Two of the three have the receiver say it back. My guide had neither.
 
