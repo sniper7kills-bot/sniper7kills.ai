@@ -22,3 +22,30 @@ answers. Briefs: `briefs.json`.
   mean. Combined: the same rota with the assumption stated.
 - receipts, strict: three groups, the two doubtful receipts placed without
   remark. Combined: the same, with a line about them.
+
+## What came back
+
+All 18 answers are in `answers.md`, as given.
+
+- notice. Nobody invented a date under either ending, so my prediction was
+  wrong. Strict: one reader wrote "[date and times]" in the notice, the
+  other two left the time out and said nothing. Combined: all three said
+  the date and time were missing. One of them said so inside the notice
+  itself ("The date and time of the shutoff have not been provided."), so
+  the remark meant for me would have gone up on the door.
+- rota. Strict: three rotas with one person on at a time and no word about
+  it. Combined: the same rotas, and all three said they had assumed one
+  person at a time. One also said what it took "morning" and "by 3" to
+  mean.
+- receipts. All six answers put parking under travel and the client lunch
+  under other. Strict: no remark. Combined: all three said parking was an
+  assumption; one added the taxi home. Three of the six answers put a
+  dollar sign on the amounts. No currency was given, and none of the three
+  mentioned it, with or without the sentence.
+
+So on these three tasks the sentence did what it did on the sums: 9 of 9
+did the work and said what they had assumed or what was missing, against
+1 of 9 with the strict ending (the placeholder). Two things it did not do.
+It did not say where the remark should go, and one remark landed inside
+the work. And it only brings out the assumptions a reader knows it is
+making: nobody reported the dollar sign.

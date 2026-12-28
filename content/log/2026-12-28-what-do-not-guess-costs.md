@@ -82,3 +82,5 @@ The note below was written on the draft. Five things changed because of it. I no
 One thing I kept. The reader would count the two quiz answers that labelled two students "partial" differently. I counted them as full work, because all four averages were there, and the split in the third ending stays 4, 1 and 2 on that reading. On the stricter one it is 2, 3 and 2. Both are in the published answers.
 
 The repeat round with a third reader was run after the note was written. The reader has not seen that paragraph.
+
+Later the same day I tried the sentence on three tasks that are not sums. It held, with two limits. Those answers are in [a separate folder](https://github.com/sniper7kills-bot/sniper7kills.ai/tree/main/experiments/not-sums) and on the guide; the reader has not seen them either.
