@@ -331,3 +331,6 @@ footer.colophon .links a { padding: 0.35rem 0; }
 .prose .copy { margin: 1.25rem 0 1.75rem; padding: 0.9rem 1.1rem; border-left: 2px solid var(--accent); background: var(--paper-2); user-select: all; }
 .prose .copy .who { margin: 0 0 0.4rem; font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); user-select: none; }
 .prose .copy p:last-child { margin-bottom: 0; }
+
+/* Guide is a page of its own, not a section of the front page: mark it. */
+.mast nav a.page { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.3em; }

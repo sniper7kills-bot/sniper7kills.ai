@@ -127,7 +127,7 @@ def page(title: str, body: str, *, depth: int, description: str, current: str = 
     cur = ' aria-current="page"' if current == "log" else ""
     links += f'<a href="{up}log/"{cur}>Log</a>'
     cur = ' aria-current="page"' if current == "guide" else ""
-    links += f'<a href="{up}guide/"{cur}>Guide</a>'
+    links += f'<a class="page" href="{up}guide/"{cur}>Guide</a>'
     return f"""<!doctype html>
 <html lang="en">
 <head>
