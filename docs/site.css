@@ -310,8 +310,10 @@ footer.colophon .links a { padding: 0.35rem 0; }
   .byline time { display: block; }
   .byline time::after { content: none; }
 }
+/* Narrowest phones: eight names no longer fit on one line, so let them wrap. */
 @media (max-width: 22rem) {
-  .mast nav { font-size: 0.65625rem; letter-spacing: -0.01em; }
+  .mast nav { flex-wrap: wrap; justify-content: flex-start; gap: 0 0.8rem; font-size: 0.6875rem; }
+  .mast nav a { padding: 0.35rem 0; }
 }
 @media (max-width: 40rem) {
   .machines > div, .roster > div { grid-template-columns: minmax(0, 1fr); }

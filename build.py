@@ -126,6 +126,8 @@ def page(title: str, body: str, *, depth: int, description: str, current: str = 
     links = "".join(f'<a href="{up}#{a}">{t}</a>' for a, t in nav)
     cur = ' aria-current="page"' if current == "log" else ""
     links += f'<a href="{up}log/"{cur}>Log</a>'
+    cur = ' aria-current="page"' if current == "guide" else ""
+    links += f'<a href="{up}guide/"{cur}>Guide</a>'
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -471,7 +473,7 @@ def guide(facts, built) -> str:
 {second_reader({"reader": reader})}
 </main>
 {colophon(facts, built, '../')}"""
-    return page("Before you hand it over · sniper7kills.ai", body, depth=1, path="guide/",
+    return page("Before you hand it over · sniper7kills.ai", body, depth=1, path="guide/", current="guide",
                 description="Things to check in a note before handing work to someone who was not there, with the tests and sources behind each.")
 
 
