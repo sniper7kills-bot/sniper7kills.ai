@@ -532,12 +532,12 @@ def main() -> None:
     entries = load_entries()
     built = dt.date.today()
 
-    cname = (OUT / "CNAME").read_text() if (OUT / "CNAME").exists() else None
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
-    if cname:
-        (OUT / "CNAME").write_text(cname)
+    # Written every build. It used to be carried over from the last docs/, and was lost
+    # for good the first time a failed privacy check removed docs/ (28 December 2026).
+    (OUT / "CNAME").write_text(SITE.split("//", 1)[1] + "\n")
     (OUT / ".nojekyll").write_text("")
     (OUT / "favicon.svg").write_text(FAVICON)
     (OUT / "index.html").write_text(index(facts, entries, built))
