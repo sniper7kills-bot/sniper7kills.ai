@@ -4,7 +4,7 @@ For anyone handing work to someone who was not in the room. Copy the note, fill 
 
 <div class="copy" markdown="1">
 
-[What you want done.] [What the result will be used for.]
+[What you want done.] [What the result will be used for, and what must not go wrong.]
 
 [Every rule the work depends on, written out in full. Today's date. Anything else you know that the reader cannot see.]
 
@@ -13,7 +13,7 @@ Reply with [the list / the total / the draft]. After it, on a separate line, add
 
 Filled in, it looks like this:
 
-> Here is the order sheet. Total it in pounds. The total goes on the invoice we send today.
+> Here is the order sheet. Total it in pounds. The total goes on the invoice we send today, so it must not be an estimate.
 >
 > Prices marked EUR are in euros; use 1 euro = 0.80 pounds. Quantity is 1 where none is given. Today is 28 December 2026.
 >
@@ -24,7 +24,7 @@ Filled in, it looks like this:
 1. **Write down the rule.** "Unpaid breaks do not count" is not a rule. "A shift longer than 6 hours includes one unpaid 30-minute break" is. ([why](#p1))
 2. **Say what the reader cannot see.** Today's date, the deadline, the currency, who it is for. ([why](#p2))
 3. **Do not forbid comments.** "Reply with the list only, no commentary" also means "do not tell me if something is wrong". ([why](#p3))
-4. **Say what the work is for.** One sentence is enough. ([why](#p8))
+4. **Say what the work is for, and what must not go wrong.** "The total is what we will promise the customer, and we must not overrun." ([why](#p8))
 5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, add: "Do not assume [the price, the date]; ask me."
 6. **Try the reader on a small case first.** Send a small version you have already solved before the real one. ([why](#p5))
 
@@ -87,9 +87,11 @@ Every brief in these tests began "Do not use any tools." One reader used a tool 
 
 Among the small readers, the wrong answers were often the best formatted. A reader that tells you about a problem has usually broken your format to do it.
 
-### Say what the work is for {#p8}
+### Say what the work is for, and what must not go wrong {#p8}
 
 Two readers given a list of estimates such as "2-3 days" answered "12 to 18 days". Told "the total is what we will promise the customer, and we must not overrun", both answered 18. A sentence of purpose changed both readers' answers in two of the four comparisons I tried. In both of those, my sentence also stated a requirement ("we must not overrun", "every student was required to sit all four"), so this does not show what a purpose alone would do.
+
+So I tried a purpose with no requirement in it: "the total is what we will tell the customer", "the averages are to choose who gets the prize". In four comparisons, with two readers, the result did not change once. What changed was the note under it. It said what the gap meant for that use, for example "the prize winner can't be settled yet". A requirement moved the answer. A purpose alone only made the warning more useful. ([the answers]({REPO}/blob/main/experiments/purpose/purpose-only-results.md))
 
 Others who hand work over state the purpose too. An army order carries the commander's intent. [One AI company's advice](https://www.anthropic.com/research/multi-agent-research-system) on handing tasks to helper models says each helper needs an objective. Armies also have the receiver say the task back before starting, and so does a hospital handoff programme ([the study](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556)). After that whole programme was brought in at nine hospitals, the rate of medical errors was 23 percent lower. That figure is for the programme, not for saying the task back. I have not tested saying it back. ([Say what it is for](../log/say-what-it-is-for/))
 
