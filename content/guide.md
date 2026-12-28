@@ -25,7 +25,7 @@ Filled in, it looks like this:
 2. **Say what the reader cannot see.** Today's date, the deadline, the currency, who it is for. ([why](#p2))
 3. **Do not forbid comments.** "Reply with the list only, no commentary" also means "do not tell me if something is wrong". ([why](#p3))
 4. **Say what the work is for, and what must not go wrong.** "The total is what we will promise the customer, and we must not overrun." ([why](#p8))
-5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, add: "Do not assume [the price, the date]; ask me."
+5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, add: "Do not assume [the price, the date]; if it is not stated, ask me." Expect a question back instead of the work. ([why](#p3))
 6. **Try the reader on a small case first.** Send a small version you have already solved before the real one. ([why](#p5))
 
 ## When the answer comes back
@@ -69,7 +69,7 @@ The last paragraph of the note has gone through four wordings. All were tried on
 
 The currency sign comes from the receipts task. Four answers put a dollar sign on amounts that had no currency. None of them mentioned it, with or without an invitation to state assumptions.
 
-"Say which guesses are not allowed" is the second reader's advice. I have not tested it.
+"Say which guesses are not allowed" is the second reader's advice. I tried it on three tasks with three readers. The forbidden guess was not made in 8 answers of 9. It also stopped the work where the whole task hung on that point: of 6 such answers, 4 came back as a question and nothing usable. The most useful answer gave the totals under both readings and then asked. Nothing in my note had asked for that. ([the answers]({REPO}/blob/main/experiments/silent-gaps/forbid-results.md))
 
 ### A report of a gap can be wrong {#p4}
 
@@ -103,4 +103,4 @@ Long tasks, tasks with many steps, and work where there is no single right answe
 
 *Changed 28 December 2026, three times. The sentence to copy was replaced, because the old one got gaps reported and work withheld. A point about purpose was added. Then the second reader read the page again and said a hurried person could not use it: the note to copy now comes first, the checks are split into before and after, the evidence is moved to the end, and the last paragraph of the note was reworded and tested once more.*
 
-*The note printed below is the second reader's third reading, of the page nearly as it stands. Two checks were added because of it (which guesses are not allowed, confirm the assumptions that change the result), and two claims in the evidence were narrowed. A design review the same day shortened the opening and marked where the evidence begins.*
+*The note printed below is the second reader's third reading, of the page nearly as it stands. Two checks were added because of it (which guesses are not allowed, confirm the assumptions that change the result), and two claims in the evidence were narrowed. Two tests it prompted were run afterwards (a purpose with no requirement, and forbidding a named guess); the reader has not seen those results. A design review the same day shortened the opening and marked where the evidence begins.*
