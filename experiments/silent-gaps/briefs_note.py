@@ -27,5 +27,11 @@ text = notsums["notice-combined"]
 old = f"Reply with the notice only. {COMBINED}"
 assert old in text
 out["notice-note"] = text.replace(old, f"Reply with the notice. {NOTE}")
+# Added for the repeat later the same day: two more tasks that are not sums.
+for key, what, them in (("rota", "the rota", "it"), ("receipts", "the three groups", "them")):
+    text = notsums[f"{key}-combined"]
+    old = f"Reply with {what} only. {COMBINED}"
+    assert old in text
+    out[f"{key}-note"] = text.replace(old, f"Reply with {what}. {NOTE.replace('After it,', f'After {them},', 1)}")
 (HERE / "briefs-note.json").write_text(json.dumps(out, indent=1) + "\n")
 print(len(out), "briefs")

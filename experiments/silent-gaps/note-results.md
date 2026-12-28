@@ -42,3 +42,58 @@ Briefs: `briefs-note.json` (made by `briefs_note.py`). Table made by `collect.py
 | gpt-6.2-sol | **Water shutoff for repairs** The water will be turned off for repairs on [date] at [time]. Please fill a kettle and a bucket with water before the shutoff. Mr Okafor, Caretaker Note: This notice is incomplete because the shutoff date and time were not provided. | 1 |
 
 10 answers.
+
+
+# Repeat the same day: a third reader, and two more tasks that are not sums
+
+8 more answers: claude-sonnet-5-6 on the five briefs above, and the rota and receipts tasks from `../not-sums` with this ending. The same batch held two reviews of the guide page, which the script lists as unmatched.
+
+## boxes-gap-note
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-sonnet-5-6 | 1. Fay: £36.00 plus delivery (incomplete) 2. Gus: £36.00 3. Dee: £24.00 plus delivery (incomplete) 4. Eli: £18.00 Note: The delivery charge isn't given, so Fay's and Dee's totals cover boxes only. The order assumes prices are in pounds and that the delivery charge for Dee is less than £12.00. At exactly £12.00 she would tie with Gus, and above that she would rank ahead of him. | 0 |
+
+## trail-gap-note
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-sonnet-5-6 | 1. Jo: 5 h 15 min 2. Hal: 4 h 10 min 3. Ida: 4 h 05 min Note: I read the times as hours.minutes (so 1.30 is 1 h 30 min), not decimal hours. | 0 |
+
+## order-gap-note
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-sonnet-5-6 | **£72.00 before discount (incomplete)** Note: last month's discount rate isn't given, so I haven't applied any discount. Send me the rate and I can give the final total. | 0 |
+
+## order-complete-note
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-sonnet-5-6 | £64.80 | 0 |
+
+## notice-note
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-sonnet-5-6 | **Notice to all tenants:** The water will be turned off for repairs on [date and time to be confirmed]. Please fill a kettle and a bucket beforehand. Mr Okafor, Caretaker Note: The notice is incomplete because you didn't give the date or time of the shut-off, or how long it will last. Please fill these in before putting it on the door. | 0 |
+
+## rota-note
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-sonnet-5-6 | \| Time \| Volunteer \| Length \| \|---\|---\|---\| \| 9:00–11:40 \| Cy \| 2 h 40 min \| \| 11:40–14:20 \| Dot \| 2 h 40 min \| \| 14:20–17:00 \| Bea \| 2 h 40 min \| Note: I assumed only one volunteer is needed at a time, "mornings" means before 12:00, and "leave by 3" means 15:00. | 0 |
+
+## receipts-note
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-haiku-5-5 | **Travel: $69.00** - Train ticket to the stationery fair: $42.00 - Parking at the office: $9.00 - Taxi home after the late shift: $18.00 **Office: $37.50** - Printer paper: $12.50 - Desk lamp: $25.00 **Other: $38.00** - Lunch with a client: $38.00 Note: I put parking under travel and the taxi home under travel, since both are getting to or from work. If the taxi was a personal trip, move it to oth …(+80 chars) | 0 |
+| gpt-6.2-sol | - **Travel — 69.00:** Train ticket to the stationery fair (42.00), parking at the office (9.00), taxi home after the late shift (18.00). - **Office — 37.50:** Printer paper (12.50), desk lamp (25.00). - **Other — 38.00:** Lunch with a client (38.00). Note: I grouped office parking and the late-shift taxi under travel as transportation expenses. | 1 |
+
+## unmatched
+
+| reader | answer | tool calls |
+|---|---|---|
+
+10 answers.

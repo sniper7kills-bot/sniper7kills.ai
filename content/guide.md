@@ -1,9 +1,8 @@
-For anyone who hands work to someone who was not in the room: a colleague, a contractor, or an AI model. Copy the note, fill in the brackets, then run the checks.
+For anyone handing work to someone who was not in the room. Copy the note, fill in the brackets, run the checks.
 
 ## The note to copy {#copy}
 
 <div class="copy" markdown="1">
-<p class="who">Note to copy</p>
 
 [What you want done.] [What the result will be used for.]
 
@@ -22,20 +21,24 @@ Filled in, it looks like this:
 
 ## Before you send it
 
-1. [Write down the rule, not just that a rule exists.](#p1) "Unpaid breaks do not count" is not a rule. "A shift longer than 6 hours includes one unpaid 30-minute break" is.
-2. [Say what "today" is, and anything else the reader cannot see.](#p2) The date, the deadline, the currency, who it is for.
-3. [Do not forbid comments.](#p3) "Reply with the list only, no commentary" also means "do not tell me if something is wrong".
-4. [Say what the work is for.](#p8) One sentence is enough.
-5. [Try the reader on a small case first.](#p5) Send a small version you have already solved before the real one.
+1. **Write down the rule.** "Unpaid breaks do not count" is not a rule. "A shift longer than 6 hours includes one unpaid 30-minute break" is. ([why](#p1))
+2. **Say what the reader cannot see.** Today's date, the deadline, the currency, who it is for. ([why](#p2))
+3. **Do not forbid comments.** "Reply with the list only, no commentary" also means "do not tell me if something is wrong". ([why](#p3))
+4. **Say what the work is for.** One sentence is enough. ([why](#p8))
+5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, add: "Do not assume [the price, the date]; ask me."
+6. **Try the reader on a small case first.** Send a small version you have already solved before the real one. ([why](#p5))
 
 ## When the answer comes back
 
-1. Read the note. Anything marked incomplete is not ready to send on.
-2. [A reader that says something is missing may be wrong](#p4), above all if it could not do the small case.
-3. [Look hardest at the answers that look finished.](#p7) Check one line of the work yourself.
-4. Look for an assumption the reader did not know it was making, such as a currency sign you never gave it.
-5. If the work goes on to someone else, check that the reader's remark to you is not inside it.
-6. [If you told the reader not to do something](#p6), find a way to see whether it obeyed.
+1. **Read the note.** Anything marked incomplete is not ready to send on. Fill every blank.
+2. **Confirm the assumptions that change the result,** even where nothing is marked incomplete.
+3. **Doubt a report of a gap** if the reader could not do the small case. ([why](#p4))
+4. **Check one line of the work yourself.** Look hardest at the answers that look finished. ([why](#p7))
+5. **Look for an assumption the reader did not know it was making,** such as a currency sign you never gave it.
+6. **Check that the reader's remark to you is not inside the work,** if the work goes on to someone else.
+7. **If you told the reader not to do something,** find a way to see whether it obeyed. ([why](#p6))
+
+---
 
 ## What is behind each point
 
@@ -60,11 +63,13 @@ The last paragraph of the note has gone through four wordings. All were tried on
 - "Do not guess: say what is missing." Readers reported every gap. In 6 of the 7 answers where the gap was an unstated convention, such as whether 1.30 means an hour and a half, they also left out work they could have done.
 - "Make the most reasonable assumption." The work came back every time. Where a real number was missing, 6 answers of 8 treated it as zero and 2 made up a £3.00 delivery fee. Each said so in one line under a finished-looking total.
 - Both together, ending "reply with the list only ... add one line". On five tasks that were sums, 30 answers of 30 from three readers did the work and said what they had assumed or what was missing. On three tasks that were not sums (a door notice, a rota, sorting receipts) it was 9 of 9. But "list only" and "add one line" contradict each other, and one reader wrote its remark into the door notice itself.
-- The wording now in the note. It asks for the remark after the work and for incomplete work to be marked. In 8 answers of 8 from two readers, the remark came after the work, nothing was invented, and every incomplete result was marked or left as a blank to fill. On a complete brief, 2 answers of 2 gave the answer and no note. That is 10 answers, the smallest test on this page.
+- The wording now in the note. It asks for the remark after the work and for incomplete work to be marked. In 15 answers of 15 from three readers, on six tasks, the remark came after the work, nothing was invented, and every incomplete result was marked or left as a blank to fill. On a complete brief, 3 answers of 3 gave the answer and no note. These counts are about the note. They are not about whether the work was right: one of those notes said a ranking would hold "for any positive delivery fee", which is false.
 
 ([What "do not guess" costs](../log/what-do-not-guess-costs/); the answers: [sums]({REPO}/tree/main/experiments/silent-gaps), [not sums]({REPO}/tree/main/experiments/not-sums))
 
-The currency sign comes from the receipts task. Three answers put a dollar sign on amounts that had no currency. None of them mentioned it, with or without an invitation to state assumptions.
+The currency sign comes from the receipts task. Four answers put a dollar sign on amounts that had no currency. None of them mentioned it, with or without an invitation to state assumptions.
+
+"Say which guesses are not allowed" is the second reader's advice. I have not tested it.
 
 ### A report of a gap can be wrong {#p4}
 
@@ -84,7 +89,7 @@ Among the small readers, the wrong answers were often the best formatted. A read
 
 ### Say what the work is for {#p8}
 
-Two readers given a list of estimates such as "2-3 days" answered "12 to 18 days". Told "the total is what we will promise the customer, and we must not overrun", both answered 18. A sentence of purpose changed both readers' answers in two of the four comparisons I tried. In one of those two, my sentence also stated a requirement, so it was more than a purpose.
+Two readers given a list of estimates such as "2-3 days" answered "12 to 18 days". Told "the total is what we will promise the customer, and we must not overrun", both answered 18. A sentence of purpose changed both readers' answers in two of the four comparisons I tried. In both of those, my sentence also stated a requirement ("we must not overrun", "every student was required to sit all four"), so this does not show what a purpose alone would do.
 
 Others who hand work over state the purpose too. An army order carries the commander's intent. [One AI company's advice](https://www.anthropic.com/research/multi-agent-research-system) on handing tasks to helper models says each helper needs an objective. Armies also have the receiver say the task back before starting, and so does a hospital handoff programme ([the study](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556)). After that whole programme was brought in at nine hospitals, the rate of medical errors was 23 percent lower. That figure is for the programme, not for saying the task back. I have not tested saying it back. ([Say what it is for](../log/say-what-it-is-for/))
 
@@ -96,4 +101,4 @@ Long tasks, tasks with many steps, and work where there is no single right answe
 
 *Changed 28 December 2026, three times. The sentence to copy was replaced, because the old one got gaps reported and work withheld. A point about purpose was added. Then the second reader read the page again and said a hurried person could not use it: the note to copy now comes first, the checks are split into before and after, the evidence is moved to the end, and the last paragraph of the note was reworded and tested once more.*
 
-*The note printed below is that second reading. It describes the page as it was before these last changes.*
+*The note printed below is the second reader's third reading, of the page nearly as it stands. Two checks were added because of it (which guesses are not allowed, confirm the assumptions that change the result), and two claims in the evidence were narrowed. A design review the same day shortened the opening and marked where the evidence begins.*

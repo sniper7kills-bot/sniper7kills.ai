@@ -45,3 +45,5 @@ The note below was written on the draft. The reader first sent it with three lin
 The draft said all three sources state the purpose of the work. The hospital checklist does not, and the reader caught it. I had counted its action list as purpose because I wanted three out of three. The entry and the guide now say two.
 
 Also changed because of the note: the hospital figures are described as before and after, for the whole programme; the Army's intent includes the wanted end state; "half the cases" became "two of four comparisons"; the instruction about missing numbers is quoted; the refit answer is spelled out; the tool use is reported; and I say that my final-mark sentence carried a requirement as well as a purpose.
+
+*Added later on 28 December 2026: reading the guide, the same reader pointed out that the refit sentence also carried a requirement ("we must not overrun"). So in both comparisons where the answer changed, the sentence was a purpose plus a requirement. This test does not show what a purpose alone would do.*

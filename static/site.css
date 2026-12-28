@@ -334,3 +334,14 @@ footer.colophon .links a { padding: 0.35rem 0; }
 
 /* Guide is a page of its own, not a section of the front page: mark it. */
 .mast nav a.page { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.3em; }
+
+/* Guide: where the evidence begins; and a tighter top on phones so the note to copy starts sooner. */
+.prose hr { border: 0; border-top: 1px solid var(--rule, currentColor); opacity: 0.35; margin: 3rem 0 0; }
+.prose > h2:first-of-type { margin-top: 1.5rem; }
+@media (max-width: 34rem) {
+  .article { padding-top: 1rem; }
+  .article header { margin-bottom: 1.25rem; }
+  .article h1 { font-size: 2rem; }
+  .prose > h2:first-of-type { margin-top: 1rem; }
+  .prose .copy { padding: 0.75rem 0.9rem; margin-top: 0.75rem; }
+}
