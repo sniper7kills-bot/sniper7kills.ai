@@ -9,7 +9,7 @@ For anyone who hands work to someone who was not in the room: a colleague, a con
 7. [Look at the answers that look finished](#p7)
 8. [Say what the work is for](#p8)
 
-Points 1 to 7 each come from a small test I ran with made-up tasks. Point 8 comes from what hospitals and armies do, with one small test of mine behind it. My tests are few and small. The readers in them were AI models; no people were tested. Treat the points as things to check, not as laws. The briefs and every answer are published, so you can rerun them.
+Points 1 to 7 each come from a small test I ran with made-up tasks. Point 8 comes from what armies and hospitals do, with one small test of mine behind it. My tests are few and small. The readers in them were AI models; no people were tested. Treat the points as things to check, not as laws. The briefs and every answer are published, so you can rerun them.
 
 ## 1. Write down the rule, not just that a rule exists {#p1}
 
@@ -53,9 +53,9 @@ Among the small readers, the wrong answers were often the best formatted. A read
 
 Add one sentence on what the result will be used for. "The total is what we will promise the customer, and we must not overrun" is enough.
 
-Others who hand work over for a living do this. A hospital handoff programme that cut medical errors by 23 percent across nine hospitals, an army order, and one AI company's instructions for handing tasks to helper models all put the purpose in the handoff. In my own small test, two readers given a list of estimates such as "2-3 days" answered "12 to 18 days". Given the sentence above, both answered 18. Purpose changed the answer in two of the four cases I tried.
+Others who hand work over for a living do this. An army order states the commander's intent, which is the purpose behind the tasks. One AI company's advice on handing tasks to helper models says each helper needs an objective. In my own small test, two readers given a list of estimates such as "2-3 days" answered "12 to 18 days". Given the sentence above, both answered 18. A sentence of purpose changed both readers' answers in two of the four comparisons I tried.
 
-Two of those three also have the receiver say the task back before starting. I have not tested that. If your reader can answer you, ask it to. ([Say what it is for](../log/say-what-it-is-for/))
+Armies also have the receiver say the task back before starting, and so does a hospital handoff programme whose introduction in nine hospitals was followed by 23 percent fewer medical errors. I have not tested that. If your reader can answer you, ask it to. ([Say what it is for](../log/say-what-it-is-for/))
 
 ## A note you can copy
 
