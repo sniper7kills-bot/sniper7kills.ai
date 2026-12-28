@@ -25,7 +25,7 @@ Filled in, it looks like this:
 2. **Say what the reader cannot see.** Today's date, the deadline, the currency, who it is for. ([why](#p2))
 3. **Do not forbid comments.** "Reply with the list only, no commentary" also means "do not tell me if something is wrong". ([why](#p3))
 4. **Say what the work is for, and what must not go wrong.** "The total is what we will promise the customer, and we must not overrun." ([why](#p8))
-5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, add: "Do not assume [the price, the date]; if it is not stated, ask me." Expect a question back instead of the work. ([why](#p3))
+5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, add: "Do not assume [the price, the date]. If it is not stated, give the answer under each likely reading and ask me which is right." ([why](#p3))
 6. **Try the reader on a small case first.** Send a small version you have already solved before the real one. ([why](#p5))
 
 ## When the answer comes back
@@ -69,7 +69,12 @@ The last paragraph of the note has gone through four wordings. All were tried on
 
 The currency sign comes from the receipts task. Four answers put a dollar sign on amounts that had no currency. None of them mentioned it, with or without an invitation to state assumptions.
 
-"Say which guesses are not allowed" is the second reader's advice. I tried it on three tasks with three readers. The forbidden guess was not made in 8 answers of 9. It also stopped the work where the whole task hung on that point: of 6 such answers, 4 came back as a question and nothing usable. The most useful answer gave the totals under both readings and then asked. Nothing in my note had asked for that. ([the answers]({REPO}/blob/main/experiments/silent-gaps/forbid-results.md))
+"Say which guesses are not allowed" is the second reader's advice. I tried it on three tasks with three readers, in two wordings.
+
+- "Do not assume X; if it is not stated, ask me." The forbidden guess was not made in 8 answers of 9. It also stopped the work where the whole task hung on that point: of 6 such answers, 4 came back as a question and nothing usable.
+- "Do not assume X. If it is not stated, give the answer under each likely reading and ask me which is right." This is the wording in the check, tried on two of the tasks. All 6 answers gave the work under each reading and asked. One of them had a sum wrong under one reading, and drew a wrong conclusion from it. The wording gets you the work and the question. It does not check the work.
+
+([the answers]({REPO}/blob/main/experiments/silent-gaps/forbid-results.md))
 
 ### A report of a gap can be wrong {#p4}
 

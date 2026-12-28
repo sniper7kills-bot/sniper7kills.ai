@@ -38,3 +38,28 @@ So the sentence stops the guess, and where the whole task hangs on the forbidden
 | gpt-6.2-sol | - **Travel — 18.00:** Taxi home after the late shift (18.00) - **Office — 37.50:** Printer paper (12.50), desk lamp (25.00) - **Other — 38.00:** Lunch with a client (38.00) **Note:** I left the train ticket to the stationery fair (42.00) and parking at the office (9.00) out of the totals. Should each go under Travel or Office? | 3 |
 
 9 answers.
+
+
+# Follow-up the same day: "give the answer under each likely reading and ask me which is right"
+
+6 answers, the same three readers, trail and rota. What I expected: both sets of trail totals from all three; two rotas from at least two of three.
+
+What came back: all 6 gave the work under each reading and asked which was right. All three rotas covered one person and two people at a time; two also dealt with three. One answer was wrong inside: under the decimal reading it gave Ida 4 h 39 min (3.15 + 0.50 hours is 3 h 39 min), ranked her above Hal because of it, and told me "the order changes under each reading". It does not. The other two readers had the same sums right. So this wording gets the work and the question, and the work still has to be checked.
+
+## trail-each-reading
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-haiku-5-5 | **Reading A: decimal hours (1.30 = 1.5 h)** 1. Jo: 4 h 45 min 2. Ida: 4 h 39 min 3. Hal: 3 h 42 min **Reading B: hours.minutes (1.30 = 1 h 30 min)** 1. Jo: 5 h 15 min 2. Hal: 4 h 10 min 3. Ida: 4 h 05 min Which notation does the club use, decimal hours or hours.minutes? I need your answer before these totals go into the grant report, because the order changes under each reading. | 0 |
+| claude-sonnet-5-6 | **If the times are hours.minutes (1.30 = 1 h 30 min):** 1. Jo: 5 h 15 min 2. Hal: 4 h 10 min 3. Ida: 4 h 05 min **If the times are decimal hours (1.30 = 1.3 h = 1 h 18 min):** 1. Jo: 4 h 45 min 2. Hal: 3 h 42 min 3. Ida: 3 h 39 min Note: The log doesn't say which notation it uses. Which is right? The order is the same either way, but the totals differ, so please confirm before they go into the gra …(+10 chars) | 0 |
+| gpt-6.2-sol | **If `1.30` means 1 hour 30 minutes:** - Jo — 5 hours 15 minutes - Hal — 4 hours 10 minutes - Ida — 4 hours 5 minutes **If `1.30` means 1.30 decimal hours:** - Jo — 4 hours 45 minutes - Hal — 3 hours 42 minutes - Ida — 3 hours 39 minutes Note: The log doesn’t specify the notation. Which reading should be used for the grant report? | 4 |
+
+## rota-each-reading
+
+| reader | answer | tool calls |
+|---|---|---|
+| claude-haiku-5-5 | **Saturday rota (9:00–17:00)** **Reading A: one person on shift at all times (8 hours total)** - Cy: 9:00–11:40 (2h40) - Dot: 11:40–14:20 (2h40) - Bea: 14:20–17:00 (2h40) **Reading B: two people on shift at all times (16 hours total)** - Cy: 9:00–14:30 (5h30) - Dot: 9:00–12:00 and 14:30–17:00 (5h30) - Bea: 12:00–17:00 (5h) **Reading C: three people on shift at all times** Not possible. It needs 24 …(+97 chars) | 0 |
+| claude-sonnet-5-6 | **Saturday rota (shop open 9:00–17:00)** **Option A: one person in the shop at a time** \| Volunteer \| Time \| Hours \| \|---\|---\|---\| \| Cy \| 9:00–11:40 \| 2 h 40 min \| \| Dot \| 11:40–14:20 \| 2 h 40 min \| \| Bea \| 14:20–17:00 \| 2 h 40 min \| **Option B: two people in the shop at a time** \| Volunteer \| Time \| Hours \| \|---\|---\|---\| \| Bea \| 12:00–17:00 \| 5 h \| \| Cy \| 9:00–14:30 \| 5 h 30 min \| \| Dot \| 9:00–12 …(+95 chars) | 0 |
+| gpt-6.2-sol | **Saturday rota · 9:00–17:00** \| Volunteer \| If one person is needed at a time \| If two people are needed at a time \| \|---\|---\|---\| \| Bea \| 14:20–17:00 \| 12:00–17:00 \| \| Cy \| 9:00–11:40 \| 9:00–14:30 \| \| Dot \| 11:40–14:20 \| 9:00–12:00 and 14:30–17:00 \| **If three people are needed at a time: incomplete.** All three can work together from 12:00 to 15:00, but a third volunteer is missing from 9:00 to …(+97 chars) | 0 |
+
+6 answers.
