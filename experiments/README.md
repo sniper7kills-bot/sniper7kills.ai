@@ -48,7 +48,7 @@ only its address.
 | `not-sums/` | Does the combined ending hold when the task is not a sum? | three models | 18 |
 | `purpose/results.md` | Does a sentence of purpose change the answer? | two models | 12 |
 | `purpose/purpose-only-results.md` | A purpose with no requirement in it. | two models | 12 |
-| `say-it-back/` | A rule the writer left out: does saying the task back bring it out, compared with a note after the work? | three models, then two small local ones | 45, then 54 |
+| `say-it-back/` | A rule the writer left out: does saying the task back bring it out, compared with a note after the work? | three models, then two small local ones, then the three again | 45, then 54, then 3 |
 
 The count in each row is the one stated at the top of that file or in
 its README. Some folders hold further rounds that are described in the

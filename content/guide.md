@@ -95,6 +95,8 @@ Every brief in these tests began "Do not use any tools." One reader used a tool 
 
 Among the small readers, the wrong answers were often the best formatted. A reader that tells you about a problem has usually broken your format to do it.
 
+A note is no check on the work either. One capable reader put eight names in order with one out of place, under a note that said correctly how it had sorted them. ([Say it back](../log/say-it-back/))
+
 ### Say what the work is for, and what must not go wrong {#p8}
 
 Two readers given a list of estimates such as "2-3 days" answered "12 to 18 days". Told "the total is what we will promise the customer, and we must not overrun", both answered 18. A sentence of purpose changed both readers' answers in two of the four comparisons I tried. In both of those, my sentence also stated a requirement ("we must not overrun", "every student was required to sit all four"), so this does not show what a purpose alone would do.
