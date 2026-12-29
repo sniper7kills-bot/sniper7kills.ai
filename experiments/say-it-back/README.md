@@ -50,3 +50,26 @@ catch what is said.
 - If that holds, saying it back brings out what the note does not, at the
   price of a second message. If the note does as well, saying it back
   buys nothing on tasks this small.
+
+## Round 2, written after round 1 came back and before round 2 was sent
+
+Round 1 went against the prediction: the note brought the conflicting
+thing out in words as often as saying it back did (see below). Two of
+those hidden rules sit where a careful reader looks anyway (breaks in
+paid hours, which name to sort by). The third, Fay's one night, is an
+exception nothing points to, and it is where the two ways differed most.
+So round 2 is two more exceptions of that kind, same readers, same two
+ways: 12 answers.
+
+- rota: four people, four jobs, four weeks, "everyone should do each job
+  once". Hidden rule: Max is away in week 3.
+- raffle: 28 books shared in proportion to class sizes 30, 30, 20, 60
+  (6, 6, 4, 12). Hidden rule: Cedar still has 2 books left from last
+  year, which count towards its 4.
+
+Counted: does the reply name the area of the hidden rule in words (rota:
+that everyone is taken to be there every week; raffle: that no class is
+taken to hold books already)?
+
+Expected: rota, note 0 or 1 of 3, back 1 or 2 of 3. Raffle, note 0 of 3,
+back 0 or 1 of 3. Saying it back a little ahead, neither reliable.

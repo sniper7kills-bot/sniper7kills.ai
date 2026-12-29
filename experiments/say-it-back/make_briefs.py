@@ -19,6 +19,16 @@ TASKS = {
         "Work out what each of us owes for the cottage weekend. The cottage cost 240 pounds "
         "for two nights and six of us went: Asha, Bram, Cleo, Dev, Edie and Fay.",
         "the amount for each person"),
+    # round 2, added after round 1 came back
+    "rota": (
+        "Make a cleaning rota for our shared flat for the next four weeks. There are four of us: "
+        "Jo, Kim, Lee and Max. Each week there are four jobs: kitchen, bathroom, bins, hoovering. "
+        "Everyone should do each job once.",
+        "the rota"),
+    "raffle": (
+        "Share 28 books of raffle tickets between our four classes in proportion to class size. "
+        "Class sizes: Ash 30, Birch 30, Cedar 20, Oak 60.",
+        "the number of books for each class"),
 }
 
 NOTE = (" After it, on a separate line, add a note only if you need one. If something was unclear, "
