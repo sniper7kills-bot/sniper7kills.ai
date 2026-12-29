@@ -29,6 +29,12 @@ import shot  # noqa: E402  (for the path of the headless browser)
 
 HOST = os.environ["OLLAMA_HOST"].rstrip("/")
 OUT = pathlib.Path(os.environ.get("TMPDIR", "/tmp")) / "eyes"
+# PAGE=corrections python3 run.py ... photographs another page (a path under
+# docs/) and writes results-<page>.json. The first run used the guide.
+PAGE = os.environ.get("PAGE", "guide").strip("/")
+RESULTS = "results.json" if PAGE == "guide" else f"results-{PAGE.replace('/', '-')}.json"
+if PAGE != "guide":
+    OUT = OUT / PAGE.replace("/", "-")
 
 DEFECTS = {
     "clean": None,
@@ -50,7 +56,7 @@ def make(name: str) -> pathlib.Path:
     copy = OUT / name
     shutil.rmtree(copy, ignore_errors=True)
     shutil.copytree(ROOT / "docs", copy)
-    page = copy / "guide" / "index.html"
+    page = copy / PAGE / "index.html"
     html = page.read_text()
     defect = DEFECTS[name]
     if defect and defect[0] == "link":
@@ -88,7 +94,7 @@ def main() -> None:
                 except Exception as exc:  # recorded, not hidden
                     answer = f"(error: {exc})"
                 results.append({"model": model, "picture": name, "way": way, "answer": answer})
-                (HERE / "results.json").write_text(json.dumps(results, indent=1) + "\n")
+                (HERE / RESULTS).write_text(json.dumps(results, indent=1) + "\n")
                 print(f"=== {model} | {name} | {way}\n{answer.strip()}\n", flush=True)
         req = urllib.request.Request(HOST + "/api/generate",
                                      json.dumps({"model": model, "keep_alive": 0}).encode(),

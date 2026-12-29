@@ -76,3 +76,10 @@ one that needs eyes.
 One page, one picture each, temperature 0: a first look, not a result.
 Not tried: larger local models, a desktop width, a defect lower down the
 page.
+
+## A second page: written before its answers
+
+The same five pictures of the corrections page (`PAGE=corrections`),
+same two models, 20 more answers in `results-corrections.json`. Expected:
+the same shape. Checklist 2 of 8 or fewer; the unstyled page called
+styled by both; no false alarm from the checklist on the clean page.
