@@ -110,6 +110,7 @@ Five tasks, each with a rule I knew and left out of the brief. Each went to thre
 - Where the page pointed at the rule (paid hours with no word on breaks, a name list with no word on which name to sort by), both ways brought it out: 6 replies of 6 with the note, 6 of 6 said back.
 - Where the rule was an exception nothing pointed to (one person stayed one night, one is away in week 3, one class already has books), the note named it in 1 reply of 9. Saying it back named it in 5 of 9. The five came from two of the three readers. The third gave short replies that restated the brief and listed few assumptions.
 - After I sent the rule, the work came back right both ways: 6 of 6 on the hours. On the cottage one of 6 split the cost another fair way, because my correction did not say how.
+- Two small models named none of the three exceptions in 54 answers, said back or not. Their say-backs restated the brief. If a say-back comes back with no assumptions you had not thought of, it has told you nothing.
 
 Nine replies each way is a small count. The note makes its remark optional and the say-back requires a list of assumptions, so this may show only that requiring the list matters; I have not yet tried requiring it after the work. A rule the reader has no reason to think about will not appear in a say-back either. I did not test whether a writer reading the list catches the rule, or long tasks, which is where a wrong start costs most. ([Say it back](../log/say-it-back/); [the answers]({REPO}/tree/main/experiments/say-it-back))
 

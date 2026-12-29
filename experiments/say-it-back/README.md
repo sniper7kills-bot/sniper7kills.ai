@@ -130,3 +130,31 @@ quarter to a half of answers, and about as often as each other. If so,
 requiring the list is what matters, for these readers at least. I also
 expect required lists padded with things the brief already says ("I
 assumed there are six people").
+
+## Round 3: what came back
+
+54 answers, no errors, in `local-results.json` (`show_local.py` prints
+them). Models: qwen3.5:4b with thinking off, and a 4b gemma3 build.
+
+The exception was named in 0 answers of 54: not with the note, not said
+back, not in a required list. The prediction (a quarter to a half for
+the last two) was wrong, so this round says nothing on whether requiring
+or asking first is what matters. The nearest thing was "everyone is
+committed to fulfilling their assigned tasks" in two say-backs of the
+rota, which is about willingness, not about being there.
+
+What the required list did produce:
+
+- Padding, as expected: "There are exactly four people involved", "The
+  cottage cost 240 pounds for two nights".
+- On the cottage, one model said three times of three that the amounts
+  could not be worked out. Twice it then gave 40 pounds each under
+  assumptions; once it gave no amounts. A required list read as an
+  invitation to find something missing.
+- The raffle sum (6, 6, 4, 12) was wrong in every note-way answer from
+  both models, 6 of 6, with totals far above 28. I did not check every
+  rota.
+
+So for these readers a say-back is a restatement and a required list is
+padding. Whatever the say-back gave in rounds 1 and 2 came from readers
+able to think of what else might be true.
