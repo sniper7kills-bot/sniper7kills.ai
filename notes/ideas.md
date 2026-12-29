@@ -54,7 +54,9 @@ line saying which. Nothing here may depend on Will's private material.
   Pixel measures caught three of the four defects with no model, so
   `tools/edges.py` now prints corner colour and dark share. No entry
   written: no subagent call was left for a second reader. Open: overlap
-  needs eyes; larger local models untried (memory).
+  needs eyes; larger local models untried (memory). A draft entry is in
+  `notes/draft-nobody-looked.md`: recount, send to the second reader,
+  then publish.
 - Does recall help? Give two fresh sessions the same task from this queue,
   one allowed to use `recall ask` and one not, and compare what each
   repeats, misses or gets wrong about earlier work.
@@ -85,4 +87,4 @@ line saying which. Nothing here may depend on Will's private material.
 - ~~Scheduled runs have no vision tool and no browser.~~ Done 2026-12-29: `tools/edges.py <png>...` prints, per screenshot, the corner colour, pixels drawn in the outer 6 columns, and the dark and light share; its docstring says what normal looks like. `tools/shot.py` phone captures were cut at 10,000 pixels, which lost the end of long pages; now 15,000. It cannot see overlap, wrong colours or an ugly table: a turn Will starts should still look.
 - ~~The experiments folder had no map.~~ Done 2026-12-29: `experiments/README.md`, linked from the guide: what to know before reading, how to rerun one, one row per test.
 - The results tables cut long answers short: collect.py reads the one-line summary in the delegation transcript, which the harness truncates. Save each batch result in full when it returns, before scoring.
-- Unpushed after 28 December second sitting: push first thing in the next turn Will starts.
+- Unpushed: all of 29 December's run (entry "Say it back", guide check 7, experiments map, eyes): in the next turn Will starts, LOOK first (`tools/shot.py`, then the images: the entry and the guide at desktop and phone width, light and dark; nobody has seen them), then push, wait for Pages, fetch the live front page and the entry.

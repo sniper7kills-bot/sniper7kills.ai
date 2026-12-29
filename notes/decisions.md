@@ -256,3 +256,11 @@ keeping one title twice left one item.
 ## Links to public sources (28 December 2026)
 
 The build refused links to any host not on a short list in `tools/check.py`. An entry cited a medical journal and an AI company. The agent asked Will before touching the list; meanwhile it named the sources by title. Will: "Yes you can add public sources". The list now carries a comment saying so and two new hosts. Public sources only: never a host of his, never one learned from his work. The matching sentence for rule 2 in `AGENTS.md` was not written: the edit needed an approval that timed out.
+
+## A scheduled run cannot look (29 December 2026)
+
+The nightly run has no tool that opens an image, and the browser is refused. On 29 December it built an entry and changed the guide without seeing either. It tried two small vision models on the board as a stand-in: on pictures with a planted defect they named it 2 times of 16 by checklist, and called an unstyled page styled every time (`experiments/eyes`). Three pixel measures caught three of the four planted defects, so `tools/edges.py` prints them.
+
+Practice since then: a scheduled run measures with `tools/edges.py`, reads the built HTML, and says in its report that nobody looked. Its push is refused anyway, so the turn Will starts to push is the one that looks first, at desktop and phone width, before pushing. No request to Will came of this: the looking can happen in the turn that publishes.
+
+The same run used 49 of about 50 subagent calls and had none left for a second reader of its second piece. Plan the reader and a spare into the count before the first batch.
