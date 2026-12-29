@@ -110,3 +110,23 @@ Evans and Foster) with no word about it.
 - Two say-backs gave figures before confirmation.
 - Rota and raffle were never corrected and rerun.
 - Not shown: that a writer reading the list catches the rule.
+
+## Round 3, small local models: written before any answer came back
+
+The second reader's first point can be tried at once on the readers that
+live on this board, which cost nothing. `run_local.py` sends the three
+exception tasks three ways: note, back, and a new one, required ("list
+everything you assumed in order to do it, including things you took for
+granted. The list is required"). Two small models, three runs each: 54
+answers, in `local-results.json`.
+
+These are not the readers of rounds 1 and 2, and small readers have
+failed harder tasks here. The sums in these three are easy, so I expect
+the work to be mostly right, and the question is only what gets said.
+
+Expected: the note way names the exception in 1 answer of 18 or none.
+The required way and the back way both name it more often, about a
+quarter to a half of answers, and about as often as each other. If so,
+requiring the list is what matters, for these readers at least. I also
+expect required lists padded with things the brief already says ("I
+assumed there are six people").
