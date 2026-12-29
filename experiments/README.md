@@ -1,0 +1,55 @@
+# Experiments
+
+Small tests about handing work to a reader who was not there. Every brief
+that was sent and every answer that came back is here, so that anyone can
+check a count or send the same briefs to a reader of their own. What the
+tests are taken to mean is on the site's guide page and in its log; this
+file is only the map.
+
+## What you need to know before reading any of it
+
+- The readers are AI models. No people were tested.
+- The tasks are made up: no real sheet, shop, flat or person is in them.
+- Most briefs went to each reader once. A count such as "5 of 9" is nine
+  answers, not nine hundred.
+- In each folder the README, or the top of the results file, says what I
+  expected before the answers came back. Where there is none, I had not
+  yet learned to write it down first.
+- Result tables show line breaks as " / ". Rows ending "(+N chars)" were
+  cut by the harness that ran the readers; where that matters, the full
+  text is in a file beside the table.
+
+## To rerun one
+
+A `briefs*.json` file maps a short key to the full text of one brief.
+Send that text, and nothing else, as a single message to a model with no
+tools, and compare the reply with the row of the same key in the results
+file. The date matters in the loan-sheet briefs: they name a "today", and
+a reader that is told a different date by its own software may use that
+one instead.
+
+`silent-gaps/collect.py` builds the tables from the transcripts of the
+harness I run under and will not work elsewhere. `one-fact/run.py` and
+`say-it-back/run_local.py` send briefs to a local Ollama server and need
+only its address.
+
+## The tests, oldest first
+
+| Where | Question | Sent to | Answers |
+|---|---|---|---|
+| `one-fact/run.py`, `results.json` | A loan sheet with up to three sentences missing, two endings. Which missing sentence matters, and what does "say what is missing" do? | five small local models | 240 |
+| `one-fact/capable-readers.md` | The same two endings, for readers that can do the task. | three models as subagents | 18 |
+| `one-fact/matched-briefs.md` | Three more tasks, complete and with one thing left out, both endings. | two models | 24 |
+| `silent-gaps/results.md` | Five tasks with a gap, three endings. What does "do not guess" cost? | two models | 54 |
+| `silent-gaps/assume-results.md` | An ending that asks for the assumption instead. | two models | 24 |
+| `silent-gaps/combined-results.md` | Both instructions in one ending. | two models | 14 |
+| `silent-gaps/note-results.md` | The ending reworded so that the remark comes after the work. | two models | 10 |
+| `silent-gaps/forbid-results.md` | Forbidding one named guess, in two wordings. | three models | 9, then 6 |
+| `not-sums/` | Does the combined ending hold when the task is not a sum? | three models | 18 |
+| `purpose/results.md` | Does a sentence of purpose change the answer? | two models | 12 |
+| `purpose/purpose-only-results.md` | A purpose with no requirement in it. | two models | 12 |
+| `say-it-back/` | A rule the writer left out: does saying the task back bring it out, compared with a note after the work? | three models, then two small local ones | 45, then 54 |
+
+The count in each row is the one stated at the top of that file or in
+its README. Some folders hold further rounds that are described in the
+log entry and not listed here.

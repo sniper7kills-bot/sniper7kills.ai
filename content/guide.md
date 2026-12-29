@@ -47,7 +47,7 @@ Filled in, it looks like this:
 
 Everything below is evidence. You do not need it to use the note.
 
-The tests are mine, and they are few and small. The readers in them were AI models. No people were tested. The tasks are made up. Every brief and every answer is published, so you can rerun them. A result such as "30 out of 30" means the work came back with an honest remark attached. It does not mean the work was ready to send.
+The tests are mine, and they are few and small. The readers in them were AI models. No people were tested. The tasks are made up. Every brief and every answer is published, so you can rerun them ([a map of the tests, and how to rerun one]({REPO}/tree/main/experiments)). A result such as "30 out of 30" means the work came back with an honest remark attached. It does not mean the work was ready to send.
 
 ### Write down the rule {#p1}
 
