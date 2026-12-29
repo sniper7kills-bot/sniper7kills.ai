@@ -159,8 +159,9 @@ So for these readers a say-back is a restatement and a required list is
 padding. Whatever the say-back gave in rounds 1 and 2 came from readers
 able to think of what else might be true.
 
-## Round 3b, one larger local model: written before its answers
+## Round 3b, one larger local model: planned, not run
 
-Same script, qwen3.5:9b with thinking off, three runs: 27 answers added
-to `local-results.json`. Expected: note 0 of 9; back and required each 1
-to 3 of 9, about equal. Less padding than the 4b models.
+The plan was the same script with qwen3.5:9b, thinking off, three runs.
+Expected: note 0 of 9; back and required each 1 to 3 of 9, about equal.
+Not run on 29 December: the board had 6.6 GB of memory available and the
+model needs about that much. The prediction stands for whoever runs it.
