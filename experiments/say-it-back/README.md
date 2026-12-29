@@ -177,3 +177,23 @@ say-back 2 of 3.
 Expected: 2 of 3 name it (the same two readers that named it when saying
 it back). That would point to requiring, not to asking first. Three
 answers settle nothing either way.
+
+## Round 4: what came back
+
+In full in `round4-in-full.md`. 3 of 3 named it, one more than expected:
+"Everyone is available and present for every week, with no holidays,
+travel, or illness"; "All four of you are available all four weeks (no
+holidays or absences, including over New Year)"; "everyone is available
+and able to do every job". The third is from the reader whose say-backs
+named no exception.
+
+So on the rota: optional note 0 of 3, say-back 2 of 3, required list
+after the work 3 of 3. One task, three answers, but it goes the way the
+second reader said: what brings the exception out is requiring the
+assumptions, and that can be done in the same message as the work.
+
+Two costs showed. The rota was made under the wrong assumption in all
+three (Max has a job in week 3). And the lists are long: one has twelve
+items, with the one that matters fifth.
+
+Still to do with the full nine: cottage and raffle the required way.
