@@ -1,0 +1,20 @@
+[
+ {
+  "model": "qwen3.5:4b",
+  "picture": "clean",
+  "way": "open",
+  "answer": ""
+ },
+ {
+  "model": "qwen3.5:4b",
+  "picture": "clean",
+  "way": "checklist",
+  "answer": "1. Yes, it has custom fonts, colors, and spacing.\n2. No, nothing is cut off at the right edge.\n3. No, there is no text overlap.\n4. Yes, all text is easy to read."
+ },
+ {
+  "model": "qwen3.5:4b",
+  "picture": "unstyled",
+  "way": "open",
+  "answer": ""
+ }
+]

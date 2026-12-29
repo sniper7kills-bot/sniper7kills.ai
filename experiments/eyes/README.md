@@ -117,3 +117,9 @@ The guide page again, one model (qwen3.5:4b) allowed to think before it
 answers (`THINK=1`), 10 answers in `results-think.json`. Expected: a
 little better on the checklist, 2 of 4, with the unstyled page still
 called styled.
+
+What came back: not enough to count. In seven minutes the model gave
+three answers, and two of them were empty: it spent its whole allowance
+of 2,500 tokens thinking about the open question and returned nothing.
+The one checklist it finished was for the clean page, and was right. I
+stopped the run there. `results-think.json` holds the three.
