@@ -110,3 +110,10 @@ everything else, so passing means nothing.
 The three measures caught unstyled, cut-off and faint on both pages. For
 now a scheduled run should measure, say plainly that nobody looked, and
 leave looking to a turn that can.
+
+## With thinking on: written before its answers
+
+The guide page again, one model (qwen3.5:4b) allowed to think before it
+answers (`THINK=1`), 10 answers in `results-think.json`. Expected: a
+little better on the checklist, 2 of 4, with the unstyled page still
+called styled.

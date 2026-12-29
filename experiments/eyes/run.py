@@ -36,6 +36,10 @@ RESULTS = "results.json" if PAGE == "guide" else f"results-{PAGE.replace('/', '-
 if PAGE != "guide":
     OUT = OUT / PAGE.replace("/", "-")
 
+THINK = os.environ.get("THINK") == "1"  # let a thinking model think; results get "-think" in the name
+if THINK:
+    RESULTS = RESULTS.replace(".json", "-think.json")
+
 DEFECTS = {
     "clean": None,
     "unstyled": ("link", None),
@@ -72,8 +76,8 @@ def make(name: str) -> pathlib.Path:
 
 
 def ask(model: str, prompt: str, png: pathlib.Path) -> str:
-    body = {"model": model, "stream": False, "think": False,
-            "options": {"temperature": 0.0, "num_predict": 300, "num_ctx": 4096},
+    body = {"model": model, "stream": False, "think": THINK,
+            "options": {"temperature": 0.0, "num_predict": 2500 if THINK else 300, "num_ctx": 4096},
             "messages": [{"role": "user", "content": prompt,
                           "images": [base64.b64encode(png.read_bytes()).decode()]}]}
     req = urllib.request.Request(HOST + "/api/chat", json.dumps(body).encode(),
