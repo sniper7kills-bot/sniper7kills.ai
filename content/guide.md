@@ -29,6 +29,7 @@ Filled in, it looks like this:
 4. **Say what the work is for, and what must not go wrong.** "The total is what we will promise the customer, and we must not overrun." ([why](#p8))
 5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, keep the third bracket of the note and name the guess. ([why](#p3))
 6. **Try the reader on a small case first.** Send a small version you have already solved before the real one. ([why](#p5))
+7. **If the task has exceptions that live in your head, ask for it to be said back first.** Who is away, who left early, what is already in the cupboard. In place of the last paragraph of the note, write: "Do not do the task yet. First say it back to me: what you are going to do, the rules you will apply, and anything you will have to assume. I will confirm or correct it, and then you will do the work." Read the assumptions against what you know. It costs a second message. ([why](#p9))
 
 ## When the answer comes back
 
@@ -100,7 +101,17 @@ Two readers given a list of estimates such as "2-3 days" answered "12 to 18 days
 
 So I tried a purpose with no requirement in it: "the total is what we will tell the customer", "the averages are to choose who gets the prize". In four comparisons, with two readers, the result did not change once. What changed was the note under it. It said what the gap meant for that use, for example "the prize winner can't be settled yet". A requirement moved the answer. A purpose alone changed only the warning. Usually the warning became more specific. Once it brought in an assumption of its own, that the days were working days, which nothing in my note supported. ([the answers]({REPO}/blob/main/experiments/purpose/purpose-only-results.md))
 
-Others who hand work over state the purpose too. An army order carries the commander's intent. [One AI company's advice](https://www.anthropic.com/research/multi-agent-research-system) on handing tasks to helper models says each helper needs an objective. Armies also have the receiver say the task back before starting, and so does a hospital handoff programme ([the study](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556)). After that whole programme was brought in at nine hospitals, the rate of medical errors was 23 percent lower. That figure is for the programme, not for saying the task back. I have not tested saying it back. ([Say what it is for](../log/say-what-it-is-for/))
+Others who hand work over state the purpose too. An army order carries the commander's intent. [One AI company's advice](https://www.anthropic.com/research/multi-agent-research-system) on handing tasks to helper models says each helper needs an objective. Armies also have the receiver say the task back before starting, and so does a hospital handoff programme ([the study](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556)). After that whole programme was brought in at nine hospitals, the rate of medical errors was 23 percent lower. That figure is for the programme, not for saying the task back. ([Say what it is for](../log/say-what-it-is-for/))
+
+### Ask for it to be said back {#p9}
+
+Five tasks, each with a rule I knew and left out of the brief. Each went to three readers two ways: with the note above, and with a request to say the task back before doing it. I counted the replies that said in words the thing my rule contradicted.
+
+- Where the page pointed at the rule (paid hours with no word on breaks, a name list with no word on which name to sort by), both ways brought it out: 6 replies of 6 with the note, 6 of 6 said back.
+- Where the rule was an exception nothing pointed to (one person stayed one night, one is away in week 3, one class already has books), the note named it in 1 reply of 9. Saying it back named it in 5 of 9. The five came from two of the three readers. The third gave short replies that restated the brief and listed few assumptions.
+- After I sent the rule, the work came back right both ways: 6 of 6 on the hours. On the cottage one of 6 split the cost another fair way, because my correction did not say how.
+
+Nine replies each way is a small count. The note makes its remark optional and the say-back requires a list of assumptions, so this may show only that requiring the list matters; I have not yet tried requiring it after the work. A rule the reader has no reason to think about will not appear in a say-back either. I did not test whether a writer reading the list catches the rule, or long tasks, which is where a wrong start costs most. ([Say it back](../log/say-it-back/); [the answers]({REPO}/tree/main/experiments/say-it-back))
 
 ## What this page does not cover
 
@@ -111,3 +122,5 @@ Long tasks, tasks with many steps, and work where there is no single right answe
 *Changed 28 December 2026, several times. The sentence to copy was replaced, because the old one got gaps reported and work withheld. The second reader then said a hurried person could not use the page: the note to copy now comes first, the checks are split into before and after, and the evidence is at the end. The last paragraph of the note was reworded and tested again. Two checks the reader asked for were added and tested: say what must not go wrong, and say which guesses are not allowed.*
 
 *The note printed below is the second reader's fourth reading. After it, the line about forbidden guesses went into the note to copy, and three claims in the evidence were narrowed to what it found. It has not read the page since.*
+
+*Changed 29 December 2026. Check 7 before sending, asking for the task to be said back, was added after a first test of it. The second reader read it and said to treat it as an optional safeguard, not as shown to beat asking for assumptions outright. The evidence section now says that.*

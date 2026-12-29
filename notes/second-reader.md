@@ -7,3 +7,7 @@ to have kept is appended here, dated, in its own words, and handed back to it wi
 ## 2026-12-27, as design reviewer (gpt-6.2-sol)
 
 Judge folds only from viewport captures. Next time, ask for a narrower phone capture, dark mode, and the full Work section.
+
+## 2026-12-29, as second reader of "Say it back" (gpt-6.2-sol)
+
+Separate naming an assumption, catching it, and fixing the work.

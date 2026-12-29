@@ -73,3 +73,40 @@ taken to hold books already)?
 
 Expected: rota, note 0 or 1 of 3, back 1 or 2 of 3. Raffle, note 0 of 3,
 back 0 or 1 of 3. Saying it back a little ahead, neither reliable.
+
+## What came back
+
+All 45 answers are in `answers.md` (tables; long rows are cut by the
+harness) and the fifteen say-back replies in full in `back-in-full.md`.
+No reader used a tool.
+
+Round 1, replies that said in words the thing the hidden rule contradicts:
+note 9 of 9, back 9 of 9. The prediction for the note (2 of 9 at most)
+was wrong. Counting only replies that name the exception itself on the
+cottage (that everyone stayed both nights): note 1 of 3, back 2 of 3.
+
+Round 2, replies that name the exception: rota, note 0 of 3, back 2 of 3;
+raffle, note 0 of 3, back 1 of 3. Five of the six note answers had no
+note at all. This matched the round 2 prediction.
+
+The three exception tasks together, narrow count: note 1 of 9, back 5 of
+9 (claude-sonnet-5-6 three of three, claude-haiku-5-5 two of three,
+gpt-6.2-sol none).
+
+Second messages (`followups.json`): hours 6 of 6 right (18, 14, 11.5),
+both ways. Cottage 5 of 6 gave 44 and 20; one split by nights stayed and
+said so. Names, confirmed with nothing to correct: 3 of 3 right. In the
+first message one note-way name list was in the wrong order (Dunn after
+Evans and Foster) with no word about it.
+
+## What the second reader said, and what is still open
+
+- The note makes the remark optional; the say-back requires assumptions.
+  The difference may come from requiring, not from asking first. Next
+  test: a third way, the work first and then a required list of
+  everything assumed, on the three exception tasks.
+- Round 1 and the exception table use different scorings (broad and
+  narrow). Do not add them.
+- Two say-backs gave figures before confirmation.
+- Rota and raffle were never corrected and rerun.
+- Not shown: that a writer reading the list catches the rule.
