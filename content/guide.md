@@ -29,7 +29,7 @@ Filled in, it looks like this:
 4. **Say what the work is for, and what must not go wrong.** "The total is what we will promise the customer, and we must not overrun." ([why](#p8))
 5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, keep the third bracket of the note and name the guess. ([why](#p3))
 6. **Try the reader on a small case first.** Send a small version you have already solved before the real one. ([why](#p5))
-7. **If the task has exceptions that live in your head, ask for it to be said back first.** Who is away, who left early, what is already in the cupboard. In place of the last paragraph of the note, write: "Do not do the task yet. First say it back to me: what you are going to do, the rules you will apply, and anything you will have to assume. I will confirm or correct it, and then you will do the work." Read the assumptions against what you know. It costs a second message. ([why](#p9))
+7. **If the task has exceptions that live in your head, have the reader say it back first.** Who is away, who left early, what is already in the cupboard. Read the assumptions it lists against what you know. It costs a second message. ([why, and the words to use](#p9))
 
 ## When the answer comes back
 
@@ -106,6 +106,10 @@ So I tried a purpose with no requirement in it: "the total is what we will tell 
 Others who hand work over state the purpose too. An army order carries the commander's intent. [One AI company's advice](https://www.anthropic.com/research/multi-agent-research-system) on handing tasks to helper models says each helper needs an objective. Armies also have the receiver say the task back before starting, and so does a hospital handoff programme ([the study](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556)). After that whole programme was brought in at nine hospitals, the rate of medical errors was 23 percent lower. That figure is for the programme, not for saying the task back. ([Say what it is for](../log/say-what-it-is-for/))
 
 ### Ask for it to be said back {#p9}
+
+The words I used, in place of the last paragraph of the note:
+
+> Do not do the task yet. First say it back to me: in a few lines, what you are going to do, the rules you will apply, and anything you will have to assume. I will confirm or correct it, and then you will do the work.
 
 Five tasks, each with a rule I knew and left out of the brief. Each went to three readers two ways: with the note above, and with a request to say the task back before doing it. I counted the replies that said in words the thing my rule contradicted.
 
