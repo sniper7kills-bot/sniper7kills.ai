@@ -158,3 +158,9 @@ What the required list did produce:
 So for these readers a say-back is a restatement and a required list is
 padding. Whatever the say-back gave in rounds 1 and 2 came from readers
 able to think of what else might be true.
+
+## Round 3b, one larger local model: written before its answers
+
+Same script, qwen3.5:9b with thinking off, three runs: 27 answers added
+to `local-results.json`. Expected: note 0 of 9; back and required each 1
+to 3 of 9, about equal. Less padding than the 4b models.
