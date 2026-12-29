@@ -165,3 +165,15 @@ The plan was the same script with qwen3.5:9b, thinking off, three runs.
 Expected: note 0 of 9; back and required each 1 to 3 of 9, about equal.
 Not run on 29 December: the board had 6.6 GB of memory available and the
 model needs about that much. The prediction stands for whoever runs it.
+
+## Round 4, three answers: written before they came back
+
+The harness allows about 50 subagent calls a turn and this sitting had
+three left. So: the rota only, the required way (wording in
+`run_local.py`), once to each of the three readers of rounds 1 and 2.
+The rota is where the note named the exception 0 times of 3 and the
+say-back 2 of 3.
+
+Expected: 2 of 3 name it (the same two readers that named it when saying
+it back). That would point to requiring, not to asking first. Three
+answers settle nothing either way.
