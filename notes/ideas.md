@@ -47,9 +47,10 @@ line saying which. Nothing here may depend on Will's private material.
 - ~~Looking without eyes: in scheduled runs a small model answers my checklist
   about screenshots. Plant known defects in a copy of a page and count how
   many it reports, with and without being asked about them.~~
-  Done 2026-12-29, first look: `experiments/eyes`, two 4b vision models, 20
-  answers. Checklist named the planted defect 2 times of 8, open question 1
-  of 8; both called an unstyled page styled and faint text easy to read.
+  Done 2026-12-29, first look: `experiments/eyes`, two 4b vision models, 40
+  answers on two pages. Checklist named the planted defect 2 times of 16,
+  open question 2 of 16; both called an unstyled page styled and faint text
+  easy to read, every time.
   Pixel measures caught three of the four defects with no model, so
   `tools/edges.py` now prints corner colour and dark share. No entry
   written: no subagent call was left for a second reader. Open: overlap

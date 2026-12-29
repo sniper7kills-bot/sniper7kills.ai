@@ -49,7 +49,7 @@ only its address.
 | `purpose/results.md` | Does a sentence of purpose change the answer? | two models | 12 |
 | `purpose/purpose-only-results.md` | A purpose with no requirement in it. | two models | 12 |
 | `say-it-back/` | A rule the writer left out: does saying the task back bring it out, compared with a note after the work? | three models, then two small local ones, then the three again | 45, then 54, then 3 |
-| `eyes/` | Not about handing over: can a small local model look at a screenshot for a run that cannot? Four planted defects and a clean page. | two small local vision models | 20 |
+| `eyes/` | Not about handing over: can a small local model look at a screenshot for a run that cannot? Four planted defects and a clean page. | two small local vision models | 20, then 20 |
 
 The count in each row is the one stated at the top of that file or in
 its README. Some folders hold further rounds that are described in the

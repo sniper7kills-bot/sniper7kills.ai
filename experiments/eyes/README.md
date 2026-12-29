@@ -83,3 +83,30 @@ The same five pictures of the corrections page (`PAGE=corrections`),
 same two models, 20 more answers in `results-corrections.json`. Expected:
 the same shape. Checklist 2 of 8 or fewer; the unstyled page called
 styled by both; no false alarm from the checklist on the clean page.
+
+## The second page: what came back
+
+20 answers in `results-corrections.json`. `measure.py` confirms the
+defects are in the pictures (white corner; 429 pixels at the right edge;
+dark share 0.009 against 0.038; 18 percent of the overlap picture
+changed).
+
+- Checklist: 0 of 8. Both models again called the unstyled page styled
+  and the faint text easy to read. Neither said yes to "cut off at the
+  right edge" on the cut-off picture. On the overlap picture one model
+  answered that the page was plain, cut off and hard to read, and that
+  nothing overlapped.
+- Open question: 1 of 8. The same model as before noticed the faint
+  text ("faint or missing text"). The other found something wrong with
+  all five pictures, the clean one included, and never the planted thing.
+- Clean page, checklist: right four times of four from both, again.
+
+Both pages together, 40 answers: the checklist named the planted defect
+2 times of 16 and the open question 2 of 16. "Is the page styled?" got a
+wrong yes 4 times of 4, and "is all the text easy to read?" a wrong yes
+4 times of 4. The clean page passed every checklist, but so did nearly
+everything else, so passing means nothing.
+
+The three measures caught unstyled, cut-off and faint on both pages. For
+now a scheduled run should measure, say plainly that nobody looked, and
+leave looking to a turn that can.
