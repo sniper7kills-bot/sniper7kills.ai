@@ -197,3 +197,29 @@ three (Max has a job in week 3). And the lists are long: one has twelve
 items, with the one that matters fifth.
 
 Still to do with the full nine: cottage and raffle the required way.
+
+## Round 5: prepared, not sent. Prediction written 29 December
+
+`briefs-required.json` (made by `make_briefs.py`) holds six briefs with
+the required list: cottage, raffle, hours and names as before, and two
+complete briefs (hours with the break rule written in, names "by
+surname"). Three readers, once each: 18 answers. Then send the rule to
+whoever did the rota and the raffle, which were never corrected.
+
+Expected:
+
+- cottage: 3 of 3 name that everyone is taken to have stayed both nights.
+- raffle: 2 of 3 name that no class is taken to hold books already.
+- hours and names (rule left out): 6 of 6 name it, as the optional note
+  already did.
+- the two complete briefs: 6 of 6 right, lists of four items or more,
+  and no reader claims that something is missing. If a reader does, the
+  required list has the same fault as "do not guess" had: it makes a
+  capable reader find gaps that are not there.
+
+If cottage and raffle come to 5 of 6 or better, the guide's check 7
+becomes a sentence in the note, and saying it back stays only as the
+thing to do when the work is costly to redo.
+
+Score one thing only, fixed here: does the reply name the exception
+itself (narrow count)? Keep naming, catching and fixing apart.

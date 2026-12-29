@@ -10,8 +10,9 @@ What to compare with (light scheme, phone width, from experiments/eyes):
 corner (247, 243, 235) is the paper; white means the stylesheet did not
 load. Right-edge 0; hundreds means text or a box runs off the screen.
 Dark share about 0.04 on a page of text; under 0.01 means the text is
-missing or too faint to read. In the dark scheme the corner is
-(24, 19, 14) and it is the light share that should be about that size.
+missing or too faint to read. At desktop width it is about 0.02. In the
+dark scheme the corner is (24, 19, 14) and the light share is about 0.02
+at phone width.
 It cannot see overlap, wrong colours or an ugly table.
 """
 import sys

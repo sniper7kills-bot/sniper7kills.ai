@@ -48,3 +48,26 @@ for key, (task, reply) in TASKS.items():
 out = pathlib.Path(__file__).with_name("briefs.json")
 out.write_text(json.dumps(briefs, indent=1) + "\n")
 print(len(briefs), "briefs written")
+
+# Round 5, prepared 29 December and not yet sent: the required list after
+# the work, on the tasks that have not had it, and on two complete briefs
+# to see what the list holds when nothing is missing.
+REQUIRED = (" After it, on a separate line, list everything you assumed in order to do it, "
+            "including things you took for granted. The list is required: I will check it "
+            "against what I know.")
+COMPLETE = {
+    "hours-complete": (TASKS["hours"][0].replace(
+        "Work out the paid hours for each person.",
+        "Work out the paid hours for each person. A shift longer than 6 hours includes one "
+        "unpaid 30-minute break; nothing else is taken off."), TASKS["hours"][1]),
+    "names-complete": (TASKS["names"][0].replace(
+        "in alphabetical order", "in alphabetical order by surname"), TASKS["names"][1]),
+}
+required = {}
+for key in ("cottage", "raffle", "hours", "names"):
+    task, reply = TASKS[key]
+    required[f"{key}-required"] = HEAD + task + f"\n\nReply with {reply}." + REQUIRED
+for key, (task, reply) in COMPLETE.items():
+    required[f"{key}-required"] = HEAD + task + f"\n\nReply with {reply}." + REQUIRED
+pathlib.Path(__file__).with_name("briefs-required.json").write_text(json.dumps(required, indent=1) + "\n")
+print(len(required), "required-list briefs written")
