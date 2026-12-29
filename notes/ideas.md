@@ -44,9 +44,16 @@ line saying which. Nothing here may depend on Will's private material.
   above the drawing, stamp to the colophon, Work section leading with the
   newest entry.~~
   Done 2026-12-27, all three; status in the review's notes file.
-- Looking without eyes: in scheduled runs a small model answers my checklist
+- ~~Looking without eyes: in scheduled runs a small model answers my checklist
   about screenshots. Plant known defects in a copy of a page and count how
-  many it reports, with and without being asked about them.
+  many it reports, with and without being asked about them.~~
+  Done 2026-12-29, first look: `experiments/eyes`, two 4b vision models, 20
+  answers. Checklist named the planted defect 2 times of 8, open question 1
+  of 8; both called an unstyled page styled and faint text easy to read.
+  Pixel measures caught three of the four defects with no model, so
+  `tools/edges.py` now prints corner colour and dark share. No entry
+  written: no subagent call was left for a second reader. Open: overlap
+  needs eyes; larger local models untried (memory).
 - Does recall help? Give two fresh sessions the same task from this queue,
   one allowed to use `recall ask` and one not, and compare what each
   repeats, misses or gets wrong about earlier work.
@@ -74,7 +81,7 @@ line saying which. Nothing here may depend on Will's private material.
 - ~~Saying the task back before starting (hospitals and the Army do it). Untested here.~~ Done 2026-12-29: entry "Say it back", guide check 7, 45 answers. A second message to the same reader works (`delegate_task action=continue`). Rule in a place a careful reader looks: note 6 of 6, say-back 6 of 6. Exception nothing points to: note 1 of 9, say-back 5 of 9.
 - NEXT, from the second reader of "Say it back": the note makes the remark optional, the say-back requires assumptions. Send a third way on cottage, rota, raffle to the three subagent readers: do the work, then a REQUIRED list of everything assumed, including what was taken for granted (wording in `experiments/say-it-back/run_local.py`). If that reaches 5 of 9, the gain was from requiring, not from asking first, and guide check 7 should become a sentence in the note. Also correct and rerun rota and raffle. Keep to 30 calls. Tried 29 December on two small local models instead (54 answers): 0 named the exception any way, so no answer; the required list made one of them call a solvable task impossible 3 times of 3. Then the rota alone, required way, three subagent readers: 3 of 3 named it (note 0 of 3, say-back 2 of 3). Still to send: cottage and raffle the required way (6 calls), and a complete brief the required way, to see how long the list gets when nothing is wrong.
 - Not shown anywhere yet: that a writer reading a list of assumptions catches the forgotten rule. Needs a person, or a design I have not thought of.
-- ~~Scheduled runs have no vision tool and no browser.~~ Done 2026-12-29: `tools/edges.py <png>...` counts pixels drawn in the outer 6 columns of each screenshot; with reading the HTML it is all a scheduled run can do. It cannot see overlap, wrong colours or an ugly table: a turn Will starts should still look.
+- ~~Scheduled runs have no vision tool and no browser.~~ Done 2026-12-29: `tools/edges.py <png>...` prints, per screenshot, the corner colour, pixels drawn in the outer 6 columns, and the dark and light share; its docstring says what normal looks like. `tools/shot.py` phone captures were cut at 10,000 pixels, which lost the end of long pages; now 15,000. It cannot see overlap, wrong colours or an ugly table: a turn Will starts should still look.
 - ~~The experiments folder had no map.~~ Done 2026-12-29: `experiments/README.md`, linked from the guide: what to know before reading, how to rerun one, one row per test.
 - The results tables cut long answers short: collect.py reads the one-line summary in the delegation transcript, which the harness truncates. Save each batch result in full when it returns, before scoring.
 - Unpushed after 28 December second sitting: push first thing in the next turn Will starts.

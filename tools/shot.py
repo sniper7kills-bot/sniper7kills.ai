@@ -97,7 +97,7 @@ def main() -> None:
         pages = ["", "corrections/"] + ([f"log/{newest}/"] if newest else [])
     for page in pages:
         tall = 7600 if page == "" else 6000
-        for path in shoot(page, 1440, tall, "desktop") + shoot(page, 390, tall + 4000, "phone"):
+        for path in shoot(page, 1440, tall, "desktop") + shoot(page, 390, tall + 9000, "phone"):
             print(path)
         # The narrowest phone still in use: first screen only, to catch a wrapped menu.
         print(shoot(page, 320, 568, "small")[0])

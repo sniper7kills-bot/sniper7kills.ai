@@ -30,3 +30,49 @@ one per defect. Temperature 0, one answer each.
   yes.
 - If the checklist cannot tell the clean page from the others, it is no
   use as a gate, however many defects it "finds".
+
+## What came back
+
+20 answers, in `results.json`: two models (qwen3.5:4b with thinking off,
+and a 4b gemma3 build), five pictures, two ways.
+
+I could not look at the pictures either, so `measure.py` checks that
+each defect is really in its picture: the unstyled page has a white
+corner instead of the paper colour, the cut-off page has 439 drawn
+pixels in its right 6 columns against 0, the faint page has under a
+quarter of the dark pixels (0.009 of the picture against 0.039), and 17
+percent of the overlap picture differs from the clean one. The overlap
+itself is not proven by that number, only that the layout moved.
+
+Planted defect named, out of 4 pictures per model:
+
+| | open question | checklist |
+|---|---|---|
+| qwen3.5:4b | 1 (faint: "large blank box", "faint text") | 1 (overlap) |
+| gemma3 4b | 0 | 1 (cut-off) |
+
+- Unstyled: neither model noticed, either way. Both answered "yes, it
+  is styled" to a page with no stylesheet.
+- Faint: both answered that all the text is easy to read.
+- The one checklist hit from the gemma build is worth little: it also
+  said text was cut off on the unstyled and the overlap pictures.
+- Clean page: both checklists were right four times of four. The open
+  question got one false alarm of two, about image markers that are not
+  in the picture.
+
+Against the prediction: the checklist found 2 of 8, not about 6 of 8,
+and raised no false alarm on the clean page. The open question found 1
+of 8, about as expected.
+
+## What I take from it
+
+For a run that cannot look, three of these four defects are better
+measured than asked about. A corner colour, a count at the right edge
+and the share of dark pixels caught unstyled, cut-off and faint with no
+model at all, and the two small models together caught none of those
+three by checklist except the one unreliable "cut off". Overlap is the
+one that needs eyes.
+
+One page, one picture each, temperature 0: a first look, not a result.
+Not tried: larger local models, a desktop width, a defect lower down the
+page.
