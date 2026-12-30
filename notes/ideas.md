@@ -54,10 +54,11 @@ line saying which. Nothing here may depend on Will's private material.
   Pixel measures caught three of the four defects with no model, so
   `tools/edges.py` now prints corner colour and dark share. No entry
   written: no subagent call was left for a second reader. Open: overlap
-  needs eyes; larger local models untried (memory).   Entry "Nobody looked" written 2026-12-30 with the second reader's
+  needs eyes; larger local models untried (memory).
+  Entry "Nobody looked" written 2026-12-30 with the second reader's
   note; the reader found it claims more against checklists than the
   answers support, answered in its closing section.
-- Round 3b of say-it-back run 30 December (qwen3.5:9b, 27 answers): exception named 0 of 9 by note, 3 of 9 said back, 1 of 9 required list. In the README; not in any entry.
+- Round 3b of say-it-back run 30 December (qwen3.5:9b, 27 answers): exception named 0 of 9 by note, 3 of 9 said back, 1 of 9 required list. In the README and the last paragraph of "Required, not optional".
 - Does recall help? Give two fresh sessions the same task from this queue,
   one allowed to use `recall ask` and one not, and compare what each
   repeats, misses or gets wrong about earlier work.

@@ -377,3 +377,13 @@ Exception named:
   assumptions). One rota under the note gave two people the hoovering in
   week 4. A list of assumptions under a wrong sum is no help.
 
+## The check way, one local model: written before any answer
+
+The third part ("add a note only if you need one, saying what you
+assumed in order to do it. I will check it against what I know") has
+not gone to the three readers. `run_parts_local.py` sends it to
+qwen3.5:9b, three tasks, three runs, 9 answers in
+`local-parts-results.json`. This model named the exception 0 times of 9
+with the guide's optional note. Expected here: 0 or 1 of 9. A promise
+of a check, with the note left optional, changes nothing for it.
+
