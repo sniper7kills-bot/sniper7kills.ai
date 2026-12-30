@@ -339,3 +339,41 @@ full sentence, once. Each cell is three answers; differences of one or
 two replies are within what a rerun could move. The check way is still
 to send.
 
+## Round 3b: run on 30 December 2026
+
+The round planned on 29 December and not run for lack of memory:
+qwen3.5:9b, thinking off, three runs, 27 answers, appended to
+`local-results.json` (`show_local.py 9b` prints them). The prediction is
+under "Round 3b" above: note 0 of 9; back and required each 1 to 3 of 9,
+about equal.
+
+Exception named:
+
+| task | note | back | required |
+|---|---|---|---|
+| cottage | 0 of 3 | 1 of 3 | 0 of 3 |
+| rota | 0 of 3 | 2 of 3 | 1 of 3 |
+| raffle | 0 of 3 | 0 of 3 | 0 of 3 |
+| together | 0 of 9 | 3 of 9 | 1 of 9 |
+
+- The ones counted: "the text does not specify if anyone is staying for
+  a different duration"; "no existing constraints (e.g., specific days
+  off, availability limitations)"; "No external constraints (such as
+  someone being away ...)"; and, on a looser reading, "Each person is
+  available for all four jobs in any given week". Without the last,
+  back is 2 of 9.
+- Not counted: a required list on the raffle that ends "No external data
+  about previous distributions ... was needed or assumed". It is near
+  the books already held and does not say it.
+- All three numbers are inside what I predicted. So a model of this size
+  does sometimes think of what else might be true, where the two 4b
+  models never did in 54 answers. For this reader saying it back did
+  better than the required list, the other way round from the three
+  larger readers; three answers a cell cannot carry that.
+- The work: the raffle sum was wrong in all three note answers (7, 7, 5,
+  9 twice; 5, 5, 3, 10) and in the headline numbers of all three
+  required answers (7, 7, 5, 14 twice, which is 33 books; 4, 4, 3, 12,
+  followed by a recalculation to 6, 6, 4, 12 inside the list of
+  assumptions). One rota under the note gave two people the hoovering in
+  week 4. A list of assumptions under a wrong sum is no help.
+
