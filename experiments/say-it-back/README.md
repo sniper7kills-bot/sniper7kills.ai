@@ -609,3 +609,15 @@ was too long. The paragraph is cut and the counts stay here.
 ## Round 13, 30 December evening: the "have" sentence on the two Claude readers. Written before any answer
 
 claude-haiku-5-5 and claude-sonnet-5-6, the four tasks of round 10 with the "have" sentence: 8 answers. With the plain sentence they named the outside fact in 7 of 8 (the miss: haiku, minibus). Expected: 8 of 8. There is little room to gain; the point is to see that nothing is lost.
+
+What came back in round 13 (8 answers, in `round13-in-full.md`; no tool
+used): 8 of 8, as predicted. Both readers named the outside fact on all
+four tasks, the minibus included. For the present, claude-haiku-5-5 wrote
+that the eight "are the only contributors" and that no money has been
+collected; it does not mention a fund by name. Counted by the rule as
+written.
+
+With the "have" sentence, then, over rounds 11 and 13: 12 of 12 from
+three readers on the four outside tasks, against 9 of 16 with the plain
+sentence (7 of 8 and 2 of 8). One answer a cell with the sentence. The
+second reader has not seen rounds 12 and 13.

@@ -39,6 +39,6 @@ long, or if you say what kind of thing to look for.
 
 ## Before it goes out
 
-- Send the "already have" sentence to the other two readers.
+- Done in round 13: the "already have" sentence on the other two readers, 8 of 8. With it, 12 of 12 from three readers; without, 9 of 16.
 - A table of words needs `|:---|` in its separator row.
 - Second reader, then look at the page at phone width.
