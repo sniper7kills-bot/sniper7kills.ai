@@ -446,3 +446,30 @@ its one run and has not been sent again.
 Cottage, rota and raffle, three readers, once each, 9 answers, ending: "After it, on a separate line, list everything you assumed in order to do it, including things you took for granted. The list is required: I will check it against what I know." Its one run so far gave 7 of 9 (6 strict).
 
 Expected: 6 of 9, give or take 2 (cottage 3, rota 2 or 3, raffle 0 or 1). If it comes back at 4 or 5 it is no better than its parts, and the guide should say so.
+
+The second reader counted round 7 itself and differs on one reply: it
+does not count "no swaps for holidays or absences", so granted is 4 of 9
+strictly, and over both runs must is 9 of 18 and granted 7 of 18 (8 with
+that reply). It also said the swap of places does not prove round 6's
+gap "was chance": only that the order did not repeat. Both points taken.
+
+What came back in round 8 (9 answers, in `round8-in-full.md`; no reader
+used a tool):
+
+- Strictly 5 of 9: cottage 2, rota 2, raffle 1 ("No class already has
+  tickets or books from an earlier allocation").
+- With two looser replies, 7 of 9: a raffle list with "none held back or
+  already allocated", which may mean the 28 and not last year's books,
+  and a rota list with "no availability constraints ... were specified",
+  which names the matter and not the exception.
+- I predicted 6, give or take 2, and wrote that at 4 or 5 the full
+  sentence is no better than its parts.
+
+Over two runs, counted strictly: full sentence 11 of 18, required alone
+9 of 18, taken for granted but optional 7 of 18, check 1 of 9, the
+guide's optional note 1 of 9, say it back 5 of 9. The full sentence is
+ahead by two replies in eighteen. That is not a demonstrated advantage.
+What it did do, and its parts did not in round 7: name the raffle's
+exception (in 2 or 3 of its 6 raffle replies, against 0 of the 15 raffle replies to its parts).
+Its lists are also the longest, ten to twelve items from two readers, so
+the exception has to be found among them.
