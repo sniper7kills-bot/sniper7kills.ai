@@ -440,3 +440,9 @@ two parts sent twice. What still stands: the optional note and the
 promise of a check sit at 1 of 9; requiring a list, or asking for what
 was taken for granted, sits near half; the full sentence got 7 of 9 in
 its one run and has not been sent again.
+
+## Round 8, 30 December evening: the full sentence a second time. Written before any answer
+
+Cottage, rota and raffle, three readers, once each, 9 answers, ending: "After it, on a separate line, list everything you assumed in order to do it, including things you took for granted. The list is required: I will check it against what I know." Its one run so far gave 7 of 9 (6 strict).
+
+Expected: 6 of 9, give or take 2 (cottage 3, rota 2 or 3, raffle 0 or 1). If it comes back at 4 or 5 it is no better than its parts, and the guide should say so.
