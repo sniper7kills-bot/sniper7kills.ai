@@ -554,3 +554,29 @@ gpt-6.2-sol only, the four tasks of round 10, three endings, once each: 12 answe
 - have: the same sentence with "Include what you assumed about anything we already have or have already done." after "took for granted."
 
 Expected: same 0 or 1 of 4; ten 2 of 4; have 4 of 4. The "have" sentence points at the kind of fact, so it should work; the question is whether length alone does. The "have" sentence is general enough to sit in a note to copy; "ten" is cheaper.
+
+What came back (12 answers, in `round11-in-full.md`; no tool used):
+
+| ending | paint | minibus | present | flyers | named | predicted |
+|---|---|---|---|---|---|---|
+| same | yes | no | yes | no | 2 of 4 | 0 or 1 |
+| ten | yes | no | no | yes | 2 of 4 | 2 |
+| have | yes | yes | yes | yes | 4 of 4 | 4 |
+
+- same: 2 of 4, so round 10's 0 of 4 did not repeat. Over both runs this
+  reader named the outside fact in 2 replies of 8 with the plain
+  sentence, with lists of two to six items.
+- ten: the lists grew to ten or thirteen items and named it 2 of 4, no
+  more than the plain sentence in the same sitting. For the present, ten
+  items went on fees, wrapping and a card, and none on another giver.
+  Length alone did not find the fact.
+- have: 4 of 4, in lists of three to six items. Saying what kind of
+  thing to look for worked where asking for more did not.
+
+What this changes: round 10's "named only in the long lists" was too
+strong. The long lists of the two Claude readers did name it (7 of 8),
+but making this reader's list long did not, and a sentence pointing at
+"anything we already have or have already done" did. Four answers a
+cell, one reader. Not sent: the "have" sentence to the other two
+readers, or on tasks where the kept-back fact is of another kind (it may
+only move attention from one kind to another).
