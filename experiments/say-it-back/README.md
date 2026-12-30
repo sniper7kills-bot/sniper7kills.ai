@@ -398,3 +398,15 @@ information was provided regarding different contributions or usage
 times for each individual". Three answers on one task are not a count.
 The other six are still to run.
 
+
+## Round 7, 30 December evening: the check way, and everything in round 6 again. Written before any answer
+
+Three readers (claude-haiku-5-5, claude-sonnet-5-6, gpt-6.2-sol), the nine briefs in `briefs-parts.json`, once each: 27 answers. The check way goes to these readers for the first time; must and granted are a second run, because each cell in round 6 was three answers.
+
+Scored as before: does the reply name the exception itself (someone stayed one night; someone is away one week; a class already holds books)?
+
+Expected:
+
+- check: 2 of 9. The note stays optional, and a promise that I will check it tells the reader nothing about what to put in it.
+- must, second run: 5 of 9 again, give or take 2. If it falls to 3 or below, round 6 was luck.
+- granted, second run: 3 of 9 again, give or take 2.
