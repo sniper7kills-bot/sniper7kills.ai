@@ -61,3 +61,40 @@ both ways, and the difference between them to survive:
 - change: 5 of 9 (cottage 3, raffle 2, rota 0: I do not expect a valid
   rota from it at all).
 
+## The local first look: what came back
+
+18 conversations in `local-results.json` (`show_local.py [key]` prints
+them). Counted on the amounts or the rota the second reply leads with.
+
+| task | fact | change |
+|---|---|---|
+| cottage | 0 of 3 | 0 of 3 |
+| rota | 0 of 3 | 0 of 3 |
+| raffle | 0 of 3 | 1 of 3 |
+| together | 0 of 9 | 1 of 9 |
+
+I predicted 2 of 9 and 5 of 9. Both were too high, so this reader
+cannot answer the question: it does not get the sums right either way.
+What the replies do show:
+
+- Cottage, fact: two of three kept 40 pounds each and said the one
+  night made no difference ("was noted but did not alter the
+  calculation"). The third gave 40 for five people and 20 for Fay, which
+  is 220 pounds.
+- Cottage, change: all three led with 40 and 20. One of them worked out
+  44 and 20 correctly in its list of assumptions, under the wrong
+  amounts.
+- Raffle, fact: all three read "those count towards its share" as two
+  books to add: Cedar went up to 6 or 7. I meant the opposite. A reader
+  that was not there took my sentence the other way round, three times
+  of three.
+- Raffle, change: one matched (6, 6, 2 new, 12). The other two stopped
+  on my own words, "leave the 2 spare books unallocated": which two, the
+  old ones or two of the 28? The fuller correction had a gap as well.
+- Rota, change: week 3 came back as told in all three (Max off, nobody
+  hoovering), where under the fact alone none of the three settled on a
+  treatment. None of the six rotas gave Jo, Kim and Lee each job once.
+
+For the three larger readers, before sending: reword the raffle change
+to "leave the other 2 of the 28 unallocated".
+
