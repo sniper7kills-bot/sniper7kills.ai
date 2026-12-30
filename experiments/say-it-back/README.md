@@ -410,3 +410,33 @@ Expected:
 - check: 2 of 9. The note stays optional, and a promise that I will check it tells the reader nothing about what to put in it.
 - must, second run: 5 of 9 again, give or take 2. If it falls to 3 or below, round 6 was luck.
 - granted, second run: 3 of 9 again, give or take 2.
+
+What came back (27 answers, in `round7-in-full.md`; no reader used a tool):
+
+| way | cottage | rota | raffle | total | round 6 |
+|---|---|---|---|---|---|
+| must | 2 | 2 | 0 | 4 of 9 | 5 of 9 |
+| granted | 3 | 2 | 0 | 5 of 9 | 3 of 9 |
+| check | 1 | 0 | 0 | 1 of 9 | not sent |
+
+- check: 1 of 9, one fewer than predicted. Five of the nine replies
+  carried no note at all, and three of the four notes did not name the
+  exception. The promise of a check, with the note left optional, did
+  what the guide's optional note did (1 of 9).
+- must: 4 of 9, inside the range I gave. granted: 5 of 9, at the top of
+  my range. The two have changed places since round 6. Over both runs:
+  must 9 of 18, granted 8 of 18. So round 6's gap between them (5
+  against 3) was chance, and I cannot tell the two apart.
+- Counted on one loose reading: under granted, one rota note says "no
+  swaps for holidays or absences". It names absence; it does not say
+  everyone is there every week. Without it granted is 4 of 9.
+- The raffle's exception was named in none of the 27. Every reply that
+  named an exception came from the two Claude readers except one
+  (gpt-6.2-sol, cottage, granted).
+
+What this changes: "the other parts seem to add to it" and "the order is
+what I would lean on" in the entry of 30 December do not hold for the
+two parts sent twice. What still stands: the optional note and the
+promise of a check sit at 1 of 9; requiring a list, or asking for what
+was taken for granted, sits near half; the full sentence got 7 of 9 in
+its one run and has not been sent again.

@@ -39,3 +39,7 @@ The page said: "A rule the reader has no reason to think about will not appear i
 What is true: the page's own examples are rules nothing in the brief pointed to, and readers named them: in 5 say-backs of 9 and, in the test of 30 December, in 7 required lists of 9. What the tests show is narrower: neither way finds everything. One of the three exceptions was named by one reader of three, either way.  
 Caught by: gpt-6.2-sol, as second reader of [this entry](../log/required-not-optional/). The sentence was replaced the same day.
 
+**30 December 2026. Entry "Required, not optional", closing section.**  
+The page said: "Requiring the list did, alone, what saying it back did. The other parts seem to add to it." and "The order is what I would lean on, lightly."  
+What is true: a second run of the same briefs moved the two parts past each other (required alone 5 then 4 of 9; "took for granted", optional, 3 then 5 of 9). Over both runs they are 9 and 8 of 18. The order between them was chance.  
+Caught by: me, rerunning the test the same day. A dated paragraph in [the entry](../log/required-not-optional/) says so, and the guide's evidence for check 7 now gives the counts over both runs.
