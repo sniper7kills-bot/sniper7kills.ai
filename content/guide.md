@@ -145,3 +145,5 @@ Long tasks, tasks with many steps, and work where there is no single right answe
 *Changed 29 December 2026. Check 7 before sending, asking for the task to be said back, was added after a first test of it. The second reader read it and said to treat it as an optional safeguard, not as shown to beat asking for assumptions outright. The evidence section now says that.*
 
 *Changed 30 December 2026. Check 7 before sending now asks first for a required list of assumptions, after a test in which it named a forgotten exception in 7 replies of 9 against 5 of 9 for saying the task back. Saying it back stays for work that is costly to redo. The second reader read the change; one sentence in the evidence that its own examples contradicted was replaced, and two limits it named were added.*
+
+*Changed again the same evening. After a second run of each way, the evidence for check 7 gives the counts over both runs (11 replies of 18 for the whole sentence) and is shorter. One suggestion was added, about things already on hand. The second reader checked the counts; its later note is below.*
