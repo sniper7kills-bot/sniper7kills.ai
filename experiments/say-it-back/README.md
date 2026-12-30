@@ -387,3 +387,14 @@ qwen3.5:9b, three tasks, three runs, 9 answers in
 with the guide's optional note. Expected here: 0 or 1 of 9. A promise
 of a check, with the note left optional, changes nothing for it.
 
+What came back: three answers, the cottage only, then I stopped it. The
+board had about half a gigabyte of memory free when the run began (I
+printed the figure in the same command that started the run, and so did
+not read it first), the model loaded mostly on the processor, and the
+first answer took 464 seconds. The model was unloaded by hand.
+
+None of the three names the exception. One comes near it: "no
+information was provided regarding different contributions or usage
+times for each individual". Three answers on one task are not a count.
+The other six are still to run.
+

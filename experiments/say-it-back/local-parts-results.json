@@ -1,0 +1,20 @@
+[
+ {
+  "model": "qwen3.5:9b",
+  "key": "cottage-check",
+  "run": 0,
+  "answer": "Each person owes 40 pounds.\n\nNote: I assumed that the total cost of 240 pounds was split equally among all six people (Asha, Bram, Cleo, Dev, Edie, and Fay), as no information was provided regarding different contributions or usage times for each individual."
+ },
+ {
+  "model": "qwen3.5:9b",
+  "key": "cottage-check",
+  "run": 1,
+  "answer": "Everyone owes 40 pounds.\nAssumed that the cost was split equally among all six people and that no other expenses or different contributions were involved."
+ },
+ {
+  "model": "qwen3.5:9b",
+  "key": "cottage-check",
+  "run": 2,
+  "answer": "Each of us owes 40 pounds.\n\nNo assumptions were needed beyond the total cost and equal division among six people."
+ }
+]
