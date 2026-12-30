@@ -1,0 +1,9 @@
+[
+ {
+  "model": "qwen3.5:9b",
+  "key": "cottage-fact",
+  "run": 0,
+  "first": "Each person owes 40 pounds.\n\nAssumptions made:\n1. The total cost of the cottage (240 pounds) is to be split equally among all six attendees.\n2. All six named individuals (Asha, Bram, Cleo, Dev, Edie, and Fay) contributed equally to the cost.\n3. No one else paid for any portion of the stay.\n4. The \"two nights\" detail does not affect the per-person calculation beyond being part of the total 240 pounds figure provided.\n5. There were no additional costs (food, activities, etc.) included in the 240 pounds or to be split separately.\n6. The phrase \"what each of us owes\" implies a flat equal share unless stated otherwise.",
+  "second": "Each person owes 40 pounds.\n\nAssumptions made:\n1. The total cost of the cottage (240 pounds) is to be split equally among all six attendees regardless of the specific nights each stayed.\n2. All six named individuals (Asha, Bram, Cleo, Dev, Edie, and Fay) are considered responsible for an equal share of the total bill.\n3. The detail that \"Fay stayed the first night only\" was noted but did not alter the calculation method based on the instruction to work out what \"each of us owes\" without further financial details provided in the text.\n4. No prorating of costs based on nights stayed is applied because the prompt implies a collective responsibility for the total amount given, and no information exists to determine if other guests paid different amounts or if the cost structure allows for partial payment per night.\n5. The phrase \"what each of us owes\" implies a flat equal share unless stated otherwise."
+ }
+]

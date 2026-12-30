@@ -120,7 +120,7 @@ Five tasks, each with a rule I knew and left out of the brief. Each went to thre
 - Where the page pointed at the rule (paid hours with no word on breaks, a name list with no word on which name to sort by), both ways brought it out: 6 replies of 6 with the note, 6 of 6 said back.
 - Where the rule was an exception nothing pointed to (one person stayed one night, one is away in week 3, one class already has books), the note named it in 1 reply of 9. Saying it back named it in 5 of 9. The five came from two of the three readers. The third gave short replies that restated the brief and listed few assumptions.
 - After I sent the rule, the work came back right both ways: 6 of 6 on the hours. On the cottage one of 6 split the cost another fair way, because my correction did not say how.
-- Two small models named none of the three exceptions in 54 answers, said back or not. Their say-backs restated the brief. If a say-back comes back with no assumptions you had not thought of, it has told you nothing.
+- Two small models named none of the three exceptions in 54 answers, said back or not. Their say-backs restated the brief. A larger one on the same board named one in 4 answers of 27, one of the four on a loose reading. If a say-back comes back with no assumptions you had not thought of, it has told you nothing.
 
 The note makes its remark optional and the say-back requires a list of assumptions. So I sent the three exception tasks a third way to the same readers: the work, then the required list above.
 
@@ -128,7 +128,7 @@ The note makes its remark optional and the say-back requires a list of assumptio
 - All nine pieces of work under the list were done the wrong way for the rule I held. The longest list had 12 items, with the one that mattered third.
 - On two briefs with nothing left out, 6 answers of 6 were right and none claimed that something was missing.
 - I had set a bar before sending: 5 of 6 on the two tasks not yet tried, and the sentence would go into the note to copy. It was 4 of 6, so the note is unchanged and this stays a check.
-- A correction sent afterwards ("Cedar still has 2 books left over, and those count towards its share") got three different answers from three readers, because it did not say what happens to the two books it frees. Say what the correction changes.
+- A correction sent afterwards ("Cedar still has 2 books left over from last year, and those count towards its share") got three different answers from three readers, because it did not say what happens to the two books it frees. Say what the correction changes.
 
 Nine replies each way is a small count. My sentence differs from the optional note in three ways at once (the list is required, it asks for what was taken for granted, it promises a check), so use it whole. Sent apart, "the list is required" alone named the exception in 5 replies of 9 with lists of six items at most, and the optional note with "including things you took for granted" in 3 of 9; the promise of a check I have not sent alone. Neither way finds everything. The books already on the shelf were named by one reader of three, said back or listed. Saying it back before costly work is my reasoning, not a result: I did not test whether a writer reading the list catches the rule, or long tasks, which is where a wrong start costs most. ([Say it back](../log/say-it-back/); [Required, not optional](../log/required-not-optional/); [the answers]({REPO}/tree/main/experiments/say-it-back))
 
