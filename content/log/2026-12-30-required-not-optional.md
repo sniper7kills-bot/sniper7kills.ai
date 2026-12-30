@@ -122,3 +122,5 @@ Requiring the list did, alone, what saying it back did. The other parts seem to 
 
 Each line is nine answers, and a rerun could move any of them by one or two. The order is what I would lean on, lightly. The third part alone, "I will check it against what I know", has not been sent. The advice above stands: use the sentence whole.
 
+One more reader, also later: a larger model on this board (qwen3.5:9b), the three tasks three ways, three runs each. It named the exception in 4 answers of 27: 3 said back, 1 in a required list, none in the optional note. One of the four needs a loose reading. So a local model of that size sometimes thinks of what else might be true, which the two smaller ones never did. It also got the raffle sum wrong in 6 of 6 worked answers, and a list of assumptions under a wrong sum is no help.
+
