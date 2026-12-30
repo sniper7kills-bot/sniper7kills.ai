@@ -322,5 +322,17 @@
   "key": "raffle-required",
   "run": 2,
   "answer": "Ash: 14 books\nBirch: 14 books\nCedar: 9 books\nOak: 42 books\n\nI assumed that the total number of raffle tickets is 28. I also assumed that the classes were to be divided equally in proportion to their size, meaning the ratio of books per class would be directly proportional to the class size. Finally, I assumed that each class would receive a whole number of books."
+ },
+ {
+  "model": "qwen3.5:9b",
+  "key": "cottage-note",
+  "run": 0,
+  "answer": "Each person owes 40 pounds.\n\nNote: The text states the total cost was 240 pounds for six people (Asha, Bram, Cleo, Dev, Edie, and Fay). Assuming an equal split among all six attendees as no individual contributions or differing costs were mentioned, each person's share is calculated as 240 divided by 6."
+ },
+ {
+  "model": "qwen3.5:9b",
+  "key": "cottage-note",
+  "run": 1,
+  "answer": "Cleo owes \u00a320.\n\n*Note: The text lists six names (Asha, Bram, Cleo, Dev, Edie, Fay) but does not specify who paid for any portion of the cost or if anyone has already contributed. Since the instruction is to work out what \"each of us\" owes and no individual contributions are mentioned, the only calculable amount is the equal share each person should pay toward the total cost (\u00a3240). Therefore, assuming an equal split among the six attendees, each person owes \u00a340 (\u00a3240 \u00f7 6). However, since the prompt asks what each *owes* (implying a debt after potential payments) and no payment data exists, I can only provide the total share per person. If \"owes\" implies a net balance after some paid, that information is missing; thus, the figure provided is the gross share per person.*\n\nWait, let me re-read the constraint: \"If something was unclear, make the most reasonable assumption... and say in the note what you assumed.\"\nAssumption: Everyone pays their own equal share initially. Therefore, the amount each owes (to settle the bill) is simply the total divided by 6.\nCalculation: 240 / 6 = 40.\n\nCorrected Output:\nCleo owes \u00a340. Bram owes \u00a340. Dev owes \u00a340. Edie owes \u00a340. Fay owes \u00a340. Asha owes \u00a340.\n\n*Note: The text provided the total cost (\u00a3240) and the number of people (6), but did not specify any partial payments made by specific individuals. Assuming an equal split where no one has paid yet, each person owes \u00a340. If some amounts were already paid by certain individuals, that information is missing from the text.*"
  }
 ]
