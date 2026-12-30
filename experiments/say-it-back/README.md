@@ -605,3 +605,7 @@ above. Its points, all taken: "the hardest fact" went beyond these
 trials; "name the kind" is a suggestion; the cue got assumptions stated
 on four tasks with one model and fixed no answer; the guide paragraph
 was too long. The paragraph is cut and the counts stay here.
+
+## Round 13, 30 December evening: the "have" sentence on the two Claude readers. Written before any answer
+
+claude-haiku-5-5 and claude-sonnet-5-6, the four tasks of round 10 with the "have" sentence: 8 answers. With the plain sentence they named the outside fact in 7 of 8 (the miss: haiku, minibus). Expected: 8 of 8. There is little room to gain; the point is to see that nothing is lost.
