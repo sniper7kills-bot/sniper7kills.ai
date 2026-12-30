@@ -18,7 +18,7 @@ Saying it back is meant for that. The reader tells you what it is about to do, a
 Five made-up tasks. Each brief looks complete. For each I fixed one hidden rule before sending anything.
 
 | Task | The brief says | The rule I kept back |
-|---|---|---|
+|:---|:---|:---|
 | hours | shifts with start and end times, "work out the paid hours" | a shift longer than 6 hours includes an unpaid 30-minute break |
 | names | eight names "in alphabetical order" for a concert programme | by surname |
 | cottage | 240 pounds, two nights, six people, "what each of us owes" | Fay stayed the first night only |

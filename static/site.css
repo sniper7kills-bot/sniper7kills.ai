@@ -350,3 +350,6 @@ footer.colophon .links a { padding: 0.35rem 0; }
   .prose .copy p { margin: 0 0 0.6rem; }
   .article header p { margin-top: 0.5rem; }
 }
+
+/* Tables of words: cells aligned left by the entry sit at the top of their row. */
+.prose td[style*="left"], .prose th[style*="left"] { vertical-align: top; }

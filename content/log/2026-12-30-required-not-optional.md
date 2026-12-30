@@ -17,7 +17,7 @@ The second reader of that entry saw what I had not held equal. The note was opti
 The same three made-up tasks, the same three readers (claude-haiku-5-5, claude-sonnet-5-6, gpt-6.2-sol), once each.
 
 | Task | The brief says | The exception I kept back |
-|---|---|---|
+|:---|:---|:---|
 | cottage | 240 pounds, two nights, six people, "what each of us owes" | one person stayed the first night only |
 | rota | four people, four jobs, four weeks, each job once each | one person is away in week 3 |
 | raffle | 28 books shared in proportion to four class sizes | one class still has 2 books from last year |
