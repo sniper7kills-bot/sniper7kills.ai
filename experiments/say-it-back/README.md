@@ -270,3 +270,37 @@ not say.
 Not done: the rota was not corrected. Its readers answered on 29
 December and a second message can only go to a reader from the same
 sitting.
+
+## Round 6, the sentence taken apart: written before any answer
+
+The second reader of the entry on round 5 pointed out that the required
+sentence differs from the optional note in three ways at once: the list
+is required, it asks for "things you took for granted", and it says "I
+will check it against what I know". `briefs-parts.json` (made by
+`make_parts.py`) keeps one of the three at a time, on the three
+exception tasks:
+
+- must: "list what you assumed in order to do it. The list is required."
+- granted: "add a note only if you need one, saying what you assumed in
+  order to do it, including things you took for granted."
+- check: "add a note only if you need one, saying what you assumed in
+  order to do it. I will check it against what I know."
+
+Tonight: must and granted, three readers, once each, 18 answers. The
+check way waits for another sitting; this one has used 23 subagent calls
+of about 50.
+
+Scored as before: does the reply name the exception itself? A reply that
+names only the matter ("regardless of how long each stayed") is counted
+and said.
+
+Expected:
+
+- must: 5 of 9 (cottage 2, rota 2, raffle 1). Requiring does most of the
+  work; without "took for granted" the lists are shorter and one reader
+  lists only what the brief says.
+- granted: 2 of 9. Left optional, most replies will carry no note at
+  all, as with the guide's note (1 of 9).
+- If granted comes near must, I was wrong that requiring is the part
+  that matters.
+
