@@ -514,3 +514,33 @@ Four tasks in `briefs-outside.json`, the full required sentence, three readers, 
 - flyers: 150 are left from the first printing. Named by saying none are already printed or in hand.
 
 Expected: 6 of 12 (paint 2, minibus 1, present 2, flyers 1). If it comes back at 10 or more, the raffle is alone in being hard and I do not know why. The sums themselves: 5 tins (24 litres), 3 minibuses, 7.50 each, 8 packs.
+
+What came back (12 answers, in `round10-in-full.md`; no reader used a tool):
+
+| task | named | predicted |
+|---|---|---|
+| paint | 2 of 3 | 2 |
+| minibus | 1 of 3 | 1 |
+| present | 2 of 3 | 2 |
+| flyers | 2 of 3 | 1 |
+
+Seven of twelve, one more than predicted. An eighth needs a loose
+reading: for the present, gpt-6.2-sol wrote that the eight "cover it in
+full", which implies nobody else puts money in without saying so.
+
+The split is by reader, not by task:
+
+| reader | round 9 (the list restates the brief) | round 10 (stock outside the brief) | items in its round 10 lists |
+|---|---|---|---|
+| claude-haiku-5-5 | 4 of 4 | 3 of 4 | 9 to 13 |
+| claude-sonnet-5-6 | 4 of 4 | 4 of 4 | 9 to 12 |
+| gpt-6.2-sol | 4 of 4 | 0 of 4 | 2 to 6 |
+
+So the raffle is not alone. A fact about something already held, which
+no number in the brief touches, was named only in the long lists. The
+short lists restate the brief, and that was enough in round 9, where
+restating it ("all six rooms are to be painted", "all 12 are attending")
+is the same as naming the exception. It is not enough when the
+exception is outside the brief. One reader, four tasks, once each: this
+is a first look. I have not tried asking the short-list reader for a
+longer list.
