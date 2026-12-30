@@ -586,3 +586,22 @@ only move attention from one kind to another).
 gpt-6.2-sol, four tasks whose kept-back fact is a person absent (cottage, rota, shifts, seats), with the "have" sentence of round 11: 4 answers. With the plain sentence this reader named the absence on shifts and seats (round 9) and not on cottage or rota (round 8; the rota reply named availability loosely).
 
 Expected: 2 of 4, the same two. If shifts or seats is lost, pointing at "what we already have" pulled attention away from who is there.
+
+What came back in round 12 (4 answers, gpt-6.2-sol, no tool used; the
+lists as given):
+
+- cottage: "£240 is the total cottage cost for both nights; all six people split it equally, regardless of how long each stayed or which room they used; there are no other costs, discounts, or credits to include; and no one has already paid anything toward their share, including a deposit." Names the matter, not the assumption: loose.
+- rota: "Each person does one job per week, and each job is assigned to one person. Everyone is available for all four weeks and can do any of the jobs. Week 1 is the first week you want the rota to apply; no specific start date or cleaning day was assumed. I assumed nothing about supplies or equipment you already have, any previous rota, or which jobs have already been done." Named.
+- shifts: "Week 1 is the first of the 12 upcoming Saturday shifts; there is one shift each week and it needs one volunteer; all four volunteers are available and eligible for any of the shifts; each shift counts equally, so each person gets three; there are no preferences, scheduling restrictions, or existing sign-ups or assignments I need to preserve; any shifts already worked are outside this count; and the order you listed the names can be used for the rotation." Named.
+- seats: "The list is complete, each name is a different person, and all twelve are attending and need one seat each. The three tables have four usable seats each and can be labeled 1–3. I treated all seats as unassigned and assumed there were no existing reservations, seating preferences, accessibility needs, or requirements to seat anyone together or apart. I used list order to form the groups and assigned tables, not individual seats." Named.
+
+Three of four strictly, four with the loose one; I predicted two. Nothing
+was lost by pointing at "what we already have": shifts and seats were
+still named, and the rota and (loosely) the cottage were gained. Four
+answers, one reader.
+
+The second reader recounted rounds 8 to 11 and agrees with the totals
+above. Its points, all taken: "the hardest fact" went beyond these
+trials; "name the kind" is a suggestion; the cue got assumptions stated
+on four tasks with one model and fixed no answer; the guide paragraph
+was too long. The paragraph is cut and the counts stay here.
