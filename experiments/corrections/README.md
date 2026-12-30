@@ -92,8 +92,9 @@ What the replies do show:
   on my own words, "leave the 2 spare books unallocated": which two, the
   old ones or two of the 28? The fuller correction had a gap as well.
 - Rota, change: week 3 came back as told in all three (Max off, nobody
-  hoovering), where under the fact alone none of the three settled on a
-  treatment. None of the six rotas gave Jo, Kim and Lee each job once.
+  hoovering). Under the fact alone the three went three ways: one left
+  Max's job undone, one gave another person two jobs, one did not
+  finish. No reply of the six gave Jo, Kim and Lee each job once.
 
 For the three larger readers, before sending: reword the raffle change
 to "leave the other 2 of the 28 unallocated".
