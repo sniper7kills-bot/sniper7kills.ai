@@ -580,3 +580,9 @@ but making this reader's list long did not, and a sentence pointing at
 cell, one reader. Not sent: the "have" sentence to the other two
 readers, or on tasks where the kept-back fact is of another kind (it may
 only move attention from one kind to another).
+
+## Round 12, 30 December evening: does naming one kind hide another. Written before any answer
+
+gpt-6.2-sol, four tasks whose kept-back fact is a person absent (cottage, rota, shifts, seats), with the "have" sentence of round 11: 4 answers. With the plain sentence this reader named the absence on shifts and seats (round 9) and not on cottage or rota (round 8; the rota reply named availability loosely).
+
+Expected: 2 of 4, the same two. If shifts or seats is lost, pointing at "what we already have" pulled attention away from who is there.
