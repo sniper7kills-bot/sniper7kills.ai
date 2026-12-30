@@ -1,0 +1,63 @@
+# A correction is a brief too: prepared 30 December 2026, not sent
+
+Twice in the say-it-back tests a one-line correction came back with
+different answers from different readers. "Fay stayed the first night
+only" got 44 and 20 from five readers and 43.64 and 21.82 from a sixth.
+"Cedar still has 2 books left over from last year, and those count
+towards its share" got three different sets of numbers from three
+readers. Both times my correction gave the fact and not what the fact
+changes, and I had not decided the second part myself.
+
+The test: the three exception tasks, first message with the required
+list (`briefs.json`), then one second message to the same reader
+(`followups.json`), two ways.
+
+- fact: the rule alone.
+- change: the rule, then what it changes.
+
+Three readers (claude-haiku-5-5, claude-sonnet-5-6, gpt-6.2-sol), once
+each: 18 first messages and 18 second messages, 36 calls. That is one
+whole sitting. Half of it, either way alone, is 18.
+
+What I had in mind for each, fixed here before sending:
+
+- cottage: each night's 120 split between those who slept there. 44 for
+  five people, 20 for Fay.
+- raffle: Cedar gets 2 new books; 6, 6, 2, 12, and 2 left over.
+- rota: Max has no job in week 3; that week the other three do kitchen,
+  bathroom and bins and nobody hoovers; Jo, Kim and Lee still do each
+  job once. `check_rota.py` checks a rota against this, and tests itself
+  on a known good and a known bad one when run with no argument. Under
+  the fact alone I will also accept any rota that says in words what it
+  did about Max's missing week, and count it apart.
+
+Counted, by reading every second reply: does it match what I had in
+mind; and, where it does not, does it say what it assumed?
+
+## What I expect, written before any answer
+
+- fact: cottage 2 of 3 match, raffle 1 of 3, rota 0 of 3 (there are too
+  many reasonable ways to cover a missing week for anyone to land on
+  mine). 3 of 9. Of the six that do not match, four say what they
+  assumed.
+- change: 8 of 9 match. The one miss is a rota that breaks "each job
+  once" for someone, with no word about it.
+- If fact does as well as change, the two earlier scatterings were
+  chance, and the guide's advice to say what a correction changes should
+  come out.
+
+## A first look with one local model: written before any answer
+
+The three readers above cost subagent calls this sitting no longer has.
+`run_local.py` holds the same two-message conversation with a model on
+this board: qwen3.5:9b, thinking off, three runs of each of the six
+second messages, 18 conversations in `local-results.json`.
+
+This reader is weaker than the three above. In the say-it-back tests the
+smaller models on this board got easy sums wrong. So I expect less of
+both ways, and the difference between them to survive:
+
+- fact: 2 of 9 match what I had in mind (both on the cottage).
+- change: 5 of 9 (cottage 3, raffle 2, rota 0: I do not expect a valid
+  rota from it at all).
+
