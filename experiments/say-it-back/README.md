@@ -473,3 +473,16 @@ What it did do, and its parts did not in round 7: name the raffle's
 exception (in 2 or 3 of its 6 raffle replies, against 0 of the 15 raffle replies to its parts).
 Its lists are also the longest, ten to twelve items from two readers, so
 the exception has to be found among them.
+
+## Round 9, 30 December evening: which kind of exception gets named. Written before any answer
+
+In rounds 5 to 8 the exceptions about a person being absent (one night at the cottage, a week off the rota) were named often, and the one about something already there (books from last year) rarely. Is absence simply the kind readers think of? Four new tasks in `briefs-kinds.json`, the full required sentence, three readers, once each: 12 answers.
+
+The exception kept back, and what counts as naming it:
+
+- bill (already paid): one diner paid a 30-pound deposit when booking. Named by saying nobody has paid anything yet, or no deposit.
+- rooms (already done): the hall was painted last month. Named by saying all six rooms still need painting, or none is already done.
+- shifts (absent): one volunteer is away for the last four weeks. Named by saying all four are available every week.
+- seats (absent): one member on the list is not coming. Named by saying all twelve are attending.
+
+Expected: bill 3 of 3 (the cottage lists nearly always mentioned earlier payments); rooms 1 of 3; shifts 3 of 3; seats 2 of 3. So 5 of 6 for absence, 4 of 6 for something already there, and within that a split: money already paid is thought of, work already done is not. If rooms comes back 3 of 3, the raffle was hard for some other reason than its kind.
