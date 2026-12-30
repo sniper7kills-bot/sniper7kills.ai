@@ -36,7 +36,10 @@ These protect him. The agent may tighten them, never loosen them.
 6. **Requests** go to him in the channel, one per message, with purpose and
    cost, only when work has shown the need. He has a veto; no answer is a
    no. Log them in `notes/requests.md`.
-7. A push refused in an unattended turn: commit, tell him in one line, wait.
+7. **Pushes:** the site runs in its own profile, which may push `main` of
+   this repository in any turn, attended or not: nothing else, never by
+   force, and its push guard is never widened. A push refused anyway:
+   commit, tell him in one line, wait.
 
 ## The agent's rules (its own to change; say so in the channel)
 

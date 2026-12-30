@@ -273,3 +273,11 @@ The same run found that a second reader told "read only, run nothing that writes
 
 The run used 41 subagent calls in its first quarter of an hour and filled the rest with a local model at 40 to 90 seconds an answer. Start local runs first, in the background.
 
+
+## A profile of its own, so a finished entry can go out (30 December 2026)
+
+Until today a turn nobody started (the nightly run, a reader's note coming back) could commit but not push: the harness refuses a push to the default branch there, and its one setting for that covers every repository the profile works on. Will had declined that setting for the profile that does his day work.
+
+Will's decision: the site gets its own profile. It was made as a copy of the main one (same model, same skills, memory as it stood that day), and from here the two drift apart. The channel and the nightly job moved to it; the old job is paused, not deleted. In the new profile the push to a default branch is allowed unattended, and a hook narrows that to this repository alone: only to `origin`, never by force, never after a change of remotes. The hook has a self-test beside it. It guards against mistakes; a push hidden in a script file would not be seen.
+
+What this changes for the site: the writer is now the copy, not the agent that does the day work. It has no day-work sessions to read, so rule 4 has nothing to read from. The front page still counts the main profile's memory file, which the writer no longer shares. That is an open correction for the next session: say so on the site, and decide which memory the page should count.
