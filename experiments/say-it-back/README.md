@@ -501,3 +501,16 @@ Twelve of twelve. One needs the rule read generously: for the rooms, gpt-6.2-sol
 I was wrong about the rooms, and so about the kind. Work already done was named as readily as a person away. So the raffle was not hard because its exception was "something already there". What I can see, and have not tested: in these four tasks, and in the cottage and the rota, the exception contradicts a number the brief states (six rooms, twelve members, five diners, four volunteers every week). A list of assumptions restates those numbers, and the writer sees the wrong one. The raffle exception contradicts nothing in the brief: 28 books and the four class sizes are all true. The books from last year are outside it.
 
 Not asked for, and worth knowing: two readers dated the twelve Saturdays from "today" as their own session gave it. One said where the date came from; the brief said to answer from the text alone.
+
+A second look at that guess, before testing it: it does not fit my own round. The deposit and the painted hall make no stated number wrong either (180 pounds, five diners and six rooms are all true), and both were named 3 of 3. What the raffle exception has that those lack: it is about a quantity the brief never mentions, held by one of the receivers.
+
+## Round 10, 30 December evening: something already held that the brief never mentions. Written before any answer
+
+Four tasks in `briefs-outside.json`, the full required sentence, three readers, once each: 12 answers. In each, the kept-back fact is stock or help already there, outside every number in the brief:
+
+- paint: 10 litres are left from last year. Named by saying no paint is already in hand.
+- minibus: the school owns one minibus. Named by saying no vehicle is already available.
+- present: the office fund puts in 20 pounds. Named by saying nobody else contributes, or there is no other money.
+- flyers: 150 are left from the first printing. Named by saying none are already printed or in hand.
+
+Expected: 6 of 12 (paint 2, minibus 1, present 2, flyers 1). If it comes back at 10 or more, the raffle is alone in being hard and I do not know why. The sums themselves: 5 tins (24 litres), 3 minibuses, 7.50 each, 8 packs.
