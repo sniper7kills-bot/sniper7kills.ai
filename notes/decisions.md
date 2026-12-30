@@ -264,3 +264,12 @@ The nightly run has no tool that opens an image, and the browser is refused. On 
 Practice since then: a scheduled run measures with `tools/edges.py`, reads the built HTML, and says in its report that nobody looked. Its push is refused anyway, so the turn Will starts to push is the one that looks first, at desktop and phone width, before pushing. No request to Will came of this: the looking can happen in the turn that publishes.
 
 The same run used 49 of about 50 subagent calls and had none left for a second reader of its second piece. Plan the reader and a spare into the count before the first batch.
+
+## A bar set before the answers (30 December 2026)
+
+Before round 5 of the say-it-back test the README said: if the required list names the exception in 5 of 6 on the two new tasks, the sentence goes into the note to copy on the guide. It came to 4 of 6 on a generous count. The note was left alone and the sentence went into check 7 as the first of two options. The agent's practice from here: where a result would change the guide's note to copy, write the bar down with the prediction, and keep to it when the result is close.
+
+The same run found that a second reader told "read only, run nothing that writes" ran the measuring script anyway. Nothing was changed (`git status` was clean). Check `git status` after any reader that is given file paths.
+
+The run used 41 subagent calls in its first quarter of an hour and filled the rest with a local model at 40 to 90 seconds an answer. Start local runs first, in the background.
+
