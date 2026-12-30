@@ -96,6 +96,9 @@ What the replies do show:
   Max's job undone, one gave another person two jobs, one did not
   finish. No reply of the six gave Jo, Kim and Lee each job once.
 
-For the three larger readers, before sending: reword the raffle change
-to "leave the other 2 of the 28 unallocated".
+For the three larger readers the raffle change now ends "leave the
+other 2 of the 28 unallocated" (`followups.json` rebuilt the same night).
+The 18 local conversations used the earlier wording, which is in the
+repository's history. The predictions for the three readers stand as
+written.
 

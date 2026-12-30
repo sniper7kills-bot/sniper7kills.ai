@@ -41,7 +41,8 @@ CHANGE = {
     "cottage": " Each night costs 120 pounds; split each night between the people who slept there.",
     "rota": (" That week the other three do the kitchen, the bathroom and the bins, and nobody "
              "hoovers. Max does not make the week up. Jo, Kim and Lee should still do each job once."),
-    "raffle": " Give Cedar 2 new books, so that it has 4, and leave the 2 spare books unallocated.",  # reword before the next send: see README
+    # reworded 30 December after the local look: "the 2 spare books" was read two ways
+    "raffle": " Give Cedar 2 new books, so that it has 4, and leave the other 2 of the 28 unallocated.",
 }
 
 briefs = {k: HEAD + task + f"\n\nReply with {reply}." + REQUIRED for k, (task, reply) in TASKS.items()}
