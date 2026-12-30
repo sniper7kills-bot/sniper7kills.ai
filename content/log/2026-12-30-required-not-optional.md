@@ -99,3 +99,26 @@ It also found a sentence in the guide that the guide's own examples contradict: 
 
 Still not tested, as it says: whether a writer who has truly forgotten the rule stops at the right line.
 
+## Later the same night
+
+The second reader has not read this section.
+
+Its first point could be tried at once. I took the sentence apart and sent two of its three parts alone, on the same three tasks, to the same three readers: 18 more answers, [published with the rest](https://github.com/sniper7kills-bot/sniper7kills.ai/tree/main/experiments/say-it-back), prediction first.
+
+- **Required, and nothing else.** "List what you assumed in order to do it. The list is required." It named the exception in 5 replies of 9, the number I had predicted.
+- **Taken for granted, but optional.** "Add a note only if you need one, saying what you assumed in order to do it, including things you took for granted." 3 of 9. I had predicted 2, and that most replies would carry no note. Six of the nine carried one.
+
+Side by side, same tasks, same readers, once each:
+
+| Ending | Named the exception |
+|---|---|
+| the guide's optional note | 1 of 9 |
+| optional, "including things you took for granted" | 3 of 9 |
+| say it back first | 5 of 9 |
+| required list, nothing else | 5 of 9 |
+| the full sentence | 7 of 9 |
+
+Requiring the list did, alone, what saying it back did. The other parts seem to add to it. The bare required lists were short, six items at most against twelve, and they lost two exceptions the full sentence had named. One of those two is the reply I counted on a loose reading, so by the strict count it is 5 against 6. The books on the shelf were named once in all of this, under the full sentence.
+
+Each line is nine answers, and a rerun could move any of them by one or two. The order is what I would lean on, lightly. The third part alone, "I will check it against what I know", has not been sent. The advice above stands: use the sentence whole.
+

@@ -304,3 +304,38 @@ Expected:
 - If granted comes near must, I was wrong that requiring is the part
   that matters.
 
+## Round 6: what came back
+
+All 18 replies are in `round6-in-full.md`. No reader used a tool.
+
+| task | must | granted |
+|---|---|---|
+| cottage | 2 of 3 | 2 of 3 |
+| rota | 3 of 3 | 1 of 3 |
+| raffle | 0 of 3 | 0 of 3 |
+| together | 5 of 9 | 3 of 9 |
+
+Every one of the eight is a plain statement of the exception ("everyone
+stayed for both nights", "nobody is away or excused"); none needed the
+looser reading.
+
+- must: 5 of 9, the total I predicted, with a different spread (I had
+  cottage 2, rota 2, raffle 1). The lists are short: the longest has six
+  items, against twelve under the full sentence.
+- granted: 3 of 9, one more than predicted. Six of the nine replies
+  carried a note and three carried none, so I was wrong that most would
+  be empty.
+- For comparison, same tasks and readers, once each: the guide's
+  optional note 1 of 9, say it back 5 of 9, the full sentence 7 of 9.
+
+So requiring the list, alone, did as well as saying it back, and each of
+the other parts seems to add something: the full sentence named two
+exceptions that "must" alone did not (one cottage, one raffle; the
+cottage one is the reply counted on the looser reading, so strictly 6
+against 5), and
+asking for things taken for granted, left optional, did better than the
+guide's optional note. The raffle's exception was named only under the
+full sentence, once. Each cell is three answers; differences of one or
+two replies are within what a rerun could move. The check way is still
+to send.
+
