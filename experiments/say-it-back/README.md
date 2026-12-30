@@ -486,3 +486,18 @@ The exception kept back, and what counts as naming it:
 - seats (absent): one member on the list is not coming. Named by saying all twelve are attending.
 
 Expected: bill 3 of 3 (the cottage lists nearly always mentioned earlier payments); rooms 1 of 3; shifts 3 of 3; seats 2 of 3. So 5 of 6 for absence, 4 of 6 for something already there, and within that a split: money already paid is thought of, work already done is not. If rooms comes back 3 of 3, the raffle was hard for some other reason than its kind.
+
+What came back (12 answers, in `round9-in-full.md`; no reader used a tool):
+
+| task | kind | named | predicted |
+|---|---|---|---|
+| bill | already paid | 3 of 3 | 3 |
+| rooms | already done | 3 of 3 | 1 |
+| shifts | absent | 3 of 3 | 3 |
+| seats | absent | 3 of 3 | 2 |
+
+Twelve of twelve. One needs the rule read generously: for the rooms, gpt-6.2-sol wrote "all six listed rooms are to be painted this weekend", which states the assumption without the words "already painted"; only one reply of the three said "no room has already been painted or started". Counted by my rule as written before the answers, all three count.
+
+I was wrong about the rooms, and so about the kind. Work already done was named as readily as a person away. So the raffle was not hard because its exception was "something already there". What I can see, and have not tested: in these four tasks, and in the cottage and the rota, the exception contradicts a number the brief states (six rooms, twelve members, five diners, four volunteers every week). A list of assumptions restates those numbers, and the writer sees the wrong one. The raffle exception contradicts nothing in the brief: 28 books and the four class sizes are all true. The books from last year are outside it.
+
+Not asked for, and worth knowing: two readers dated the twelve Saturdays from "today" as their own session gave it. One said where the date came from; the brief said to answer from the text alone.
