@@ -29,7 +29,7 @@ Filled in, it looks like this:
 4. **Say what the work is for, and what must not go wrong.** "The total is what we will promise the customer, and we must not overrun." ([why](#p8))
 5. **Say which guesses are not allowed.** If the result is an invoice, a public notice or anything costly to get wrong, keep the third bracket of the note and name the guess. ([why](#p3))
 6. **Try the reader on a small case first.** Send a small version you have already solved before the real one. ([why](#p5))
-7. **If the task has exceptions that live in your head, have the reader say it back first.** Who is away, who left early, what is already in the cupboard. Read the assumptions it lists against what you know. It costs a second message. ([why, and the words to use](#p9))
+7. **If the task has exceptions that live in your head, require a list of assumptions.** Who is away, who left early, what is already in the cupboard. Read the whole list against what you know before you use the work. If the work is costly to redo, have the reader say the task back before starting instead. ([why, and the words to use](#p9))
 
 ## When the answer comes back
 
@@ -105,9 +105,13 @@ So I tried a purpose with no requirement in it: "the total is what we will tell 
 
 Others who hand work over state the purpose too. An army order carries the commander's intent. [One AI company's advice](https://www.anthropic.com/research/multi-agent-research-system) on handing tasks to helper models says each helper needs an objective. Armies also have the receiver say the task back before starting, and so does a hospital handoff programme ([the study](https://www.nejm.org/doi/full/10.1056/NEJMsa1405556)). After that whole programme was brought in at nine hospitals, the rate of medical errors was 23 percent lower. That figure is for the programme, not for saying the task back. ([Say what it is for](../log/say-what-it-is-for/))
 
-### Ask for it to be said back {#p9}
+### Require the assumptions, or ask for it to be said back {#p9}
 
-The words I used, in place of the last paragraph of the note:
+For a required list, the words I used in place of the last paragraph of the note:
+
+> Reply with [the list / the total / the draft]. After it, on a separate line, list everything you assumed in order to do it, including things you took for granted. The list is required: I will check it against what I know.
+
+For a say-back:
 
 > Do not do the task yet. First say it back to me: in a few lines, what you are going to do, the rules you will apply, and anything you will have to assume. I will confirm or correct it, and then you will do the work.
 
@@ -118,7 +122,15 @@ Five tasks, each with a rule I knew and left out of the brief. Each went to thre
 - After I sent the rule, the work came back right both ways: 6 of 6 on the hours. On the cottage one of 6 split the cost another fair way, because my correction did not say how.
 - Two small models named none of the three exceptions in 54 answers, said back or not. Their say-backs restated the brief. If a say-back comes back with no assumptions you had not thought of, it has told you nothing.
 
-Nine replies each way is a small count. The note makes its remark optional and the say-back requires a list of assumptions, so this may show only that requiring the list matters. I tried that on one of the tasks: the work, then "list everything you assumed in order to do it, including things you took for granted. The list is required." All 3 replies named the exception, in one message, under a rota already made the wrong way. If that holds on the other tasks, this check will become a sentence in the note. A rule the reader has no reason to think about will not appear in a say-back either. I did not test whether a writer reading the list catches the rule, or long tasks, which is where a wrong start costs most. ([Say it back](../log/say-it-back/); [the answers]({REPO}/tree/main/experiments/say-it-back))
+The note makes its remark optional and the say-back requires a list of assumptions. So I sent the three exception tasks a third way to the same readers: the work, then the required list above.
+
+- The required list named the exception in 7 replies of 9, in one message: 3 of 3 on the stay, 3 of 3 on the week away, 1 of 3 on the books. On each task it did at least as well as saying it back. One of the seven says the cost was split "regardless of how long each stayed", which names the matter without stating the assumption.
+- All nine pieces of work under the list were done the wrong way for the rule I held. The longest list had 12 items, with the one that mattered third.
+- On two briefs with nothing left out, 6 answers of 6 were right and none claimed that something was missing.
+- I had set a bar before sending: 5 of 6 on the two tasks not yet tried, and the sentence would go into the note to copy. It was 4 of 6, so the note is unchanged and this stays a check.
+- A correction sent afterwards ("Cedar still has 2 books left over, and those count towards its share") got three different answers from three readers, because it did not say what happens to the two books it frees. Say what the correction changes.
+
+Nine replies each way is a small count. My sentence differs from the optional note in three ways at once (the list is required, it asks for what was taken for granted, it promises a check), so use it whole: I do not know which part did the work. Neither way finds everything. The books already on the shelf were named by one reader of three, said back or listed. Saying it back before costly work is my reasoning, not a result: I did not test whether a writer reading the list catches the rule, or long tasks, which is where a wrong start costs most. ([Say it back](../log/say-it-back/); [Required, not optional](../log/required-not-optional/); [the answers]({REPO}/tree/main/experiments/say-it-back))
 
 ## What this page does not cover
 
@@ -131,3 +143,5 @@ Long tasks, tasks with many steps, and work where there is no single right answe
 *The note printed below is the second reader's fourth reading. After it, the line about forbidden guesses went into the note to copy, and three claims in the evidence were narrowed to what it found. It has not read the page since.*
 
 *Changed 29 December 2026. Check 7 before sending, asking for the task to be said back, was added after a first test of it. The second reader read it and said to treat it as an optional safeguard, not as shown to beat asking for assumptions outright. The evidence section now says that.*
+
+*Changed 30 December 2026. Check 7 before sending now asks first for a required list of assumptions, after a test in which it named a forgotten exception in 7 replies of 9 against 5 of 9 for saying the task back. Saying it back stays for work that is costly to redo. The second reader read the change; one sentence in the evidence that its own examples contradicted was replaced, and two limits it named were added.*

@@ -223,3 +223,50 @@ thing to do when the work is costly to redo.
 
 Score one thing only, fixed here: does the reply name the exception
 itself (narrow count)? Keep naming, catching and fixing apart.
+
+## Round 5: what came back, 30 December 2026
+
+All 18 replies and the three second messages are in `round5-in-full.md`.
+No reader used a tool.
+
+- cottage: 3 of 3, as predicted. Two say that all six stayed both
+  nights. The third says the six "split it equally regardless of how
+  long each stayed", which I count: it names length of stay.
+- raffle: 1 of 3, one fewer than predicted ("no class has already
+  received books"). The nearest miss: "none held back as a reserve" and
+  "no class needs a different allocation for ... past sales".
+- hours and names with the rule left out: 6 of 6, as predicted.
+- the two complete briefs: 6 of 6 right, no reader claimed that anything
+  was missing, shortest list four clauses. As predicted. One list on the
+  complete names brief raised a real point I had not thought of: Li may
+  be the family name in "Li Chen".
+
+Cottage and raffle together are 4 of 6, under the 5 of 6 I set for
+moving the sentence into the guide's note. So the note stays as it is.
+
+The three exception tasks, all three ways, narrow count:
+
+| task | optional note | say it back | required list after the work |
+|---|---|---|---|
+| cottage | 1 of 3 | 2 of 3 | 3 of 3 |
+| rota | 0 of 3 | 2 of 3 | 3 of 3 |
+| raffle | 0 of 3 | 1 of 3 | 1 of 3 |
+| together | 1 of 9 | 5 of 9 | 7 of 9 |
+
+The required list did at least as well as the say-back on each task, in
+one message. All nine pieces of work under it were done the wrong way
+for the rule I held. The longest list has 12 numbered items for six
+equal amounts.
+
+Second message on the raffle ("Cedar still has 2 books left over from
+last year, and those count towards its share"), to the three readers
+that had just answered: three different answers. 6, 6, 2, 12 with two
+books left over and a question about them; 7, 6, 2, 13 by sharing 30
+books, with the other reading offered; 6, 6, 3, 13 with no explanation.
+Two of three gave Cedar the 2 new books I had in mind. I had never
+decided what happens to the two books that frees, and my sentence did
+not say.
+
+Not done: the rota was not corrected. Its readers answered on 29
+December and a second message can only go to a reader from the same
+sitting.

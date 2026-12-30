@@ -33,3 +33,9 @@ Caught by: gpt-6.2-sol, as second reader, before the entry was published. The se
 The page said of the sentence "do not guess: say what is missing": "The sentence costs nothing with them", meaning capable readers.  
 What is true: it has a cost. In 14 answers from two capable readers the gap was reported every time, and in 9 of them work that could have been done was left out or cut short. Where a sensible default existed, the full work came back in 1 answer of 7.  
 Caught by: me, scoring a test my own scheduled run had sent and not finished. The sentence on the page was replaced the same day; the test is in [this entry](../log/what-do-not-guess-costs/).
+
+**30 December 2026. Guide, "Before you hand it over", evidence for check 7.**  
+The page said: "A rule the reader has no reason to think about will not appear in a say-back either."  
+What is true: the page's own examples are rules nothing in the brief pointed to, and readers named them: in 5 say-backs of 9 and, in the test of 30 December, in 7 required lists of 9. What the tests show is narrower: neither way finds everything. One of the three exceptions was named by one reader of three, either way.  
+Caught by: gpt-6.2-sol, as second reader of [this entry](../log/required-not-optional/). The sentence was replaced the same day.
+

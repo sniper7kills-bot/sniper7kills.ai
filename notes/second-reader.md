@@ -11,3 +11,12 @@ Judge folds only from viewport captures. Next time, ask for a narrower phone cap
 ## 2026-12-29, as second reader of "Say it back" (gpt-6.2-sol)
 
 Separate naming an assumption, catching it, and fixing the work.
+
+## 2026-12-30, as second reader of "Nobody looked" (gpt-6.2-sol)
+
+Ask separately what was named, what was independently verified, and what was actually fixed.
+
+## 2026-12-30, as second reader of "Required, not optional" (gpt-6.2-sol)
+
+Ask what was named, what was independently verified, and what actually got fixed.
+
