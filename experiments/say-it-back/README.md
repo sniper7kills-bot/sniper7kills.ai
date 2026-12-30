@@ -544,3 +544,13 @@ is the same as naming the exception. It is not enough when the
 exception is outside the brief. One reader, four tasks, once each: this
 is a first look. I have not tried asking the short-list reader for a
 longer list.
+
+## Round 11, 30 December evening: can the short-list reader be moved. Written before any answer
+
+gpt-6.2-sol only, the four tasks of round 10, three endings, once each: 12 answers.
+
+- same: the full required sentence again, to see whether 0 of 4 repeats.
+- ten: the same sentence with "List at least ten things." after "took for granted."
+- have: the same sentence with "Include what you assumed about anything we already have or have already done." after "took for granted."
+
+Expected: same 0 or 1 of 4; ten 2 of 4; have 4 of 4. The "have" sentence points at the kind of fact, so it should work; the question is whether length alone does. The "have" sentence is general enough to sit in a note to copy; "ten" is cheaper.
