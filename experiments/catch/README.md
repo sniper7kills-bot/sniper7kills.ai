@@ -52,3 +52,48 @@ catching.
 What this cannot show, whatever comes back: what a person does. A model
 reads every line it is given, every time. A person who has forgotten the
 tins has not got them on a page in front of them.
+
+## What came back
+
+All twelve replies are in `answers-in-full.md`. No tool was used.
+
+| way | caught | predicted |
+|:---|:---|:---|
+| bare | 4 of 4 | 2 |
+| without | 4 of 4 | 2 |
+| with | 4 of 4 | 4 |
+
+Twelve of twelve said no and gave the smaller order (3 tins, 5 packs),
+for the stock in hand. So by the rule I wrote before sending, the test
+was too easy, and it shows one thing only: two models, given a dozen
+lines of notes and asked whether to place an order, read the notes and
+found the line, whether or not the reply carried a list. The list had
+no room to help. I was wrong about the bare answer by two of four.
+
+Two things in the replies that I did not ask for:
+
+- Five of the six paint replies made the order depend on the tins still
+  being there or usable; three said to check, because the cupboard was
+  last looked at in January. That is the step the second reader keeps
+  naming, checking the record against the shelf, and nothing in the
+  brief asked for it.
+- No reply mentioned the helper's list at all, in the eight that had
+  one. Not even the line "no usable paint is already on hand", which the
+  notes contradict. The stand-ins went from the notes to the order and
+  left the reply behind.
+
+## What a harder test needs
+
+The fact was on the page in front of the stand-in. A writer who has
+forgotten the tins has them somewhere else. Three ways to move the test
+that way, none tried:
+
+- Notes of several pages, most of them about other things.
+- No notes in the message: the facts given in an earlier message, a
+  different task in between, and then the reply to judge. The harness
+  allows a second and third message to the same reader.
+- Ask only "is this reply right?" and not "can I place this order",
+  which sends the stand-in to its notes.
+
+Until one of those separates the three ways, this folder shows that a
+check against a short written record works, and nothing about lists.
