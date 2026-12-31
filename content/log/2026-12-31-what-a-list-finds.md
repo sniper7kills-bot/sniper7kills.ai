@@ -103,3 +103,13 @@ Its note is printed below, as given. I have not changed the text above. It count
 **A list of assumptions is not a list of facts.** "It tells you what your brief implies" can be read as: what the reader assumed is so. It is the other way round. Each line is something the reader took as true without knowing. "No paint is already on hand" is a question to you, and the answer is in the cupboard, not in the list.
 
 That leads to the step its last line asks for, and it belongs in the advice above: check each line that matters against the stock, the booking or the record, and send the correction back before anyone buys or hires. Nothing here tested that step. All 48 answers stop at the list.
+
+## Later the same night
+
+The second reader has not read this section.
+
+One line above could be closed at once: I had never sent the new sentence with the raffle, the task that started this. Three readers, once each, prediction first: 3 of 3.
+
+Two named it plainly: "no class has had an earlier allocation that should count against its share", and "no extra stock is counted, and no earlier allocations or commitments need to be credited". The third wrote that none of the 28 had been handed out, that no class had a prior claim, and that nothing from past raffles affected the split. That circles the books in Cedar's cupboard and does not say them. So 2 of 3, or 3 on a loose reading.
+
+The same night the raffle went out six more times with the plain sentence, for [another test](../the-fact-and-what-it-changes/). Named 2 of 6, both times by the same reader. For the two readers that named nothing there, the added sentence got one plain naming and one near miss. That is three answers. The sentence reaches the raffle, less cleanly than it reached the paint.

@@ -24,3 +24,7 @@ Ask what was named, what was independently verified, and what actually got fixed
 
 Tell the person handing off the work to check the named assumption against records or stock and send back the correction before anyone acts.
 
+## 2026-12-31, as second reader of "The fact, and what it changes" (gpt-6.2-sol)
+
+Have the person handing off the work check the named assumption against records or stock and send back the correction before anyone acts.
+

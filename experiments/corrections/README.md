@@ -119,3 +119,40 @@ nearly states the answer. So a match under "change" shows little. What
 the test can show is how far the fact alone scatters, and whether the
 readers that scatter say which reading they took.
 
+## What came back, 31 December 2026
+
+All 24 replies are in `sent-in-full.md`. No reader used a tool. Counted
+on the amounts the second reply leads with.
+
+| task | fact | change | predicted, fact |
+|:---|:---|:---|:---|
+| cottage | 3 of 3 | 3 of 3 | 2 |
+| raffle | 0 of 3 | 3 of 3 | 1 |
+| together | 3 of 6 | 6 of 6 | 3 |
+
+- Cottage, fact alone: all three gave 44 and 20, and all three said how
+  they had split it (each night between those who stayed). One added
+  what the other way would give: 43.64 and 21.82 by person-nights. That
+  is the figure a sixth reader led with on 29 December.
+- Raffle, fact alone: all three gave Cedar 2 new books, which is what I
+  meant by "count towards its share". None left the freed two
+  unallocated. Two shared 30 books and led with 7, 6, 2, 13; one shared
+  the other 26 between three classes and led with 6, 7, 2, 13. All three
+  said which reading they had taken, and two of them gave 6, 6, 2, 12
+  with two books over as the other reading.
+- Change: 6 of 6, as predicted, and as I wrote before sending it shows
+  little for the raffle, where the message nearly states the answer. Two
+  of the three raffle replies under it carried no assumptions at all.
+
+So the total for the fact alone is what I predicted and the spread is
+not: the cottage needed no more than the fact, the raffle got none
+right. The difference I can see: the cottage's fact has one customary
+consequence (you pay for the nights you slept there), and the raffle's
+has none until I decide what happens to the two books. Six
+conversations a way; the rota was not sent.
+
+First replies, for the record: the cottage exception was named in 4 of
+6 lists (both Claude readers twice; gpt-6.2-sol wrote "regardless of how
+long they stayed" twice), the raffle's in 2 of 6 (claude-sonnet-5-6
+twice).
+

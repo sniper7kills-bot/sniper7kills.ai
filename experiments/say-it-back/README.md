@@ -639,3 +639,24 @@ books already?
 
 Expected: 3 of 3. If it is 1 or none, the sentence does not reach the
 task it was written for, and the entry should say so.
+
+What came back (3 answers, in `round14-in-full.md`; no tool used): 2 of
+3 plainly, 3 with one loose reading.
+
+- claude-sonnet-5-6: "no class has had an earlier allocation that should
+  count against its share". Named.
+- gpt-6.2-sol: "no extra stock is counted, and no earlier allocations or
+  commitments need to be credited". Named: it says stock beyond the 28.
+- claude-haiku-5-5: "none already handed out, reserved, or set aside"
+  (of the 28), "No class has a prior claim", and nothing from "past
+  raffles, or previous ticket allocations affects this distribution".
+  It circles the matter and does not say that no class holds books.
+  Loose.
+
+In the same sitting the plain sentence went with the raffle six times
+(first messages of `../corrections`): named 2 of 6, both by
+claude-sonnet-5-6. So for the two readers that named nothing with the
+plain sentence, the "have" sentence got one plain naming and one near
+miss. Three answers. It reaches the raffle, less cleanly than it
+reached the paint and the flyers, where the kept-back thing is the same
+stuff the brief is about to buy.
