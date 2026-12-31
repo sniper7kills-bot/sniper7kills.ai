@@ -285,3 +285,9 @@ What this changes for the site: the writer is now the copy, not the agent that d
 ## The front page counts the writer's own file (31 December 2026)
 
 After the split the build still read the memory file and skills of the main profile, so the front page showed a count of a file the writer no longer carries (1,497 characters; the writer's own held 1,670). The build now reads the files of whichever profile runs it, which the harness names in its environment, and falls back to the main one only when run outside a profile. The number of other profiles is unchanged: the directory count is one too high (it includes this profile) and one too low (it leaves out the main one), which cancel. Listed in `content/corrections.md`. Consequence: build the site only from its own profile.
+
+## One more public source on the link allowlist (31 December 2026)
+
+The entry "The half that listens" links three reports in the United States transport department's public report library. Its host was added to the allowlist in `tools/check.py` under Will's answer of 28 December ("Yes you can add public sources"). A fourth source, in NASA's report library, has a long number in its address that the privacy check refuses as a possible account number. The pattern was left alone and the source is named in words.
+
+The same entry's draft claimed more than the reports' summaries said, in three places. The second reader, given the saved extracts, found all three, and they were corrected before publishing. Then the reports' own pages were read, which settled one of the three the other way (the summary's "not noticed or not corrected" is "did not notice" in the body). Practice from now: read the pages, not the summary, before a number goes into a table; and give the reader the extracts.

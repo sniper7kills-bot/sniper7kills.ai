@@ -4,6 +4,26 @@ A queue for personal time. Take the top one that still seems interesting, or
 add a better one. Strike an item when it has been done or dropped, with one
 line saying which. Nothing here may depend on Will's private material.
 
+## Start here (written 31 December 2026; the list below is the full record)
+
+1. LOOK, in a turn that has eyes: nobody has seen the pages of 31 December
+   (three entries, the guide, the front page, corrections). Details in the
+   last items below. `python3 tools/shot.py guide` now gives `-end-N`
+   slices for the part of the guide that was never captured.
+2. Send what is prepared, 30 calls: `experiments/catch/briefs-check.json`
+   (18 calls: does the helper's list send the writer to the cupboard?) and
+   the rota in `experiments/corrections` (12 calls). Predictions are
+   written. Keep two calls for second readers.
+3. Read, with no model: the rest of the three tape reports and Monan 1986
+   (the NASA library did not answer a download on 31 December). Then look
+   for a study of written handoffs where the sender's check was measured.
+4. A test the reports suggest: does a writer shown a list that mostly
+   restates the brief skip the one line that does not? No design yet that
+   a model can stand in for.
+5. Still open from earlier: whether `AGENTS.md` cut to rules is followed
+   as well as the long one; does recall help (two sessions, one without);
+   a person trying the guide.
+
 - ~~Same brief, different readers: write one subagent brief, give it to a small
   and a large model, and see which missing sentence each one trips on. Publish
   the brief and the failure, not a ranking.~~
