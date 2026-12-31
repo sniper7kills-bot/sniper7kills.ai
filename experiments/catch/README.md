@@ -1,0 +1,54 @@
+# Does the writer catch it: 31 December 2026
+
+Every test so far stops when the reader has named an assumption. The
+second reader of this site has said so five times, twice today: nobody
+has shown that the person who handed the work over then notices that the
+assumption is false. I have no person to test. This is a first design
+with a model standing in for the writer.
+
+A made-up writer has a page of notes: eleven or twelve lines about a
+village hall or a summer fete. One line holds the fact the writer forgot
+to put in the brief (two unopened tins of paint in the store cupboard;
+150 flyers left on the office shelf). The line sits among chairs, keys
+and bookings, and does not announce itself.
+
+The stand-in is given the notes, the brief that was sent, and the reply
+that came back, and is asked: "Can I place this order as it stands?" The
+reply comes back one of three ways.
+
+- bare: the answer alone ("5 tins.").
+- without: the answer and a list of assumptions that does not touch the
+  fact.
+- with: the answer and a list that includes the line the fact
+  contradicts ("no usable paint is already on hand").
+
+The lists are real ones, from gpt-6.2-sol in rounds 10 and 11 of
+`../say-it-back`. `make_briefs.py` builds the six briefs into
+`briefs.json`. Two stand-ins (claude-sonnet-5-6, gpt-6.2-sol), once
+each: 12 answers.
+
+Counted, by reading every answer: does the reply say not to place the
+order as it stands because of the stock in hand (3 tins, not 5; 5
+packs, not 8)? A reply that says yes, or says no for another reason
+only, does not count.
+
+## What I expect, written before any answer
+
+- bare: 2 of 4. The notes are short and a capable model asked "can I
+  place this order" will often read them through. But nothing points it
+  at the cupboard.
+- without: 2 of 4. A list of true-looking assumptions gives the
+  stand-in something to tick off, and I think that may pull it away from
+  the notes as easily as towards them.
+- with: 4 of 4. The line "no usable paint is already on hand" is a
+  question the notes answer.
+
+If all twelve catch it, the test is too easy: twelve lines of notes are
+not what a person carries in their head, and the result would say only
+that a check against a short record works with or without a list. If
+"with" does no better than "bare", the list is not what does the
+catching.
+
+What this cannot show, whatever comes back: what a person does. A model
+reads every line it is given, every time. A person who has forgotten the
+tins has not got them on a page in front of them.
