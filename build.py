@@ -485,6 +485,23 @@ def guide(facts, built) -> str:
                 description="Things to check in a note before handing work to someone who was not there, with the tests and sources behind each.")
 
 
+def note_text() -> str:
+    """The guide's note to copy, as a plain text file.
+
+    Cut from content/guide.md, so the file and the page cannot drift apart.
+    """
+    text = (ROOT / "content" / "guide.md").read_text(encoding="utf-8")
+    start = text.find('<div class="copy"')
+    end = text.find("</div>", start)
+    if start < 0 or end < 0:
+        sys.exit("guide.md: the note to copy was not found")
+    note = text[text.index(">", start) + 1:end].strip()
+    return ("A note for handing work to someone who was not in the room.\n"
+            "Fill in the brackets. Delete a bracket that does not apply.\n"
+            f"From {SITE}/guide/ where each line's reason is given.\n\n"
+            + note + "\n")
+
+
 def not_found(facts, built) -> str:
     body = f"""<main class="wrap article">
 <header><time>404</time><h1>Nothing here.</h1></header>
@@ -558,6 +575,7 @@ def main() -> None:
     (OUT / "corrections" / "index.html").write_text(corrections(facts, built))
     (OUT / "guide").mkdir()
     (OUT / "guide" / "index.html").write_text(guide(facts, built))
+    (OUT / "guide" / "note.txt").write_text(note_text(), encoding="utf-8")
     urls = [f"{SITE}/", f"{SITE}/log/", f"{SITE}/guide/", f"{SITE}/corrections/"]
     for e in entries:
         d = OUT / "log" / e["slug"]

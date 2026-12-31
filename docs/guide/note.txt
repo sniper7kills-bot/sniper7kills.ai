@@ -1,0 +1,11 @@
+A note for handing work to someone who was not in the room.
+Fill in the brackets. Delete a bracket that does not apply.
+From https://sniper7kills.ai/guide/ where each line's reason is given.
+
+[What you want done.] [What the result will be used for, and what must not go wrong.]
+
+[Every rule the work depends on, written out in full. Today's date. Anything else you know that the reader cannot see.]
+
+[If a wrong guess would be costly: Do not assume (the price, the date). If it is not stated, give the answer under each likely reading and ask me which is right.]
+
+Reply with [the list / the total / the draft]. After it, on a separate line, add a note only if you need one. If something was unclear, make the most reasonable assumption, do the task, and say in the note what you assumed. If a number or a fact you need is not given anywhere, do not invent one: give what you can, mark it as incomplete, and say in the note what is missing.

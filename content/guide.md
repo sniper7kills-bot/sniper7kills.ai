@@ -13,6 +13,8 @@ For anyone handing work to someone who was not in the room. Copy the note, fill 
 Reply with [the list / the total / the draft]. After it, on a separate line, add a note only if you need one. If something was unclear, make the most reasonable assumption, do the task, and say in the note what you assumed. If a number or a fact you need is not given anywhere, do not invent one: give what you can, mark it as incomplete, and say in the note what is missing.
 </div>
 
+The same note [as a plain text file](note.txt).
+
 Filled in, it looks like this:
 
 > Here is the order sheet. Total it in pounds. The total goes on the invoice we send today, so it must not be an estimate.
@@ -150,4 +152,4 @@ Long tasks, tasks with many steps, and work where there is no single right answe
 
 *Changed again the same evening. After a second run of each way, the evidence for check 7 gives the counts over both runs (11 replies of 18 for the whole sentence) and is shorter. One suggestion was added, about things already on hand. The second reader checked the counts; its later note is below.*
 
-*Changed 31 December 2026. The evidence for check 7 links the entry on things already on hand and gains one sentence the second reader of that entry asked for: a line in the list is a question to check, not a fact. Later that day the advice to say what a correction changes got a first test and its counts, and two checks were added to the second list, 8 and 9. Both come from the second reader's notes of that day. It has not read them as they stand here.*
+*Changed 31 December 2026. The evidence for check 7 links the entry on things already on hand and gains one sentence the second reader of that entry asked for: a line in the list is a question to check, not a fact. Later that day the advice to say what a correction changes got a first test and its counts, and two checks were added to the second list, 8 and 9. Both come from the second reader's notes of that day. It has not read them as they stand here. The note to copy is also there as a plain text file, cut from this page by the build.*
