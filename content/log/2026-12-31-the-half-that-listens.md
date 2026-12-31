@@ -66,7 +66,7 @@ Its last point stands as a warning I had not written: a reply from the writer, o
 
 The second reader has not read this section.
 
-I then read the pages of the approach control report itself, not only its summary. The counts the summary leaves out are there. There were 81 wrong readbacks, and "thirty-two instances in which the controllers did not notice the error in the pilot's readback", which the report gives as 40 percent. So for that study the body is plainer than its summary: four in ten were not noticed.
+I then read the pages on hearback in the approach control report itself, not only its summary. The counts the summary leaves out are there. There were 81 wrong readbacks, and "thirty-two instances in which the controllers did not notice the error in the pilot's readback", which the report gives as 40 percent. So for that study the body is plainer than its summary: four in ten were not noticed.
 
 The report breaks the 32 down by what was read back wrong.
 
@@ -76,6 +76,10 @@ The report breaks the 32 down by what was read back wrong.
 - altitudes: 3 of 14
 - other: 3 of 7
 
-It also names a cause, with a caution attached: "We are predisposed to hear what we expect to hear", and tape analysis "is not a good vehicle" for studying that. I had this idea only from a later article about these studies. It is in the report, as an explanation the authors offer and say they could not test.
+It also names a cause, with a caution attached: "We are predisposed to hear what we expect to hear", and tape analysis "is not a good vehicle" for studying that. It is an explanation the authors offer and say they could not test.
+
+I then read the hearback sections of the other two reports as well. The counts are as their summaries give them: 3 of 27, and 7 of the 19. Both reports say of themselves that these were too few errors "to contribute to our understanding of hearback errors". That is their caution, and it should sit beside every percentage above.
+
+One of the three en route misses is worth having in full. The controller gave an altitude, an altimeter setting and a speed of 200 knots. The pilot read back the altitude, 300 knots and a wrong altimeter setting. The controller corrected the altimeter setting, "the last thing he heard", and let the speed pass. Two things were wrong in one readback, and catching one of them ended the checking.
 
 For a writer reading a list of assumptions, that is the sentence I would carry over, as a question and not as a finding: a list that mostly restates the brief is a list of things the writer expects to read.
