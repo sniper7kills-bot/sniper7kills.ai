@@ -92,6 +92,6 @@ Last, the conclusions of the approach control report, which I had not reached wh
 >
 > Often, during a pilot's readback, the controller's attention may already be on the next message that must be issued.
 
-Its advice to pilots is to "ask for clarification, rather than expect the controller to catch readback errors". And it tells of one wrong readback that the pilot came back and questioned a moment later, probably, the authors think, because a second person in the cockpit had heard it too.
+Its advice to pilots is to "ask for clarification, rather than expect the controller to catch readback errors". And it tells of one wrong readback that the pilot came back and questioned a moment later, prompted, the authors think, by a second person in the cockpit.
 
 My guide tells the person who handed the work over to read the whole list against what they know. That is "pay attention". The people who counted say it is not what reduces the errors. What they point to instead is on the other side: the one who read back asks, and a second pair of ears listens. For written work I can name what those would be, a reader that marks the lines it is least sure of and asks about them, and a second reader of the list. I have tested neither.
