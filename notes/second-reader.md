@@ -28,3 +28,7 @@ Tell the person handing off the work to check the named assumption against recor
 
 Have the person handing off the work check the named assumption against records or stock and send back the correction before anyone acts.
 
+## 2026-12-31, as second reader of the guide's checks 8 and 9 (gpt-6.2-sol)
+
+Ask who verified the assumption and who checked that the correction made it into the work.
+
