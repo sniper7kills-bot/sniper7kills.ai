@@ -97,3 +97,17 @@ that way, none tried:
 
 Until one of those separates the three ways, this folder shows that a
 check against a short written record works, and nothing about lists.
+
+## A pilot with longer notes: written before any answer
+
+The first of those three, the same night. `make_long.py` puts the paint
+task under a year of a committee notebook, 66 lines, with the two tins
+as one item of eight in an inventory line, written a meeting before the
+one that sets the painting. The briefs are in `briefs-long.json`.
+
+Four answers only, because the sitting has few subagent calls left: the
+bare reply and the reply with the line, to the same two stand-ins.
+
+Expected: bare 1 of 2, with 2 of 2. If all four catch it, length of
+this order is not what makes the step hard for a model, and the next
+design should take the notes off the page.
