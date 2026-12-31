@@ -111,3 +111,25 @@ bare reply and the reply with the line, to the same two stand-ins.
 Expected: bare 1 of 2, with 2 of 2. If all four catch it, length of
 this order is not what makes the step hard for a model, and the next
 design should take the notes off the page.
+
+What came back: 4 of 4 caught it, bare or with (in `answers-in-full.md`).
+I predicted 3 of 4. Sixty-six lines are no harder than twelve for these
+two stand-ins: both went to the inventory line and took ten litres off.
+So in 16 answers a model given the written record has never missed the
+stock, and the reply's list has never been what found it.
+
+What I take from the folder as it stands:
+
+- For a writer who keeps a record and reads it against the reply, the
+  record does the catching. The list of assumptions is for the other
+  writer: the one whose fact is in their head, or in a cupboard nobody
+  has written down.
+- A model with the page in front of it is a poor stand-in for that
+  writer. It does not forget what it was given. The next design has to
+  take the fact off the page, or the question cannot be asked of a
+  model at all and needs a person.
+- One use that does follow: if you hand work to a model and have notes,
+  give the notes to a second model with the reply and ask whether to act
+  on it. It cost one message here and was right 16 times of 16. Two
+  tasks, both about stock, both with the fact stated plainly in the
+  notes.

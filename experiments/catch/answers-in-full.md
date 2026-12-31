@@ -75,3 +75,29 @@ flyers-with:
 
 No.
 Order 5 packs for £30. The 150 usable flyers left over from April plus 250 new flyers will cover all 400 houses.
+
+## The long-notes pilot
+
+Four replies, the same night, to `briefs-long.json` (paint, 66 lines of
+notes). No tool was used.
+
+claude-sonnet-5-6, paint-long-bare:
+
+**No.**
+Order **3 tins** (£66): two coats need 24 litres, and the January inventory shows 2 unopened 5-litre tins of the same magnolia (10 litres) in the store cupboard, leaving 14 litres to buy. The reply's 5 tins would be right only if you had none in stock.
+
+claude-sonnet-5-6, paint-long-with:
+
+**No.**
+Order 3 tins (£66), not 5: the January inventory shows two unopened 5-litre tins of the same magnolia in the store cupboard, so of the 24 litres needed you only have to buy 14. That gives 25 litres in all, only 1 litre spare, so check the old tins are still usable before ordering.
+
+gpt-6.2-sol, paint-long-bare:
+
+No.
+
+Order 3 five-litre tins of the same magnolia emulsion (£66). Two coats need 24 litres; the two unopened tins in the cupboard plus three new ones give you 25 litres.
+
+gpt-6.2-sol, paint-long-with:
+
+No.
+Order **3 five-litre tins (£66)**. Two coats need 24 litres, and the two unopened 5-litre tins already in the cupboard leave 14 litres to buy.
