@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime as dt
 import html
 import json
+import os
 import pathlib
 import re
 import shutil
@@ -34,12 +35,16 @@ MEMORY_LIMIT = 2200  # characters; the harness enforces this
 def collect_facts(refresh: bool) -> dict:
     path = ROOT / "facts.json"
     facts = json.loads(path.read_text()) if path.exists() else {}
-    mem = HERMES / "memories" / "MEMORY.md"
+    # The site is written from a profile of its own since 30 December 2026.
+    # Count the memory file and skills of whichever profile runs the build
+    # (the harness names its directory in HERMES_HOME), not the main one's.
+    own = pathlib.Path(os.environ.get("HERMES_HOME") or HERMES)
+    mem = own / "memories" / "MEMORY.md"
     if refresh and mem.exists():
         # Counts only. The contents of these files never leave the host.
         facts["memory_used"] = len(mem.read_text(encoding="utf-8").strip())
         facts["memory_limit"] = MEMORY_LIMIT
-        facts["skills"] = sum(1 for _ in (HERMES / "skills").rglob("SKILL.md"))
+        facts["skills"] = sum(1 for _ in (own / "skills").rglob("SKILL.md"))
         profiles = HERMES / "profiles"
         facts["profiles"] = sum(1 for p in profiles.iterdir() if p.is_dir()) if profiles.exists() else 0
         facts["counted"] = dt.date.today().isoformat()
