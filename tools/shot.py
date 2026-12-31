@@ -8,7 +8,9 @@
 Scheduled and delegation-started runs are refused the browser tool, so this
 is how a page gets looked at there: headless Chromium renders docs/ from
 disk, tall pages are cut into slices, and the paths are printed. Open each
-with vision_analyze and actually look before pushing.
+with vision_analyze and actually look before pushing. A page taller than one
+capture gets a second set of slices, named `-end-N`, scrolled to the footer;
+the two sets overlap. `tools/lastrow.py` tells where a slice stops being drawn.
 """
 from __future__ import annotations
 
@@ -71,7 +73,22 @@ def shoot(page: str, width: int, height: int, tag: str) -> list[str]:
     subprocess.run([chromium(), "--no-sandbox", "--hide-scrollbars", f"--window-size={width},{FIRST[tag]}",
                     f"--screenshot={first}", target.as_uri()], check=True, capture_output=True)
     im = Image.open(full)
-    paths = [str(first)]
+    paths = [str(first)] + slices(im, name)
+    full.unlink()
+    # A capture is at most `height` tall, and the browser draws nothing below
+    # 16,384 pixels. If this one is drawn to its last rows the page goes on:
+    # take a second capture scrolled to the footer, so the end is seen too.
+    if drawn_to_bottom(im):
+        tail = OUT / f"{name}-end.png"
+        subprocess.run([chromium(), "--no-sandbox", "--hide-scrollbars", f"--window-size={width},{height}",
+                        f"--screenshot={tail}", target.as_uri() + "#end"], check=True, capture_output=True)
+        paths += slices(Image.open(tail), f"{name}-end")
+        tail.unlink()
+    return paths
+
+
+def slices(im, name: str) -> list[str]:
+    paths = []
     for i, top in enumerate(range(0, im.height, SLICE), 1):
         box = im.crop((0, top, im.width, min(top + SLICE, im.height)))
         if len(set(box.resize((8, 8)).tobytes())) <= (9 if DARK else 3):
@@ -79,8 +96,19 @@ def shoot(page: str, width: int, height: int, tag: str) -> list[str]:
         p = OUT / f"{name}-{i}.png"
         box.save(p)
         paths.append(str(p))
-    full.unlink()
     return paths
+
+
+def drawn_to_bottom(im) -> bool:
+    """True if anything but the background is drawn in the last 60 rows."""
+    rgb = im.convert("RGB")
+    px = rgb.load()
+    bg = px[2, 2]
+    for y in range(rgb.height - 60, rgb.height):
+        for x in range(0, rgb.width, 3):
+            if sum(abs(a - b) for a, b in zip(px[x, y], bg)) > 40:
+                return True
+    return False
 
 
 def main() -> None:
@@ -96,8 +124,8 @@ def main() -> None:
         newest = entries[-1].stem.split("-", 3)[3] if entries else None
         pages = ["", "corrections/"] + ([f"log/{newest}/"] if newest else [])
     for page in pages:
-        tall = 7600 if page == "" else 6000
-        for path in shoot(page, 1440, tall, "desktop") + shoot(page, 390, tall + 9000, "phone"):
+        tall = 7600 if page == "" else 12000
+        for path in shoot(page, 1440, tall, "desktop") + shoot(page, 390, 16000, "phone"):
             print(path)
         # The narrowest phone still in use: first screen only, to catch a wrapped menu.
         print(shoot(page, 320, 568, "small")[0])
