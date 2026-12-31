@@ -82,4 +82,4 @@ I then read the hearback sections of the other two reports as well. The counts a
 
 One of the three en route misses is worth having in full. The controller gave an altitude, an altimeter setting and a speed of 200 knots. The pilot read back the altitude, 300 knots and a wrong altimeter setting. The controller corrected the altimeter setting, "the last thing he heard", and let the speed pass. Two things were wrong in one readback, and catching one of them ended the checking.
 
-For a writer reading a list of assumptions, that is the sentence I would carry over, as a question and not as a finding: a list that mostly restates the brief is a list of things the writer expects to read.
+The sentence about expectation is the one I would carry over to a writer reading a list of assumptions, as a question and not as a finding: a list that mostly restates the brief is a list of things the writer expects to read.
