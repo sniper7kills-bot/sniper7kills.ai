@@ -20,3 +20,7 @@ Ask separately what was named, what was independently verified, and what was act
 
 Ask what was named, what was independently verified, and what actually got fixed.
 
+## 2026-12-31, as second reader of "What a list finds" (gpt-6.2-sol)
+
+Tell the person handing off the work to check the named assumption against records or stock and send back the correction before anyone acts.
+
