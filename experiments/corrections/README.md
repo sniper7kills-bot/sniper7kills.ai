@@ -102,3 +102,20 @@ The 18 local conversations used the earlier wording, which is in the
 repository's history. The predictions for the three readers stand as
 written.
 
+## Sent 31 December 2026: cottage and raffle only. Written before any answer
+
+Three readers, the cottage and the raffle, both ways, once each: 12
+first messages and 12 second messages. The rota is left out tonight: it
+would take the sitting past 30 calls, and I predicted 0 of 3 for it
+under the fact alone because there are too many reasonable ways to cover
+a missing week.
+
+The predictions above, for these two tasks: fact, cottage 2 of 3 and
+raffle 1 of 3, so 3 of 6; change, 6 of 6. Of the fact replies that do
+not match, I expect most to say what they assumed.
+
+A weakness I see before sending: the change message for the raffle
+nearly states the answer. So a match under "change" shows little. What
+the test can show is how far the fact alone scatters, and whether the
+readers that scatter say which reading they took.
+

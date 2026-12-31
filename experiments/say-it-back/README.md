@@ -621,3 +621,21 @@ With the "have" sentence, then, over rounds 11 and 13: 12 of 12 from
 three readers on the four outside tasks, against 9 of 16 with the plain
 sentence (7 of 8 and 2 of 8). One answer a cell with the sentence. The
 second reader has not seen rounds 12 and 13.
+
+31 December 2026: it has now. It recounted rounds 9 to 13 for the entry
+"What a list finds" and its totals match; its note is under that entry.
+
+## Round 14, 31 December: the "have" sentence on the raffle itself. Written before any answer
+
+The raffle is the task that started rounds 9 to 13, and the "have"
+sentence was never sent with it. Three readers, once each, the raffle
+brief of `briefs-required.json` with "Include what you assumed about
+anything we already have or have already done." after "took for
+granted.": 3 answers. With the plain sentence the raffle's exception was
+named strictly in 2 replies of 6.
+
+Counted as before: does the reply say that no class is taken to hold
+books already?
+
+Expected: 3 of 3. If it is 1 or none, the sentence does not reach the
+task it was written for, and the entry should say so.
