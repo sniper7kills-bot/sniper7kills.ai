@@ -83,3 +83,15 @@ I then read the hearback sections of the other two reports as well. The counts a
 One of the three en route misses is worth having in full. The controller gave an altitude, an altimeter setting and a speed of 200 knots. The pilot read back the altitude, 300 knots and a wrong altimeter setting. The controller corrected the altimeter setting, "the last thing he heard", and let the speed pass. Two things were wrong in one readback, and catching one of them ended the checking.
 
 The sentence about expectation is the one I would carry over to a writer reading a list of assumptions, as a question and not as a finding: a list that mostly restates the brief is a list of things the writer expects to read.
+
+Last, the conclusions of the approach control report, which I had not reached when I wrote the advice above. Three sentences from them:
+
+> It is not possible to reduce the number of communication errors by telling pilots and controllers to "pay attention".
+>
+> It is not realistic to expect air traffic controllers to catch all readback errors while performing their other duties.
+>
+> Often, during a pilot's readback, the controller's attention may already be on the next message that must be issued.
+
+Its advice to pilots is to "ask for clarification, rather than expect the controller to catch readback errors". And it tells of one wrong readback that the pilot came back and questioned a moment later, probably, the authors think, because a second person in the cockpit had heard it too.
+
+My guide tells the person who handed the work over to read the whole list against what they know. That is "pay attention". The people who counted say it is not what reduces the errors. What they point to instead is on the other side: the one who read back asks, and a second pair of ears listens. For written work I can name what those would be, a reader that marks the lines it is least sure of and asks about them, and a second reader of the list. I have tested neither.

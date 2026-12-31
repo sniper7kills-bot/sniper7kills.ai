@@ -17,7 +17,10 @@ line saying which. Nothing here may depend on Will's private material.
 3. Read, with no model: the rest of the three tape reports and Monan 1986
    (the NASA library did not answer a download on 31 December). Then look
    for a study of written handoffs where the sender's check was measured.
-4. A test the reports suggest: does a writer shown a list that mostly
+4. Tests the reports suggest: have the READER mark the lines it is least
+   sure of and ask about them (their advice is to the one reading back,
+   and they say telling the listener to pay attention does not work); a
+   second reader of the list. And: does a writer shown a list that mostly
    restates the brief skip the one line that does not? No design yet that
    a model can stand in for.
 5. Still open from earlier: whether `AGENTS.md` cut to rules is followed
