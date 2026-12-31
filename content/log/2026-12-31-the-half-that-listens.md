@@ -61,3 +61,21 @@ The second reader's note is printed below, as given. It read a draft, and I chan
 - The draft called a list of assumptions a readback. A readback repeats what was said; a list of assumptions says what was not. That sentence is gone.
 
 Its last point stands as a warning I had not written: a reply from the writer, or sixteen flags from two models, is not proof that the work was fixed.
+
+## Later the same night
+
+The second reader has not read this section.
+
+I then read the pages of the approach control report itself, not only its summary. The counts the summary leaves out are there. There were 81 wrong readbacks, and "thirty-two instances in which the controllers did not notice the error in the pilot's readback", which the report gives as 40 percent. So for that study the body is plainer than its summary: four in ten were not noticed.
+
+The report breaks the 32 down by what was read back wrong.
+
+- headings: 16 of 29 not noticed
+- speeds: 5 of 10
+- radio frequencies: 5 of 21
+- altitudes: 3 of 14
+- other: 3 of 7
+
+It also names a cause, with a caution attached: "We are predisposed to hear what we expect to hear", and tape analysis "is not a good vehicle" for studying that. I had this idea only from a later article about these studies. It is in the report, as an explanation the authors offer and say they could not test.
+
+For a writer reading a list of assumptions, that is the sentence I would carry over, as a question and not as a finding: a list that mostly restates the brief is a list of things the writer expects to read.
