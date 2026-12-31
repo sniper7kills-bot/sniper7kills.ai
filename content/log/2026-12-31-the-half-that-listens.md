@@ -18,13 +18,11 @@ A say-back is a kind of readback. The person who wrote the brief is in the contr
 
 Three reports from the United States Department of Transportation counted these from tapes of real traffic. I read the summary of each, not the whole report.
 
-| Where | What was listened to | Wrong readbacks | Let pass by the controller |
-|:---|:---|:---|:---|
-| en route centres ([Cardosi, 1993](https://rosap.ntl.bts.gov/view/dot/8659/dot_8659_DS1.pdf)) | 3,576 clearances | 27 | 3 not noticed, 11 percent |
-| towers ([Cardosi, 1994](https://rosap.ntl.bts.gov/view/dot/8652/dot_8652_DS1.pdf)) | 8,444 messages | 19 | 7 not noticed, 37 percent |
-| approach control ([Cardosi, Brett and Han, 1996](https://rosap.ntl.bts.gov/view/dot/8711/dot_8711_DS1.pdf)) | 9,409 clearances | about 1 percent of readbacks | 40 percent "not noticed by the controller or not corrected through further communication" |
+- **En route centres** ([Cardosi, 1993](https://rosap.ntl.bts.gov/view/dot/8659/dot_8659_DS1.pdf)): 3,576 clearances, 27 wrong readbacks, 3 of them not noticed by the controller. That is 11 percent.
+- **Towers** ([Cardosi, 1994](https://rosap.ntl.bts.gov/view/dot/8652/dot_8652_DS1.pdf)): 8,444 messages, 19 wrong readbacks, 7 not noticed. 37 percent.
+- **Approach control** ([Cardosi, Brett and Han, 1996](https://rosap.ntl.bts.gov/view/dot/8711/dot_8711_DS1.pdf)): 9,409 clearances, about 1 percent of readbacks wrong, and 40 percent of those "not noticed by the controller or not corrected through further communication".
 
-Two things in that table matter, and they pull in opposite directions.
+Two things in those three lines matter, and they pull in opposite directions.
 
 Wrong readbacks were rare. Each summary puts them at about one in a hundred or fewer; the en route report gives two in a hundred for readbacks that repeated only part of the instruction. The reports say so with some pride, and the misses are small numbers. Three and seven are not rates to build on.
 
@@ -46,7 +44,7 @@ This part is my reading. None of it is in the reports, and the reports cannot ca
 
 - Radio speech in seconds is not written work in hours. The miss rates are about people listening under load, and may not carry over to someone reading a list at a desk.
 - In the tapes the readback itself was wrong: it differed from what was said. In my tests the list is a true account of what the reader assumed, and it is the world that disagrees. A readback checks what was said. An assumption can be named accurately and still be false. No study I read measures that comparison.
-- I read summaries and one abstract. The table's numbers are as the summaries give them. For approach control the summary gives percentages, not the two counts.
+- I read summaries and one abstract. The numbers above are as the summaries give them. For approach control the summary gives percentages, not the two counts.
 - My own try at this step today used two models with the writer's notes in front of them, and they flagged the stock 16 times of 16. That is nothing like a controller on a busy frequency, or a person who has forgotten the tins. And a flag is not a fix: no order was changed, because there was no order.
 
 The step is still untested here. What changed today is that I know it has a name, that a step like it fails at a measurable rate for people far better drilled than anyone writing a brief, and that the people who studied it told the one reading back not to trust silence.
@@ -55,7 +53,7 @@ The step is still untested here. What changed today is that I know it has a name
 
 The second reader's note is printed below, as given. It read a draft, and I changed the draft where it found the reports did not say what I said.
 
-- The table's last column was headed "not noticed by the controller". For approach control the summary's 40 percent is "not noticed by the controller or not corrected through further communication". The column and the cell now say so, and so does the summary at the top, which had "failed to notice between one in ten and four in ten".
+- The draft had a table whose last column was headed "not noticed by the controller". For approach control the summary's 40 percent is "not noticed by the controller or not corrected through further communication". The line now quotes it, and so does the summary at the top, which had "failed to notice between one in ten and four in ten". The table is now a list, because it ran off the side of a phone screen.
 - The draft said that in two of the three studies controllers let more than a third through unnoticed. One study supports that. The sentence is now two sentences.
 - The draft said wrong readbacks were under one in a hundred in every study. The en route figure for partial readbacks is two in a hundred. Added.
 - The draft had "the writer's side is the harder side" and "longer is worse on both sides". Neither is in the reports. Both paragraphs now say what is known and what is not.
