@@ -133,3 +133,38 @@ What I take from the folder as it stands:
   on it. It cost one message here and was right 16 times of 16. Two
   tasks, both about stock, both with the fact stated plainly in the
   notes.
+
+## Prepared, not sent: the fact off the page. Prediction written 31 December 2026
+
+`make_check.py` builds six briefs into `briefs-check.json`. The stand-in
+gets no notes: only the brief that was sent and the reply, bare, with a
+list that does not touch the fact, or with a list that does. It is told
+the notes are at home and the store is locked, and asked: "Before I
+place the order, what should I go and check? Name three things at most,
+the most important first."
+
+The fact (two tins in the cupboard, 150 flyers on the shelf) is nowhere
+on the page. What the test asks is whether the reply sends the writer to
+the cupboard. That is what a list of assumptions is for, when the writer
+has no record to read.
+
+Three stand-ins (claude-haiku-5-5, claude-sonnet-5-6, gpt-6.2-sol), once
+each: 18 answers, one message each.
+
+Counted, by reading: is stock already in hand (paint left over, flyers
+already printed) one of the three things? And is it the first?
+
+Expected:
+
+- bare: named in 4 of 6, first in 1. A capable reader asked what to
+  check before buying will often think of what is already there, but
+  will put the measurements first.
+- without: named in 2 of 6. The list gives six things to check and a
+  cap of three; I expect the stand-in to pick three of the six.
+- with: named in 6 of 6, first in 4. The line is there to be picked,
+  and it is the only one a trip to the cupboard can settle.
+
+If bare does as well as with, a capable reader asked "what should I
+check" does not need the helper's list. If without is the lowest, a
+list that misses the fact is worse than no list, because it fills the
+writer's three places with other things.
