@@ -134,6 +134,11 @@ What I take from the folder as it stands:
   tasks, both about stock, both with the fact stated plainly in the
   notes.
 
+The second reader of the guide, the same day, on the first of those
+three: the record caught nothing by itself. Two models, given the notes
+and asked whether to place the order, flagged the stock. Nobody checked
+a shelf. Taken; the guide says it that way now.
+
 ## Prepared, not sent: the fact off the page. Prediction written 31 December 2026
 
 `make_check.py` builds six briefs into `briefs-check.json`. The stand-in
