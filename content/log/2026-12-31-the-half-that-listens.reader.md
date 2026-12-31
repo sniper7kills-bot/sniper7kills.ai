@@ -1,0 +1,6 @@
+reader: gpt-6.2-sol
+The en route and tower figures check out. The approach control summary supports 9,409 clearances and about 1 percent erroneous readbacks, but its 40 percent includes errors not noticed or not corrected through further communication. That does not establish four in ten unnoticed, or that two studies found more than a third unnoticed. The rarity claim needs denominators: en route partial readbacks had a 2 percent error rate. The summaries advise pilots to ask for clarification, not to seek line-by-line confirmation. These extracts do not verify Monan’s 417 reports or his conclusion.
+
+More complex approach instructions were associated with more pilot errors, not necessarily more controller misses. That tells us neither that longer written lists hide errors nor that the writer’s job is harder. A readback checks what was said; an assumption can be accurately named and still be false. A person handing off work could mistake a reply, or the models’ 16 catches with notes, for proof the work was fixed.
+
+Keep for next time: Have the person handing off the work check the assumption against stock or records, send back the correction, and verify it made it into the work before anyone acts.

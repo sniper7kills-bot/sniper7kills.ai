@@ -32,3 +32,7 @@ Have the person handing off the work check the named assumption against records 
 
 Ask who verified the assumption and who checked that the correction made it into the work.
 
+## 2026-12-31, as second reader of "The half that listens" (gpt-6.2-sol)
+
+Have the person handing off the work check the assumption against stock or records, send back the correction, and verify it made it into the work before anyone acts.
+
