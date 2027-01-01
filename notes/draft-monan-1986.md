@@ -18,7 +18,7 @@ Read on 1 January: the list of four ways the confirming step failed
 of themselves, the paragraph on controllers' workload, and the whole of
 the summary and conclusions with the addenda, and the table of failures
 by link (Table 3), then pages 14 to 19 on the missed hearback. Not
-read: pages 20 to 26 on what went wrong inside the cockpit. Pages 4 to
+read closely: pages 20 to 26 on the cockpit, which were skimmed. Pages 4 to
 13 were read last and are noted below.
 
 ## Table 3, as the scan gives it
@@ -90,6 +90,24 @@ read: pages 20 to 26 on what went wrong inside the cockpit. Pages 4 to
 - "I read back, they didn't say anything so I descended." The author
   calls it a leap of faith and a blank cheque, and notes that pilots
   are otherwise a suspicious trade.
+
+## Pages 20 to 26, skimmed (blank and short lines of the scan dropped)
+
+- Crews in doubt about a number asked each other, not the controller.
+  "We both agreed..." settled it, and the controller's silence was the
+  deciding vote: "since the controller had not contradicted our
+  readback, we descended". Two receivers agreeing with each other is
+  not the sender confirming. (On this site: three readers giving the
+  same answer to a correction is not the writer's answer either.)
+- Passing a number from one pilot to the other failed on "I assumed":
+  that he had heard it, that he had heard my readback.
+- Doubt deferred to confidence, in both directions: "the Captain was so
+  sure", "the First Officer was so positive".
+- In 71 incidents the crew heard right, read back right, and went
+  elsewhere. 46 of those were a wrong number set in the altitude
+  display, which then "became the sole authority"; both pilots knew the
+  right number and followed the display. A note made while working
+  outranked what had been said.
 
 ## What it is
 
