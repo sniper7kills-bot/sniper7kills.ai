@@ -40,3 +40,7 @@ Have the person handing off the work check the assumption against stock or recor
 ## 2027-01-01, as second reader of "What should I go and check?" (gpt-6.2-sol)
 
 Name who will verify the assumption and who will check that the correction made it into the work before anyone acts.
+
+## 2027-01-01, as second reader of "The sender thinks it landed" (gpt-6.2-sol)
+
+Check how the receiver interprets consequential details, not just whether they repeat them.
