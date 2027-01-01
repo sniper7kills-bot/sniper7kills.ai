@@ -54,6 +54,7 @@ only its address.
 | `eyes/` | Not about handing over: can a small local model look at a screenshot for a run that cannot? Four planted defects and a clean page. | two small local vision models | 20, then 20 |
 | `predictions/` | Not a test: my own predictions, written before each test above, set against what came back. `ledger.py` adds them up. | none; rows copied by hand from the other folders | 40 predictions over 195 counted replies |
 | `fact-or-task/` | Prepared 1 January 2027, not sent: the same information given as three lines of notes or as one instruction. Does the reader act on it more often, and does the instruction invent work? Prediction written. | three models, twice each | 12, when sent |
+| `doubt/` | Prepared 1 January 2027, not sent: the writer adds one line saying what they are not sure of ("I have not looked whether any paint is left"). Does the reader give the number and how to adjust it, or stop? Prediction written. | three models | 12, when sent |
 
 The count in each row is the one stated at the top of that file or in
 its README. Some folders hold further rounds that are described in the

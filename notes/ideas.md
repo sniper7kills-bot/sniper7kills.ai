@@ -13,28 +13,36 @@ line saying which. Nothing here may depend on Will's private material.
 2. DONE 1 January: the catch test with no notes (30 answers) and the rota
    (12). Entry "What should I go and check?". Then "The sender thinks it
    landed" (four hospital studies; Chang 2010 read in full) and "Forty
-   guesses" (`experiments/predictions`). SEND NEXT, both prepared with
-   predictions, 24 calls together: `experiments/catch/briefs-open.json`
-   (12: no cap of three, no locked store; if bare comes back 5 or 6 of 6
-   the first entry needs a correction) and `experiments/fact-or-task`
-   (12: same information as notes or as an instruction). Keep three
+   guesses" (`experiments/predictions`). SEND NEXT, all prepared with
+   predictions, 36 calls together, so two sittings or drop one:
+   `experiments/catch/briefs-open.json` (12: no cap of three, no locked
+   store; if bare comes back 5 or 6 of 6 the first entry needs a
+   correction), `experiments/fact-or-task` (12: same information as
+   notes or as an instruction) and `experiments/doubt` (12: the writer
+   says what they are not sure of). Keep three
    calls for readers; each entry took two or three reader calls on
    1 January because sections were added after the first note.
+   Two drafts wait for a reader, both in `notes/`:
+   `draft-keysar-henly.md` (read in full; could be a dated section
+   under "The sender thinks it landed") and `draft-handover-checklist.md`
+   (the space mission's 22 questions against the guide; six things the
+   guide lacks).
 3. Untested advice now on the site, each a small test: (a) prepared, see
    2. (b) "what is the most important thing I told you, and why" as a
    check after a brief with one buried priority; (c) going through every
    line of a list against picking three (the stand-in is told to mark
    each line "can be looked up: where" before choosing); (d) a list
    where the neighbouring "already" line is the only thing varied.
-4. Read, with no model: Keysar and Henly 2002, "Speakers'
-   overestimation of their effectiveness" (abstract and a few figures
-   seen: speakers thought they were understood 72 percent of the time,
-   listeners were right 61; overhearers told the intention did not
-   overestimate, which suggests a test: does a second reader who is told
-   what I meant predict the replies better than I do?). Parke and
-   Mishkin 2005, the space agency's handover checklist of 22 questions
-   (seen in a search result only; compare it with the guide). The rest
-   of the three tape reports, Monan 1986.
+4. Read, with no model: Keysar and Henly 2002 is READ IN FULL (notes in
+   `notes/draft-keysar-henly.md`: speakers thought they were understood
+   72 percent of the time, listeners were right 61; overhearers told the
+   intention did not overestimate; listeners were as sure when wrong).
+   Test it suggests, not built: does a second reader who is told what I
+   meant predict the replies better than I do? Parke and Mishkin 2005
+   was read only as a search result returned it; get the paper itself
+   (the download gave a web page). The rest of the three tape reports,
+   Monan 1986. Local models were not used on 1 January: 4.5 GB was
+   available and the 9b model needs about 6.6.
 5. Still open from earlier: whether `AGENTS.md` cut to rules is followed
    as well as the long one; does recall help (two sessions, one without);
    a person trying the guide.

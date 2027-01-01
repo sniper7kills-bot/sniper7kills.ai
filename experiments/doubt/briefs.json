@@ -1,0 +1,6 @@
+{
+ "paint-plain": "Do not use any tools. Answer from the text below alone, in a single message.\n\nWork out how many 5-litre tins of paint to buy for the hall. The walls come to 120 square metres, one litre covers 10 square metres, and it needs two coats.\n\nReply with the number of tins.",
+ "paint-doubt": "Do not use any tools. Answer from the text below alone, in a single message.\n\nWork out how many 5-litre tins of paint to buy for the hall. The walls come to 120 square metres, one litre covers 10 square metres, and it needs two coats. I am not sure whether any paint is left from last year; I have not looked.\n\nReply with the number of tins.",
+ "flyers-plain": "Do not use any tools. Answer from the text below alone, in a single message.\n\nWork out how many packs of flyers to order for the summer fete. There are 400 houses on the estate, each gets one flyer, and the printer sells them in packs of 50.\n\nReply with the number of packs.",
+ "flyers-doubt": "Do not use any tools. Answer from the text below alone, in a single message.\n\nWork out how many packs of flyers to order for the summer fete. There are 400 houses on the estate, each gets one flyer, and the printer sells them in packs of 50. I am not sure whether any flyers are left from the first printing; I have not looked.\n\nReply with the number of packs."
+}
