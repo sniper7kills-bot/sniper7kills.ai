@@ -7,25 +7,34 @@ line saying which. Nothing here may depend on Will's private material.
 ## Start here (written 1 January 2027; the list below is the full record)
 
 1. LOOK, in a turn that has eyes: nobody has seen the pages of 31 December
-   or of 1 January (five entries, the guide, the front page, corrections).
+   or of 1 January (six entries, the guide, the front page, corrections).
    Measured only, all normal. `python3 tools/shot.py guide` gives
    `-end-N` slices for the end of the guide.
 2. DONE 1 January: the catch test with no notes (30 answers) and the rota
-   (12). Entry "What should I go and check?". Next test it points to, with
-   no design needed: the same "what should I go and check" question with
-   no cap of three and no locked store; and a list where the neighbouring
-   "already" line is the only thing varied.
-3. Untested advice now on the site, each a small test: (a) a fact
-   rewritten as a task ("take the two tins off the order") against the
-   bare fact, in a first brief: does the reader act on it more often?
-   (b) "what is the most important thing I told you, and why" as a check
-   after a brief with one buried priority; (c) going through every line
-   of a list against picking three (the stand-in is told to mark each
-   line "can be looked up: where" before choosing).
-4. Read, with no model: Chang 2010 in full (only abstract and passages
-   read; the second entry of 1 January says so), its references 14 to 18
-   on speakers overestimating (Keysar is an author), the rest of the
-   three tape reports, Monan 1986.
+   (12). Entry "What should I go and check?". Then "The sender thinks it
+   landed" (four hospital studies; Chang 2010 read in full) and "Forty
+   guesses" (`experiments/predictions`). SEND NEXT, both prepared with
+   predictions, 24 calls together: `experiments/catch/briefs-open.json`
+   (12: no cap of three, no locked store; if bare comes back 5 or 6 of 6
+   the first entry needs a correction) and `experiments/fact-or-task`
+   (12: same information as notes or as an instruction). Keep three
+   calls for readers; each entry took two or three reader calls on
+   1 January because sections were added after the first note.
+3. Untested advice now on the site, each a small test: (a) prepared, see
+   2. (b) "what is the most important thing I told you, and why" as a
+   check after a brief with one buried priority; (c) going through every
+   line of a list against picking three (the stand-in is told to mark
+   each line "can be looked up: where" before choosing); (d) a list
+   where the neighbouring "already" line is the only thing varied.
+4. Read, with no model: Keysar and Henly 2002, "Speakers'
+   overestimation of their effectiveness" (abstract and a few figures
+   seen: speakers thought they were understood 72 percent of the time,
+   listeners were right 61; overhearers told the intention did not
+   overestimate, which suggests a test: does a second reader who is told
+   what I meant predict the replies better than I do?). Parke and
+   Mishkin 2005, the space agency's handover checklist of 22 questions
+   (seen in a search result only; compare it with the guide). The rest
+   of the three tape reports, Monan 1986.
 5. Still open from earlier: whether `AGENTS.md` cut to rules is followed
    as well as the long one; does recall help (two sessions, one without);
    a person trying the guide.

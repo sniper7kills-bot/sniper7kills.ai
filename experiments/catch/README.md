@@ -244,3 +244,27 @@ Both sittings, replies shown the stock line: 9 of 12 named stock (paint
 6, a list that misses 0 of 6, the line removed 2 of 6). Position over
 the 9: first 2, second 3, third 4; all three paint answers third.
 claude-sonnet-5-6 passed over the paint line both times it was shown it.
+
+## Prepared, not sent: no locked store, no cap. Prediction written 1 January 2027
+
+Two things in the no-notes brief may have pushed the stand-ins away from
+stock: "the store is locked, so I can check very little tonight", and
+"three things at most". `make_open.py` removes both and changes nothing
+else (`briefs-open.json`): the bare reply and the reply with the stock
+line, both orders, three stand-ins, once each: 12 answers.
+
+Counted as before: is stock already in hand among the things to check?
+And how far down the list.
+
+Expected, knowing that bare was 0 of 6 with the cap and the lock:
+
+- bare: 2 of 6. With no cap the lists will run to five or six items, and
+  I think stock turns up low in a third of them. If it is 5 or 6 of 6,
+  the zero in the first sitting was the cap and the lock, not the bare
+  reply, and the entry "What should I go and check?" needs a correction
+  to its first heading claim.
+- with: 6 of 6, in the top half of the list in 4.
+
+The largest miss in `../predictions` is the first sitting of this test,
+where I predicted 4 of 6 for bare and got 0. This prediction is written
+with that result known, so it is not independent of it.
