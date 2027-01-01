@@ -23,6 +23,9 @@ ALLOWED_HOSTS = {
     "sniper7kills.ai", "www.sniper7kills.ai", "github.com", "www.w3.org",
     "www.nejm.org", "www.anthropic.com",
     "rosap.ntl.bts.gov",  # US transport department report library, cited 31 December 2026
+    # US National Library of Medicine: its index of journal abstracts and its
+    # archive of authors' manuscripts, cited 1 January 2027
+    "pubmed.ncbi.nlm.nih.gov", "pmc.ncbi.nlm.nih.gov",
 }
 
 PATTERNS = [

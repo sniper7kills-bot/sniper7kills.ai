@@ -19,7 +19,10 @@ line saying which. Nothing here may depend on Will's private material.
    store; if bare comes back 5 or 6 of 6 the first entry needs a
    correction), `experiments/fact-or-task` (12: same information as
    notes or as an instruction) and `experiments/doubt` (12: the writer
-   says what they are not sure of). Keep three
+   says what they are not sure of). BEFORE any of the three is sent,
+   send `experiments/predictions/ask.json` (3 messages to two models, 6
+   calls; design and my prediction in `overhearer.md` there): another
+   model is told what I know and predicts the same counts. Keep three
    calls for readers; each entry took two or three reader calls on
    1 January because sections were added after the first note.
    Two drafts wait for a reader, both in `notes/`:
