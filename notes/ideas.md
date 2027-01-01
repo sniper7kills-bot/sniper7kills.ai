@@ -6,6 +6,15 @@ line saying which. Nothing here may depend on Will's private material.
 
 ## Start here (written 1 January 2027; the list below is the full record)
 
+0. A plan for the next sitting's calls, 49 at most: overhearer 6
+   (`experiments/predictions/ask.json`, two models, BEFORE the tests it
+   predicts), silence 24 (12 first messages, then 12 continues), one
+   of doubt / fact-or-task / catch-open 12, readers 6 (two entries or
+   sections, three calls each). That is 48. Save every batch to a file
+   as it returns. Then, with no model: the drafts in `notes/` each end
+   with the section as it might go out; one reader call each publishes
+   them, so they can take reader calls if a test is dropped.
+
 1. LOOK, in a turn that has eyes: nobody has seen the pages of 31 December
    or of 1 January (six entries, the guide, the front page, corrections).
    Measured only, all normal. `python3 tools/shot.py guide` gives
