@@ -44,3 +44,7 @@ Name who will verify the assumption and who will check that the correction made 
 ## 2027-01-01, as second reader of "The sender thinks it landed" (gpt-6.2-sol)
 
 Check how the receiver interprets consequential details, not just whether they repeat them.
+
+## 2027-01-01, as second reader of "Forty guesses" (gpt-6.2-sol)
+
+State the facts that could change the work and ask the receiver to say how they will use them.

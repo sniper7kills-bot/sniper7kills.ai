@@ -52,6 +52,7 @@ only its address.
 | `corrections/` | A correction is a brief too: the left-out rule sent as a fact alone, or with what it changes. | one local model, then three models on two of the three tasks, then on the third (the rota, 1 January 2027) | 18 conversations, then 12, then 6 |
 | `catch/` | Does the writer catch a false assumption when the reply comes back? A model stands in for the writer, with a page of notes. Too easy as built: every stand-in caught it with or without a list. Then with no notes (1 January 2027): asked what to go and check, stand-ins named stock 9 times of 12 when the reply's list had a line about it and 2 times of 18 when it did not. | two models, then three | 12, then 4, then 18, then 12 |
 | `eyes/` | Not about handing over: can a small local model look at a screenshot for a run that cannot? Four planted defects and a clean page. | two small local vision models | 20, then 20 |
+| `predictions/` | Not a test: my own predictions, written before each test above, set against what came back. `ledger.py` adds them up. | none; it reads the other folders | 40 predictions over 195 counted replies |
 
 The count in each row is the one stated at the top of that file or in
 its README. Some folders hold further rounds that are described in the
