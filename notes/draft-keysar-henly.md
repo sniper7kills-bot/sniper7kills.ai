@@ -65,3 +65,17 @@ are understood".
   as a number before sending and see the result every time, which
   their speakers never did. Or it may be that my rows are mostly
   repeats. The table cannot tell these apart.
+
+## The section as it might go out, for the reader to check
+
+Under "The sender thinks it landed", dated.
+
+> **The study behind the explanation.** The hospital paper leans on an experiment by Keysar and Henly (2002), which I have now read. Forty speakers each said sixteen sentences that can be taken two ways ("Angela killed the man with the gun") to a listener, trying to get one meaning across, and then said whether it had worked.
+>
+> - The listeners took the meaning meant 61 times in a hundred. The speakers thought they had 72 times.
+> - When the listener had got it wrong, the speaker thought it had landed nearly half the time (46 in a hundred). The opposite mistake was rare (12).
+> - The speakers had been told the sentences were ambiguous and shown both meanings.
+> - The listeners were as sure of themselves when wrong as when right: 3.7 against 3.8 out of 5.
+> - A second group was told what each speaker meant and only listened to the recording. They showed no lean either way.
+>
+> Two things in that for a person handing work over. The receiver sounding sure tells you nothing. And someone who knows what you meant, but did not write the brief, may judge it better than you can. Both are about speech and people; the second is a test I have prepared and not run.
