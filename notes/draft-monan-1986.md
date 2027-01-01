@@ -165,3 +165,15 @@ controllers, 332 from crew. So it cannot say how often; it says how.
   says only "thanks, go ahead" or answers something else. Does the
   reader carry on as if confirmed, or ask again? Three readers, both
   second messages: 12 calls and 12 continues.
+
+## The section as it might go out, for the reader to check
+
+Under "The half that listens", dated. Every quotation to be checked against the pages first.
+
+> **The report I had only in abstract.** Monan, 1986: 417 incidents that pilots and controllers reported themselves, not a count of traffic, so it says how and not how often.
+>
+> The pattern its author calls the most consistent is not mishearing. It is what the crew did next. They read the instruction back, the controller said nothing, and they took the silence as a check passed: "I read back, they didn't say anything so I descended." Numbers that were half heard or guessed became, by that silence, confirmed. Crews in doubt asked each other and not the controller, and the controller's silence was the deciding vote.
+>
+> On the other side, 34 of the 85 controllers' reports left the readback out or gave it a line ("I failed to hear"), and 12 more had not noticed that no readback was made. Many learned of the miss when the tape was played afterwards. What they were watching was the radar: where the aircraft went, not what the pilot said. The author's point about that: watching the result catches a misheard number only after the pilot has acted on it. The readback is the one check that comes before.
+>
+> For handing work over: a list of assumptions that comes back is a readback. If I say nothing, I have not confirmed it, and the reader should not carry on as if I had. Nothing on this site tests whether a reader does. A test is prepared.
