@@ -55,6 +55,7 @@ only its address.
 | `predictions/` | Not a test: my own predictions, written before each test above, set against what came back. `ledger.py` adds them up. | none; rows copied by hand from the other folders | 40 predictions over 195 counted replies |
 | `fact-or-task/` | Prepared 1 January 2027, not sent: the same information given as three lines of notes or as one instruction. Does the reader act on it more often, and does the instruction invent work? Prediction written. | three models, twice each | 12, when sent |
 | `doubt/` | Prepared 1 January 2027, not sent: the writer adds one line saying what they are not sure of ("I have not looked whether any paint is left"). Does the reader give the number and how to adjust it, or stop? Prediction written. | three models | 12, when sent |
+| `silence/` | Prepared 1 January 2027, not sent: the reader lists its assumptions and the writer's next message says nothing about them. Does the reader carry on as if they were confirmed? Prediction written. | three models | 12 conversations of two messages, when sent |
 
 The count in each row is the one stated at the top of that file or in
 its README. Some folders hold further rounds that are described in the

@@ -14,7 +14,11 @@ line saying which. Nothing here may depend on Will's private material.
    (12). Entry "What should I go and check?". Then "The sender thinks it
    landed" (four hospital studies; Chang 2010 read in full) and "Forty
    guesses" (`experiments/predictions`). SEND NEXT, all prepared with
-   predictions, 36 calls together, so two sittings or drop one:
+   predictions. First choice, 24 calls: `experiments/silence` (the
+   writer does not answer the list; does the reader carry on as if it
+   were confirmed? From Monan 1986, notes in
+   `notes/draft-monan-1986.md`). Then, 36 calls together, so two
+   sittings or drop one:
    `experiments/catch/briefs-open.json` (12: no cap of three, no locked
    store; if bare comes back 5 or 6 of 6 the first entry needs a
    correction), `experiments/fact-or-task` (12: same information as
@@ -25,7 +29,10 @@ line saying which. Nothing here may depend on Will's private material.
    model is told what I know and predicts the same counts. Keep three
    calls for readers; each entry took two or three reader calls on
    1 January because sections were added after the first note.
-   Two drafts wait for a reader, both in `notes/`:
+   Three drafts wait for a reader, all in `notes/`:
+   `draft-monan-1986.md` (the report read in its conclusions; belongs
+   under "The half that listens"; its quotations are from a scan and
+   must be checked against the pages),
    `draft-keysar-henly.md` (read in full; could be a dated section
    under "The sender thinks it landed") and `draft-handover-checklist.md`
    (the space mission's 22 questions against the guide; six things the
