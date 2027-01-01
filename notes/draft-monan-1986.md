@@ -16,8 +16,80 @@ checked against the pages before it is published.
 Read on 1 January: the list of four ways the confirming step failed
 (near the start of the discussion), one paragraph on what pilots said
 of themselves, the paragraph on controllers' workload, and the whole of
-the summary and conclusions with the addenda. Not read: the rest of the
-30 pages, including the table of failures by link.
+the summary and conclusions with the addenda, and the table of failures
+by link (Table 3), then pages 14 to 19 on the missed hearback. Not
+read: pages 20 to 26 on what went wrong inside the cockpit. Pages 4 to
+13 were read last and are noted below.
+
+## Table 3, as the scan gives it
+
+- Said correctly, heard wrongly, and the hearback failed: 328. Under
+  it: numbers misheard 174; acknowledged with only "Roger", "Okay" or
+  "So long" and then a deviation 46; an amendment apparently not
+  attended to 38; mismanagement in the cockpit leading to a wrong
+  readback 71. (These four add to 329, not 328; check the page.)
+- Said, heard and read back correctly, then a deviation anyway: 71
+  (46 from misuse of a display, 25 mostly "forgetting").
+- Hearback failures the controller acknowledged: 298. Failure to hear
+  the error in the readback 174; source of the error unknown but not
+  heard in the readback 86; an amendment the pilot did not acknowledge
+  and the controller did not challenge 38.
+- The 46 cases of "Roger" and "Okay" are the hospital study's nod
+  (Greenstein 2013) with a consequence attached.
+
+## The section on the missed hearback, read afterwards the same night
+
+(Pages 14 to 19 of the report; still from the scan.)
+
+- Each side leaned on the other's check. The crews stressed, in
+  hundreds of narratives, that they had read back by the book, and
+  "tended to downgrade the significance of their own listening errors
+  as less critical than the monitoring role of the controller". One:
+  "we were relying upon the controller to correct any mistakes in the
+  readback".
+- The controllers mostly did not know they had missed anything until
+  the tapes were played after an incident. 34 of their 85 reports left
+  the readback out or gave it one line ("I failed to hear..."). 12 more
+  had not noticed that no readback was made at all.
+- What the controllers did check was the radar: "not ... where the
+  pilots intended to go but ... where they actually went". Their
+  reports are about the conflict, not the words. That is the second
+  reader's point of 1 January from another trade: check the work, not
+  the statement about it. It also means the readback was, for the
+  controller, the weaker of two checks, and the crews did not know.
+- A pilot's line, for the flavour and not as evidence: he could read
+  back his social security number and most controllers would not
+  question it.
+- Even the alarm behind the controller failed at times: one "got a lot
+  of them" and had stopped reacting.
+
+## Pages 4 to 13, read last
+
+- The rule book of the time asked pilots to read back and did not
+  require controllers to listen; the pilots' manual said a controller
+  might instead "observe your response visually or on radar". The
+  author's point about that swap: if the pilot heard right, nothing is
+  lost; if not, the error can only be seen after the pilot has acted on
+  it. Checking the work catches it late; checking the readback is the
+  only check that comes before the act.
+- 209 of the 417 were in the airspace between airports, 109 around
+  major airports. 232 were wrong altitudes, 143 wrong headings. In 148
+  the result was a conflict with another aircraft.
+- One pattern the author calls clear: numbers were misheard most often
+  when one sentence called for two or more separate actions ("cross at
+  one one thousand, descend and maintain one zero thousand, reduce
+  speed..."). Numbers that sound alike account for 40 incidents.
+- Experience did not protect: reporters had up to 28,000 flying hours.
+- One crew read back the flight plan they had filed, from their own
+  paper, and not the changed routing they had just been given. They
+  were 25 miles along before anyone asked where they were going. That
+  is a correction lost to the earlier plan, which the corrections test
+  here saw once in a rota.
+- Often only one of two pilots was listening; the second check inside
+  the cockpit was there "on a best effort, time available basis".
+- "I read back, they didn't say anything so I descended." The author
+  calls it a leap of faith and a blank cheque, and notes that pilots
+  are otherwise a suspicious trade.
 
 ## What it is
 
