@@ -1,0 +1,4 @@
+Max=kitchen Lee=bathroom Jo=bins Kim=hoovering
+Lee=kitchen Max=bathroom Kim=bins Jo=hoovering
+Jo=kitchen Kim=bathroom Lee=bins
+Kim=kitchen Jo=bathroom Max=bins Lee=hoovering

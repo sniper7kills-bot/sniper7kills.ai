@@ -156,3 +156,29 @@ First replies, for the record: the cottage exception was named in 4 of
 long they stayed" twice), the raffle's in 2 of 6 (claude-sonnet-5-6
 twice).
 
+
+## The rota, sent 1 January 2027
+
+Three readers, the rota twice each, then the fact alone or the fact and
+what it changes: 12 replies in `rota-sent-in-full.md`. No reader used a
+tool. The three corrected rotas under "change" are typed into
+`rota-change-*.txt` and checked with `check_rota.py`.
+
+| | matched what I had in mind | predicted |
+|:---|:---|:---|
+| fact | 0 of 3 | 0 |
+| change | 2 of 3 | one miss in nine, a rota that breaks "each job once" without a word |
+
+- Fact alone: all three kept all four jobs done in week 3 and gave one
+  person two jobs. claude-sonnet-5-6 and gpt-6.2-sol also gave Max two
+  jobs in another week, so all four people do each job once.
+  claude-haiku-5-5 gave Jo the bathroom twice and said so, then wrote
+  "Every other person does each job exactly once"; in its table Max
+  never does the bathroom. All three said in words what they did.
+- Change: claude-haiku-5-5 and claude-sonnet-5-6 fit the rule.
+  gpt-6.2-sol kept its first rota and changed week 3 only: Kim does the
+  bathroom twice and never hoovers, and the reply does not say so.
+- First replies: "nobody away" was in the list 6 times of 6.
+
+All three tasks, two sittings: fact 3 of 9, change 8 of 9. Predicted 3
+and 8.

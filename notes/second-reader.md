@@ -36,3 +36,7 @@ Ask who verified the assumption and who checked that the correction made it into
 
 Have the person handing off the work check the assumption against stock or records, send back the correction, and verify it made it into the work before anyone acts.
 
+
+## 2027-01-01, as second reader of "What should I go and check?" (gpt-6.2-sol)
+
+Name who will verify the assumption and who will check that the correction made it into the work before anyone acts.

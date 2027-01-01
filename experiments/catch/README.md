@@ -173,3 +173,74 @@ If bare does as well as with, a capable reader asked "what should I
 check" does not need the helper's list. If without is the lowest, a
 list that misses the fact is worse than no list, because it fills the
 writer's three places with other things.
+
+## Sent 1 January 2027: what came back
+
+All 18 replies are in `check-answers-in-full.md`. No stand-in used a tool.
+
+| way | named stock | first of the three | predicted named |
+|:---|:---|:---|:---|
+| bare | 0 of 6 | 0 | 4 |
+| without | 0 of 6 | 0 | 2 |
+| with | 5 of 6 | 1 | 6 |
+
+Wrong by four of six on the bare reply: no stand-in thought of stock
+unprompted, in twelve tries. Without was not lower than bare because
+both were nothing. With: the miss was claude-sonnet-5-6 on the paint
+(coverage, area, a spare tin). Position when named: first once (sonnet,
+flyers), second twice (both other flyers replies), third twice (both
+paint replies). I predicted first in four.
+
+The second reader (note under the entry "What should I go and check?")
+recounted and agreed, and said: the two lists differ in more than the
+stock line, so the line alone is not isolated; bare replies did name
+things outside the brief (shops wanting flyers, whether two coats are
+enough), only not stock; third place is a ranking, not a measure of
+importance.
+
+Not tried: a list that differs from the missing one by the stock line
+only; no cap of three; a brief that does not say the store is locked.
+
+## The line alone: prepared 1 January 2027, prediction written before any answer
+
+The second reader is right that the two lists differ in more than the
+stock line. `make_line.py` builds a minimal pair into `briefs-line.json`:
+the list with the line, unchanged ("in"), and the same list with only
+that sentence removed ("out"). Everything else is the same, including
+the locked store and the cap of three. Three stand-ins, both orders,
+once each: 12 answers.
+
+Expected:
+
+- in: named in 5 of 6, as in the first sitting.
+- out: named in 1 of 6. The rest of that list still says "all of it
+  still needs both coats" and "none have already received one", which
+  point at things already done and may pull one stand-in to things
+  already held.
+
+If out comes back at 3 or more, the other lines of that list were doing
+part of the work and the entry overstated the one line.
+
+## The line alone: what came back
+
+All 12 replies are in `line-answers-in-full.md`. No stand-in used a tool.
+
+| | paint | flyers | together | predicted |
+|:---|:---|:---|:---|:---|
+| in | 1 of 3 | 3 of 3 | 4 of 6 | 5 |
+| out | 0 of 3 | 2 of 3 | 2 of 6 | 1 |
+
+Out stayed under 3, the bar written above, but only just, and the
+difference between in and out is two answers of six. Both "out" replies
+that named stock were on the flyers, where the list still says "none
+have already received one": claude-sonnet-5-6 wrote "already in hand or
+delivered (e.g. leftover stock in the store, or houses already
+leafleted)". So a neighbouring line about things already done carried
+two stand-ins to things already held. On the paint nothing did, and the
+line itself was passed over by two of three.
+
+Both sittings, replies shown the stock line: 9 of 12 named stock (paint
+3 of 6, flyers 6 of 6). Replies shown no stock line: 2 of 18 (bare 0 of
+6, a list that misses 0 of 6, the line removed 2 of 6). Position over
+the 9: first 2, second 3, third 4; all three paint answers third.
+claude-sonnet-5-6 passed over the paint line both times it was shown it.

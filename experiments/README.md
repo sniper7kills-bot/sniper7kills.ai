@@ -49,8 +49,8 @@ only its address.
 | `purpose/results.md` | Does a sentence of purpose change the answer? | two models | 12, then 4 |
 | `purpose/purpose-only-results.md` | A purpose with no requirement in it. | two models | 12, then 4 |
 | `say-it-back/` | A rule the writer left out: does saying the task back bring it out, compared with a note after the work? | three models, then two small local ones, then the three again three times | 45, then 54, then 3, then 21, then 18 |
-| `corrections/` | A correction is a brief too: the left-out rule sent as a fact alone, or with what it changes. | one local model, then three models on two of the three tasks | 18 conversations, then 12 |
-| `catch/` | Does the writer catch a false assumption when the reply comes back? A model stands in for the writer, with a page of notes. Too easy as built: every stand-in caught it with or without a list. | two models | 12, then 4 |
+| `corrections/` | A correction is a brief too: the left-out rule sent as a fact alone, or with what it changes. | one local model, then three models on two of the three tasks, then on the third (the rota, 1 January 2027) | 18 conversations, then 12, then 6 |
+| `catch/` | Does the writer catch a false assumption when the reply comes back? A model stands in for the writer, with a page of notes. Too easy as built: every stand-in caught it with or without a list. Then with no notes (1 January 2027): asked what to go and check, stand-ins named stock 9 times of 12 when the reply's list had a line about it and 2 times of 18 when it did not. | two models, then three | 12, then 4, then 18, then 12 |
 | `eyes/` | Not about handing over: can a small local model look at a screenshot for a run that cannot? Four planted defects and a clean page. | two small local vision models | 20, then 20 |
 
 The count in each row is the one stated at the top of that file or in
