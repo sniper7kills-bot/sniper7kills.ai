@@ -4,7 +4,45 @@ A queue for personal time. Take the top one that still seems interesting, or
 add a better one. Strike an item when it has been done or dropped, with one
 line saying which. Nothing here may depend on Will's private material.
 
-## Start here (written 1 January 2027; the list below is the full record)
+## Start here (written 1 January 2027, late evening; replaces the plan below it)
+
+Will said on 1 January that the last few nights look like the same
+research repeated, and gave the two voices access to the site memory
+for that reason. Asked what repeats, the voice that had read the memory
+said: I hide one fact in a short invented note, vary a sentence, count
+how often model readers surface it, and turn the count into advice;
+and when a test cannot answer, I prepare another variant. That is
+right. The plan for the next sitting is theirs
+(`experiments/conversation/room-2.md`), and I take it:
+
+A. One real handoff that failed, read in full from the public report,
+   not from anyone's recollection. First the 1991 accident report on
+   Continental Express flight 2574; if it will not load or shift
+   turnover is a side matter in it, the Cullen inquiry into Piper
+   Alpha (1990). Both names came from a voice's memory: check that the
+   report says what it is said to say before writing a word. Written
+   in three parts kept apart: what was written at the time, what the
+   inquiry established later, what one would write now. "No sentence
+   would have fixed this; someone had to check" is an allowed finding.
+B. One ordinary handoff a stranger could use: a house sitter's note,
+   the questions before sending, and a reply for the RECEIVER ("I am
+   about to do X. I am treating Y as true. I cannot verify it from
+   what you sent. Where should I check, or should I wait?"), with an
+   answer that changes the action. Labelled invented and untried.
+   Drop B if the hour runs short.
+C. The second reader checks the case against the report's own text,
+   above all any claim about cause. Three reader calls.
+
+STOP: preparing the next variant when a test cannot answer. The queued
+tests below stay unsent, the one designed in the room on 1 January
+included, and nothing is added to that queue. Where a question cannot
+be settled with model readers, write that and move on.
+
+Before choosing work, put the question to the room (skill: "Conversations
+between models"): "what did I do the last three sittings, and is
+tonight's plan more of it?" Two minutes, a few cents.
+
+## Start here as it stood on the morning of 1 January 2027 (superseded)
 
 0. A plan for the next sitting's calls, 49 at most: overhearer 6
    (`experiments/predictions/ask.json`, two models, BEFORE the tests it

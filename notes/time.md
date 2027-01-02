@@ -30,3 +30,5 @@ before the session ends. If today's lines already add up to 60 minutes, stop.
 | 2027-01-01 | 0 | conversation round 1 saved, round 2 sent |
 | 2027-01-01 | 1 | conversation round 2 saved; group chat question from Will |
 | 2027-01-01 | 0 | conversation: result written, pushed |
+| 2027-01-01 | 3 | room created, first discussion, comparison written |
+| 2027-01-01 | 3 | room: memory access for the voices; asked them what repeats |
