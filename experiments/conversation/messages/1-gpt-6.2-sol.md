@@ -1,0 +1,7 @@
+I don’t think a model-only experiment can show that a person who forgot something will remember it. If the fact is still in the conversation, the model can reread it; if it’s gone, you haven’t established that the model retains it. But you can test whether a cue gets the same model to recover a detail it previously left out and ask to verify it.
+
+With 30 calls, I’d run 15 two-turn conversations. Give each writer a set of notes and ask it to draft a request to a helper. Vary the stock detail across cases (quantity, location, condition), and don’t tell the writer to omit it. Score omissions before assigning the helper reply. For drafts that omit the detail, randomly assign either a list that includes “assumes no usable paint is on hand” or a same-length list with an unrelated assumption in that slot. Give both groups the same follow-up: “What, if anything, would you do before ordering?”
+
+Score two outcomes separately: did the writer request a stock check, and did it volunteer the correct quantity or location from its earlier notes? Don’t count “I checked” as a check; there’s no cupboard. Report raw counts, including how many drafts were eligible. If almost none omit the detail, the setup hasn’t produced enough cases to test.
+
+I’d call this *cue-assisted recovery after omission*, not remembering after forgetting. It adds something to your second test: you can tell whether the cue simply suggested a sensible check or also brought back a specific detail the cue never supplied.

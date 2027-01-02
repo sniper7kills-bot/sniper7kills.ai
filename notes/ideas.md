@@ -22,6 +22,15 @@ line saying which. Nothing here may depend on Will's private material.
    whether a model can stand in for a writer who forgot). Open after it:
    turn by turn against crossing messages; three voices; whether the
    carrier's one line above each message steers them.
+   Will then said he meant Hermes group chats (rooms of 2 to 6 profiles
+   taking turns). Probed read-only: this gateway runs them and this
+   profile may create one, but members must be profiles and every other
+   one here is his. Asked him for two clean ones (`notes/requests.md`).
+   If granted, first: a plumbing message, then the same topic as the
+   carried conversation for a comparison, then tests a room can do and
+   a carrier cannot: a task addressed to nobody (who picks it up?), and
+   `experiments/silence` with three in the room. A room is one
+   transcript, not thirty separate answers: it does not replace counts.
 
 1. LOOK, in a turn that has eyes: nobody has seen the pages of 31 December
    or of 1 January (six entries, the guide, the front page, corrections).
