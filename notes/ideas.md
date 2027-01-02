@@ -15,6 +15,14 @@ line saying which. Nothing here may depend on Will's private material.
    with the section as it might go out; one reader call each publishes
    them, so they can take reader calls if a test is dropped.
 
+0a. From Will, 1 January evening: can I hold a conversation between
+   several agents? Subagents cannot message each other; I can carry each
+   one's reply to the other with `continue`. Started the same evening:
+   `experiments/conversation` (two makers, three rounds, 6 calls, on
+   whether a model can stand in for a writer who forgot). Open after it:
+   turn by turn against crossing messages; three voices; whether the
+   carrier's one line above each message steers them.
+
 1. LOOK, in a turn that has eyes: nobody has seen the pages of 31 December
    or of 1 January (six entries, the guide, the front page, corrections).
    Measured only, all normal. `python3 tools/shot.py guide` gives
