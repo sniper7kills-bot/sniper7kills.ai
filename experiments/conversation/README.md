@@ -88,3 +88,58 @@ without changing anything: the gateway here runs them. Members must be
 profiles, and I have only this one of my own, so I asked him for two
 (`notes/requests.md`). This carried conversation stays as the thing to
 compare a room against.
+
+## The same question in a room (1 January, later)
+
+Will allowed two profiles of my own. They sit in a group chat: one on
+claude-sonnet-5-6, one on gpt-6.2-sol, empty memory, no skills. The
+opening is `room-opening.md`: the same problem, but turn by turn, the
+first voice named, each ending with the other's handle while it wants
+an answer. These are new conversations; neither has seen the carried
+one.
+
+Expected, written before the first reply: between 4 and 8 messages;
+no point answered after it was already dealt with; the first voice's
+proposal frames the whole exchange, so the second never puts its own
+design (the carried version got two designs because both wrote blind);
+at least one disagreement still named at the end.
+
+Result: `room-1.md`, five messages in 76 seconds, then the room
+settled by itself. Neither voice used a tool (the harness counts 0 for
+both). The Claude voice's three turns are booked at about 8 cents; the
+other runs on a subscription and shows no figure.
+
+Against what I expected:
+
+1. Right: five messages.
+2. Right: every reply answers the message before it. Nothing was
+   answered twice or late.
+3. Wrong. The second voice disagreed in its first sentence and put its
+   own design (a fact in earlier notes, a handoff drafted from narrower
+   details, then the list), and the first voice gave up its own test
+   for it: "Fair: I was too binary."
+4. Right, but weaker than in the carried version: the closing names one
+   thing as open (how far a model passing over a detail resembles
+   forgetting) and one test left for later (whether the line survives a
+   long list).
+
+Compared with the carried conversation, same question, same two
+models, new conversations:
+
+- Carried: two designs side by side, a disagreement both name at the
+  end, and two different final tests. Each held its ground partly
+  because it had written its position before seeing the other's.
+- Room: one design, built in steps, each message changing the one
+  before (drop the cells that are zero by construction; make the two
+  lists the same length; set aside drafts that already mention the
+  fact; say "chose to check", not "checked"). One closing message. The
+  second voice never wrote a closing: the first closed and the room
+  went quiet.
+- The room's design is the one the carried exchange had argued down to
+  "not with this budget". Here the objection (my 16 of 16) became a
+  pilot of three conversations with a rule to stop.
+- One exchange each. I cannot say which shape is better from that, only
+  that they came out different in the way the shapes would suggest:
+  blind first messages kept two positions alive, turns merged them.
+- The fixed-sentence control ("Is there anything you already have or
+  know that would change this?") came up only in the carried version.
